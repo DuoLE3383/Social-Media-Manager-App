@@ -5,12 +5,14 @@ import DashboardView from './DashboardView';
 import ClipsView from './ClipsView';
 import CalendarView from './CalendarView';
 import StudioView from './StudioView';
+import PublishView from './PublishView';
 
 const TABS = [
   { id: 'dash', label: 'Tổng quan' },
   { id: 'clips', label: '100 Clip' },
   { id: 'calendar', label: 'Lịch 50 ngày' },
   { id: 'studio', label: 'Xưởng Video AI' },
+  { id: 'publish', label: 'Đăng bài' },
 ];
 
 export default function Shell({ meta, clips }) {
@@ -34,6 +36,21 @@ export default function Shell({ meta, clips }) {
   }, []);
 
   useEffect(() => { refresh(); }, [refresh]);
+
+  // toast results coming back from social OAuth redirects, then clean the URL
+  useEffect(() => {
+    try {
+      const q = new URLSearchParams(window.location.search);
+      const ok = q.get('social_connected');
+      const err = q.get('social_error');
+      if (ok) {
+        notify(`Đã kết nối ${ok === 'tiktok' ? 'TikTok' : 'Facebook'} thành công`);
+        refresh();
+      }
+      if (err) notify(decodeURIComponent(err), true);
+      if (ok || err) window.history.replaceState({}, '', window.location.pathname);
+    } catch {}
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // poll processing video jobs
   useEffect(() => {
@@ -127,6 +144,9 @@ export default function Shell({ meta, clips }) {
         )}
         {tab === 'studio' && (
           <StudioView clips={clips} db={db} notify={notify} refresh={refresh} />
+        )}
+        {tab === 'publish' && (
+          <PublishView clips={clips} db={db} notify={notify} refresh={refresh} />
         )}
       </main>
 
