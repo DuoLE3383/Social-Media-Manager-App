@@ -22,3 +22,5 @@ public/generated/
 .DS_Store
 build/
 .env
+skills/
+next-env.d.ts
