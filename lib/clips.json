@@ -1,0 +1,2582 @@
+{
+ "meta": {
+  "banner": "QUỶ CỐC TỬ • MƯU LƯỢC ĐÔNG PHƯƠNG • TRANG CÁ NHÂN",
+  "statline": "100 clip • 50 ngày • 15 giây • 17/12/2026 – 04/02/2027",
+  "hero": "100 clip 15 giây giữ giá, giữ vị thế, giữ lòng người.",
+  "strategy": "Chiến lược: không dạy đời, không nói dài. Mỗi ngày 2 clip — sáng 7h00 một triết lý ngắn để người xem suy ngẫm, tối 20h00 một tình huống thật để người xem thấy mình trong đó. Một clip chỉ một ý, nói chậm, kết bằng một câu chốt. Người xem không cần nhớ cả clip, chỉ cần nhớ câu chốt.",
+  "character": "Nữ khoảng 28 tuổi, da trắng sáng, mặt xinh, nét thanh tú, đeo kính gọng mảnh màu vàng hồng, tóc đen dài suôn, mặc áo sáng màu be trắng, ngồi trong phòng sáng sạch, ánh sáng ấm mềm, nhìn thẳng camera, nói giọng trầm, chậm, nhẹ, điềm, ngắt câu có nhịp. Quay dọc 9:16. Không đổi nhân vật giữa các clip.",
+  "character_check": [
+   "Nữ khoảng 28 tuổi",
+   "Da trắng sáng, mặt xinh, nét thanh tú",
+   "Kính gọng mảnh màu vàng hồng",
+   "Tóc đen dài suôn",
+   "Áo sáng màu be trắng",
+   "Phòng sáng sạch, ánh sáng ấm mềm",
+   "Nhìn thẳng camera",
+   "Giọng trầm, chậm, nhẹ, điềm, ngắt câu có nhịp"
+  ],
+  "character_reminder": "Trước mỗi clip, kiểm tra lại đúng nhân vật này: đúng kính, đúng tóc, đúng áo, đúng ánh sáng, đúng giọng. Đổi nhân vật là mất nhận diện kênh.",
+  "why15": "Đủ để nói một ý thật rõ, không đủ để lan man. Người xem xem hết, thuật toán hiểu clip có giá trị, bạn giữ được nhịp đăng đều 50 ngày.",
+  "principle": "Không thanh minh dài. Không chứng minh mình đúng. Không phản ứng vội. Nói ít, nói rõ, để kết quả nói phần còn lại.",
+  "rhythm": "17/12/2026 – 04/02/2027. Ngày nào cũng có mặt. Sáng triết lý, tối tình huống. Đều đặn quan trọng hơn hoàn hảo.",
+  "guide_title": "Hướng dẫn quay — đọc trước khi quay clip đầu tiên",
+  "guide": [
+   {
+    "t": "Quay dọc 9:16",
+    "d": "Điện thoại dọc, camera ngang mắt, mặt chiếm 1/3 khung hình, nền gọn, đủ sáng."
+   },
+   {
+    "t": "Giữ đúng nhân vật",
+    "d": "Nữ 28 tuổi, kính gọng mảnh vàng hồng, tóc đen dài suôn, áo be trắng, phòng sáng sạch, ánh sáng ấm mềm. Không đổi nhân vật giữa các clip."
+   },
+   {
+    "t": "Nói chậm, nhìn thẳng camera",
+    "d": "Giọng trầm, chậm, nhẹ, điềm, ngắt câu có nhịp. Ngừng 1 nhịp sau hook, ngừng 1 nhịp trước câu chốt."
+   },
+   {
+    "t": "1 clip 1 ý, đủ nội dung",
+    "d": "Mỗi clip: 1 luận điểm + 2–3 ý triển khai cụ thể + 1 câu chốt, khoảng 40–50 từ khi nói, đủ cho 15 giây. Đọc đúng kịch bản, đừng tự thêm câu."
+   },
+   {
+    "t": "Kết thúc bằng 1 câu chốt",
+    "d": "Câu chốt đọc chậm hơn, nhìn thẳng camera 1 giây rồi mới tắt máy. Để người xem kịp nhớ."
+   },
+   {
+    "t": "Trước khi đăng",
+    "d": "Nghe lại 1 lần: có nghe rõ không, có nói vội không, câu chốt có rõ không, đúng nhân vật không. Nếu vội, quay lại."
+   }
+  ],
+  "footer": "100 clip • 10 series • 50 ngày • 17/12/2026 – 04/02/2027. Một nhân vật xuyên suốt, mỗi clip 1 ý, 1 câu chốt. Giữ nhịp đều quan trọng hơn quay hoàn hảo.",
+  "series_names": [
+   "Mất giá vì đâu?",
+   "Khi bị chạm tự ái",
+   "Khi nóng giận",
+   "Giữa đám đông",
+   "Giỏi nhưng không được nể",
+   "Bẫy giải thích",
+   "Bẫy chứng minh",
+   "Khi nào nói, khi nào im lặng",
+   "Giữ vị thế và ranh giới",
+   "Luyện khí chất mỗi ngày"
+  ]
+ },
+ "clips": [
+  {
+   "num": 1,
+   "series": 1,
+   "title": "Nghèo không làm mất giá",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 1,
+   "date": "17/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 46,
+   "hook": "Nghèo chưa bao giờ làm một người mất giá.",
+   "script": "Nghèo chưa bao giờ làm một người mất giá. Người ta không nhìn chiếc áo bạn mặc để đánh giá bạn. Người ta nhìn cách bạn phản ứng khi bị coi thường, khi bị chạm vào tự trọng. Giữ được bình tĩnh, bạn giữ được giá.",
+   "points": [
+    "1. Người ta không nhìn chiếc áo bạn mặc để đánh giá bạn.",
+    "2. Người ta nhìn cách bạn phản ứng khi bị coi thường, khi bị chạm vào tự trọng."
+   ],
+   "punchline": "Giữ được bình tĩnh, bạn giữ được giá.",
+   "subs": {
+    "line1": "NGHÈO CHƯA BAO GIỜ LÀM MỘT NGƯỜI MẤT GIÁ",
+    "line2": "Người ta không nhìn chiếc áo bạn mặc để đánh giá bạn",
+    "line3": "Giữ được bình tĩnh, bạn giữ được giá."
+   },
+   "caption": "Bạn từng gặp ai nghèo mà vẫn rất được nể chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-17"
+  },
+  {
+   "num": 2,
+   "series": 1,
+   "title": "Cái mất giá đầu tiên",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 1,
+   "date": "17/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 42,
+   "hook": "Thứ khiến bạn mất giá nhanh nhất không phải tiền.",
+   "script": "Thứ khiến bạn mất giá nhanh nhất không phải tiền. Đó là lúc bạn để một câu nói của người khác kéo mình đi. Bạn phản ứng vội, nói vội, rồi hối hận sau đó. Phản ứng vội là thứ đắt nhất.",
+   "points": [
+    "1. Đó là lúc bạn để một câu nói của người khác kéo mình đi.",
+    "2. Bạn phản ứng vội, nói vội, rồi hối hận sau đó."
+   ],
+   "punchline": "Phản ứng vội là thứ đắt nhất.",
+   "subs": {
+    "line1": "THỨ KHIẾN BẠN MẤT GIÁ NHANH NHẤT KHÔNG PHẢI TIỀN",
+    "line2": "Đó là lúc bạn để một câu nói của người khác kéo mình đi",
+    "line3": "Phản ứng vội là thứ đắt nhất."
+   },
+   "caption": "Bạn có từng hối hận vì một câu nói vội không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-17"
+  },
+  {
+   "num": 3,
+   "series": 1,
+   "title": "Giá trị nằm ở phản ứng",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 2,
+   "date": "18/12/2026",
+   "weekday": "Thứ Sáu",
+   "words": 43,
+   "hook": "Đừng hỏi vì sao người ta coi thường mình.",
+   "script": "Đừng hỏi vì sao người ta coi thường mình. Hãy hỏi mình đã phản ứng thế nào khi bị coi thường. Cùng một tình huống, người điềm được nể, người vội bị xem nhẹ. Phản ứng của bạn chính là giá của bạn.",
+   "points": [
+    "1. Hãy hỏi mình đã phản ứng thế nào khi bị coi thường.",
+    "2. Cùng một tình huống, người điềm được nể, người vội bị xem nhẹ."
+   ],
+   "punchline": "Phản ứng của bạn chính là giá của bạn.",
+   "subs": {
+    "line1": "ĐỪNG HỎI VÌ SAO NGƯỜI TA COI THƯỜNG MÌNH",
+    "line2": "Hãy hỏi mình đã phản ứng thế nào khi bị coi thường",
+    "line3": "Phản ứng của bạn chính là giá của bạn."
+   },
+   "caption": "Bạn phản ứng nhanh hay chậm khi bị chê? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-18"
+  },
+  {
+   "num": 4,
+   "series": 1,
+   "title": "Nói nhiều không làm bạn có giá",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 2,
+   "date": "18/12/2026",
+   "weekday": "Thứ Sáu",
+   "words": 45,
+   "hook": "Càng nói nhiều, người ta càng không nghe bạn.",
+   "script": "Càng nói nhiều, người ta càng không nghe bạn. Khi bạn nói để chứng tỏ mình giỏi, người ta chỉ thấy bạn đang cần được công nhận. Người có giá nói ít nhưng mỗi câu đều có trọng lượng. Nói ít lại, giá tự lên.",
+   "points": [
+    "1. Khi bạn nói để chứng tỏ mình giỏi, người ta chỉ thấy bạn đang cần được công nhận.",
+    "2. Người có giá nói ít nhưng mỗi câu đều có trọng lượng."
+   ],
+   "punchline": "Nói ít lại, giá tự lên.",
+   "subs": {
+    "line1": "CÀNG NÓI NHIỀU, NGƯỜI TA CÀNG KHÔNG NGHE BẠN",
+    "line2": "Khi bạn nói để chứng tỏ mình giỏi, người ta chỉ thấy bạn đang cần được công nhận",
+    "line3": "Nói ít lại, giá tự lên."
+   },
+   "caption": "Bạn có đang nói nhiều để được công nhận không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-18"
+  },
+  {
+   "num": 5,
+   "series": 1,
+   "title": "Tự ái là kẻ trộm giá trị",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 3,
+   "date": "19/12/2026",
+   "weekday": "Thứ Bảy",
+   "words": 44,
+   "hook": "Tự ái không bảo vệ bạn, nó đang lấy mất giá của bạn.",
+   "script": "Tự ái không bảo vệ bạn, nó đang lấy mất giá của bạn. Bạn bị chê một câu, bạn cãi cả buổi. Người ta quên câu chê, nhưng nhớ mãi hình ảnh bạn mất kiểm soát. Đừng để tự ái quyết định thay bạn.",
+   "points": [
+    "1. Bạn bị chê một câu, bạn cãi cả buổi.",
+    "2. Người ta quên câu chê, nhưng nhớ mãi hình ảnh bạn mất kiểm soát."
+   ],
+   "punchline": "Đừng để tự ái quyết định thay bạn.",
+   "subs": {
+    "line1": "TỰ ÁI KHÔNG BẢO VỆ BẠN, NÓ ĐANG LẤY MẤT GIÁ CỦA BẠN",
+    "line2": "Bạn bị chê một câu, bạn cãi cả buổi",
+    "line3": "Đừng để tự ái quyết định thay bạn."
+   },
+   "caption": "Bạn từng mất bình tĩnh vì một câu đùa chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-19"
+  },
+  {
+   "num": 6,
+   "series": 1,
+   "title": "Nóng giận là bài kiểm tra",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 3,
+   "date": "19/12/2026",
+   "weekday": "Thứ Bảy",
+   "words": 45,
+   "hook": "Lúc nóng giận là lúc người ta nhìn rõ bạn nhất.",
+   "script": "Lúc nóng giận là lúc người ta nhìn rõ bạn nhất. Ai cũng tử tế khi mọi chuyện thuận lợi. Chỉ khi bị chạm vào quyền lợi, bị nói sai, bạn mới lộ ra mình là ai. Điềm tĩnh lúc nóng mới là bản lĩnh.",
+   "points": [
+    "1. Ai cũng tử tế khi mọi chuyện thuận lợi.",
+    "2. Chỉ khi bị chạm vào quyền lợi, bị nói sai, bạn mới lộ ra mình là ai."
+   ],
+   "punchline": "Điềm tĩnh lúc nóng mới là bản lĩnh.",
+   "subs": {
+    "line1": "LÚC NÓNG GIẬN LÀ LÚC NGƯỜI TA NHÌN RÕ BẠN NHẤT",
+    "line2": "Ai cũng tử tế khi mọi chuyện thuận lợi",
+    "line3": "Điềm tĩnh lúc nóng mới là bản lĩnh."
+   },
+   "caption": "Lúc nóng nhất, bạn thường làm gì đầu tiên? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-19"
+  },
+  {
+   "num": 7,
+   "series": 1,
+   "title": "Mất giá giữa đám đông",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 4,
+   "date": "20/12/2026",
+   "weekday": "Chủ nhật",
+   "words": 46,
+   "hook": "Đám đông không làm bạn mất giá, chính bạn làm.",
+   "script": "Đám đông không làm bạn mất giá, chính bạn làm. Bạn cố nói to hơn, cố cười lớn hơn, cố chứng tỏ mình đúng giữa bao người. Càng cố, người ta càng thấy bạn đang thiếu tự tin. Giữa đông người, ai điềm người đó thắng.",
+   "points": [
+    "1. Bạn cố nói to hơn, cố cười lớn hơn, cố chứng tỏ mình đúng giữa bao người.",
+    "2. Càng cố, người ta càng thấy bạn đang thiếu tự tin."
+   ],
+   "punchline": "Giữa đông người, ai điềm người đó thắng.",
+   "subs": {
+    "line1": "ĐÁM ĐÔNG KHÔNG LÀM BẠN MẤT GIÁ, CHÍNH BẠN LÀM",
+    "line2": "Bạn cố nói to hơn, cố cười lớn hơn, cố chứng tỏ mình đúng giữa bao người",
+    "line3": "Giữa đông người, ai điềm người đó thắng."
+   },
+   "caption": "Bạn có từng cố gây chú ý giữa đám đông không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-20"
+  },
+  {
+   "num": 8,
+   "series": 1,
+   "title": "Giỏi mà vẫn bị xem nhẹ",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 4,
+   "date": "20/12/2026",
+   "weekday": "Chủ nhật",
+   "words": 44,
+   "hook": "Giỏi thôi chưa đủ để được nể.",
+   "script": "Giỏi thôi chưa đủ để được nể. Nhiều người rất giỏi nhưng vẫn bị xem nhẹ, vì họ nói với thái độ hơn thua. Người ta không nể cái giỏi, người ta nể cách bạn đối xử. Giỏi cộng điềm mới thành khí chất.",
+   "points": [
+    "1. Nhiều người rất giỏi nhưng vẫn bị xem nhẹ, vì họ nói với thái độ hơn thua.",
+    "2. Người ta không nể cái giỏi, người ta nể cách bạn đối xử."
+   ],
+   "punchline": "Giỏi cộng điềm mới thành khí chất.",
+   "subs": {
+    "line1": "GIỎI THÔI CHƯA ĐỦ ĐỂ ĐƯỢC NỂ",
+    "line2": "Nhiều người rất giỏi nhưng vẫn bị xem nhẹ, vì họ nói với thái độ hơn thua",
+    "line3": "Giỏi cộng điềm mới thành khí chất."
+   },
+   "caption": "Bạn nể người giỏi hay người điềm hơn? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-20"
+  },
+  {
+   "num": 9,
+   "series": 1,
+   "title": "Càng nói càng mất giá",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 5,
+   "date": "21/12/2026",
+   "weekday": "Thứ Hai",
+   "words": 44,
+   "hook": "Có những lúc bạn càng nói, bạn càng mất giá.",
+   "script": "Có những lúc bạn càng nói, bạn càng mất giá. Bạn nói để thắng, nhưng người nghe chỉ thấy bạn đang sợ thua. Thắng một cuộc cãi nhau đôi khi là thua cả lòng người. Thắng lời nói, thua lòng người thì được gì?",
+   "points": [
+    "1. Bạn nói để thắng, nhưng người nghe chỉ thấy bạn đang sợ thua.",
+    "2. Thắng một cuộc cãi nhau đôi khi là thua cả lòng người."
+   ],
+   "punchline": "Thắng lời nói, thua lòng người thì được gì?",
+   "subs": {
+    "line1": "CÓ NHỮNG LÚC BẠN CÀNG NÓI, BẠN CÀNG MẤT GIÁ",
+    "line2": "Bạn nói để thắng, nhưng người nghe chỉ thấy bạn đang sợ thua",
+    "line3": "Thắng lời nói, thua lòng người thì được gì?"
+   },
+   "caption": "Bạn từng thắng cãi nhau nhưng mất một mối quan hệ chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-21"
+  },
+  {
+   "num": 10,
+   "series": 1,
+   "title": "Khí chất là thứ người ta nhớ",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 5,
+   "date": "21/12/2026",
+   "weekday": "Thứ Hai",
+   "words": 48,
+   "hook": "Người ta quên bạn nói gì, nhưng nhớ cảm giác khi ở gần bạn.",
+   "script": "Người ta quên bạn nói gì, nhưng nhớ cảm giác khi ở gần bạn. Khí chất không phải giọng nói hay quần áo. Nó là cảm giác bình an bạn tạo ra, ngay cả khi mọi thứ đang căng thẳng. Khí chất là thứ ở lại sau cùng.",
+   "points": [
+    "1. Khí chất không phải giọng nói hay quần áo.",
+    "2. Nó là cảm giác bình an bạn tạo ra, ngay cả khi mọi thứ đang căng thẳng."
+   ],
+   "punchline": "Khí chất là thứ ở lại sau cùng.",
+   "subs": {
+    "line1": "NGƯỜI TA QUÊN BẠN NÓI GÌ, NHƯNG NHỚ CẢM GIÁC KHI Ở GẦN BẠN",
+    "line2": "Khí chất không phải giọng nói hay quần áo",
+    "line3": "Khí chất là thứ ở lại sau cùng."
+   },
+   "caption": "Người điềm nhất bạn từng gặp là ai? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-21"
+  },
+  {
+   "num": 11,
+   "series": 2,
+   "title": "Bị chê một câu",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 6,
+   "date": "22/12/2026",
+   "weekday": "Thứ Ba",
+   "words": 44,
+   "hook": "Bị chê một câu, đừng vội trả lời.",
+   "script": "Bị chê một câu, đừng vội trả lời. Người chê bạn đang chờ bạn phản ứng. Bạn im lặng ba giây, bạn đã thắng. Bạn cãi lại, bạn đã bước vào trò chơi của họ. Ai điềm hơn, người đó dẫn dắt cuộc chơi.",
+   "points": [
+    "1. Người chê bạn đang chờ bạn phản ứng.",
+    "2. Bạn im lặng ba giây, bạn đã thắng.",
+    "3. Bạn cãi lại, bạn đã bước vào trò chơi của họ."
+   ],
+   "punchline": "Ai điềm hơn, người đó dẫn dắt cuộc chơi.",
+   "subs": {
+    "line1": "BỊ CHÊ MỘT CÂU, ĐỪNG VỘI TRẢ LỜI",
+    "line2": "Người chê bạn đang chờ bạn phản ứng",
+    "line3": "Ai điềm hơn, người đó dẫn dắt cuộc chơi."
+   },
+   "caption": "Bị chê, bạn thường im hay cãi? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-22"
+  },
+  {
+   "num": 12,
+   "series": 2,
+   "title": "Khi người ta cố tình chọc",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 6,
+   "date": "22/12/2026",
+   "weekday": "Thứ Ba",
+   "words": 46,
+   "hook": "Có người không muốn góp ý, họ chỉ muốn chọc bạn nổi giận.",
+   "script": "Có người không muốn góp ý, họ chỉ muốn chọc bạn nổi giận. Nếu bạn nổi giận, họ đạt được mục đích. Nếu bạn cười nhẹ và đi tiếp, họ tự thấy mình nhỏ bé. Đừng diễn vai mà người ta đã viết sẵn cho bạn.",
+   "points": [
+    "1. Nếu bạn nổi giận, họ đạt được mục đích.",
+    "2. Nếu bạn cười nhẹ và đi tiếp, họ tự thấy mình nhỏ bé."
+   ],
+   "punchline": "Đừng diễn vai mà người ta đã viết sẵn cho bạn.",
+   "subs": {
+    "line1": "CÓ NGƯỜI KHÔNG MUỐN GÓP Ý, HỌ CHỈ MUỐN CHỌC BẠN NỔI GIẬN",
+    "line2": "Nếu bạn nổi giận, họ đạt được mục đích",
+    "line3": "Đừng diễn vai mà người ta đã viết sẵn cho bạn."
+   },
+   "caption": "Bạn có nhận ra ai đang cố chọc mình không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-22"
+  },
+  {
+   "num": 13,
+   "series": 2,
+   "title": "Tự ái trong công việc",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 7,
+   "date": "23/12/2026",
+   "weekday": "Thứ Tư",
+   "words": 49,
+   "hook": "Bị sếp chê trước mặt mọi người, bạn sẽ làm gì?",
+   "script": "Bị sếp chê trước mặt mọi người, bạn sẽ làm gì? Nhiều người chọn cãi để giữ mặt mũi, nhưng lại mất mặt mũi hơn. Người khôn chọn ghi nhận, sửa sau, và giữ vị thế của mình. Giữ vị thế quan trọng hơn giữ mặt mũi phút chốc.",
+   "points": [
+    "1. Nhiều người chọn cãi để giữ mặt mũi, nhưng lại mất mặt mũi hơn.",
+    "2. Người khôn chọn ghi nhận, sửa sau, và giữ vị thế của mình."
+   ],
+   "punchline": "Giữ vị thế quan trọng hơn giữ mặt mũi phút chốc.",
+   "subs": {
+    "line1": "BỊ SẾP CHÊ TRƯỚC MẶT MỌI NGƯỜI, BẠN SẼ LÀM GÌ?",
+    "line2": "Nhiều người chọn cãi để giữ mặt mũi, nhưng lại mất mặt mũi hơn",
+    "line3": "Giữ vị thế quan trọng hơn giữ mặt mũi phút chốc."
+   },
+   "caption": "Bạn từng bị chê trước đám đông chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-23"
+  },
+  {
+   "num": 14,
+   "series": 2,
+   "title": "Bị bạn bè nói xấu",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 7,
+   "date": "23/12/2026",
+   "weekday": "Thứ Tư",
+   "words": 41,
+   "hook": "Nghe bạn mình nói xấu, đừng vội đi hỏi cho ra lẽ.",
+   "script": "Nghe bạn mình nói xấu, đừng vội đi hỏi cho ra lẽ. Càng hỏi, câu chuyện càng lan rộng. Bạn im lặng làm việc, kết quả của bạn sẽ trả lời thay bạn. Làm tốt là câu trả lời sang nhất.",
+   "points": [
+    "1. Càng hỏi, câu chuyện càng lan rộng.",
+    "2. Bạn im lặng làm việc, kết quả của bạn sẽ trả lời thay bạn."
+   ],
+   "punchline": "Làm tốt là câu trả lời sang nhất.",
+   "subs": {
+    "line1": "NGHE BẠN MÌNH NÓI XẤU, ĐỪNG VỘI ĐI HỎI CHO RA LẼ",
+    "line2": "Càng hỏi, câu chuyện càng lan rộng",
+    "line3": "Làm tốt là câu trả lời sang nhất."
+   },
+   "caption": "Bạn chọn đối chất hay im lặng làm việc? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-23"
+  },
+  {
+   "num": 15,
+   "series": 2,
+   "title": "Khi bị so sánh",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 8,
+   "date": "24/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 45,
+   "hook": "Bị so sánh với người khác, đừng vội chứng minh bạn hơn.",
+   "script": "Bị so sánh với người khác, đừng vội chứng minh bạn hơn. So sánh là cái bẫy. Bạn càng chạy theo nó, bạn càng quên mình đang đi đâu. Hãy nhìn vào con đường của chính mình. Đừng sống bằng thước đo của người khác.",
+   "points": [
+    "1. So sánh là cái bẫy.",
+    "2. Bạn càng chạy theo nó, bạn càng quên mình đang đi đâu.",
+    "3. Hãy nhìn vào con đường của chính mình."
+   ],
+   "punchline": "Đừng sống bằng thước đo của người khác.",
+   "subs": {
+    "line1": "BỊ SO SÁNH VỚI NGƯỜI KHÁC, ĐỪNG VỘI CHỨNG MINH BẠN HƠN",
+    "line2": "So sánh là cái bẫy",
+    "line3": "Đừng sống bằng thước đo của người khác."
+   },
+   "caption": "Bạn từng bị so sánh với ai nhiều nhất? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-24"
+  },
+  {
+   "num": 16,
+   "series": 2,
+   "title": "Bị hiểu lầm vì một câu nói",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 8,
+   "date": "24/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 40,
+   "hook": "Bị hiểu lầm, đừng vội thanh minh ngay lập tức.",
+   "script": "Bị hiểu lầm, đừng vội thanh minh ngay lập tức. Người đang giận sẽ không nghe bạn giải thích. Hãy để họ nguội lại, để sự thật có thời gian lên tiếng. Giải thích đúng lúc mới có giá trị.",
+   "points": [
+    "1. Người đang giận sẽ không nghe bạn giải thích.",
+    "2. Hãy để họ nguội lại, để sự thật có thời gian lên tiếng."
+   ],
+   "punchline": "Giải thích đúng lúc mới có giá trị.",
+   "subs": {
+    "line1": "BỊ HIỂU LẦM, ĐỪNG VỘI THANH MINH NGAY LẬP TỨC",
+    "line2": "Người đang giận sẽ không nghe bạn giải thích",
+    "line3": "Giải thích đúng lúc mới có giá trị."
+   },
+   "caption": "Bạn có hay thanh minh ngay khi bị hiểu lầm không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-24"
+  },
+  {
+   "num": 17,
+   "series": 2,
+   "title": "Khi bị coi thường",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 9,
+   "date": "25/12/2026",
+   "weekday": "Thứ Sáu",
+   "words": 42,
+   "hook": "Bị coi thường, đừng cố tỏ ra mình quan trọng.",
+   "script": "Bị coi thường, đừng cố tỏ ra mình quan trọng. Người coi thường bạn đang chờ bạn chứng tỏ. Bạn càng chứng tỏ, họ càng coi thường. Bạn sống tốt, họ tự phải nhìn lại. Giá trị không cần phải hét lên.",
+   "points": [
+    "1. Người coi thường bạn đang chờ bạn chứng tỏ.",
+    "2. Bạn càng chứng tỏ, họ càng coi thường.",
+    "3. Bạn sống tốt, họ tự phải nhìn lại."
+   ],
+   "punchline": "Giá trị không cần phải hét lên.",
+   "subs": {
+    "line1": "BỊ COI THƯỜNG, ĐỪNG CỐ TỎ RA MÌNH QUAN TRỌNG",
+    "line2": "Người coi thường bạn đang chờ bạn chứng tỏ",
+    "line3": "Giá trị không cần phải hét lên."
+   },
+   "caption": "Bạn làm gì khi bị ai đó coi thường? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-25"
+  },
+  {
+   "num": 18,
+   "series": 2,
+   "title": "Tự ái với người thân",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 9,
+   "date": "25/12/2026",
+   "weekday": "Thứ Sáu",
+   "words": 46,
+   "hook": "Với người thân, tự ái càng dễ làm bạn mất giá.",
+   "script": "Với người thân, tự ái càng dễ làm bạn mất giá. Một câu nói nặng trong lúc giận có thể khiến người thân nhớ cả năm. Người điềm không phải không buồn, mà là biết chọn lời. Thương nhau thì đừng nói lời làm đau nhau.",
+   "points": [
+    "1. Một câu nói nặng trong lúc giận có thể khiến người thân nhớ cả năm.",
+    "2. Người điềm không phải không buồn, mà là biết chọn lời."
+   ],
+   "punchline": "Thương nhau thì đừng nói lời làm đau nhau.",
+   "subs": {
+    "line1": "VỚI NGƯỜI THÂN, TỰ ÁI CÀNG DỄ LÀM BẠN MẤT GIÁ",
+    "line2": "Một câu nói nặng trong lúc giận có thể khiến người thân nhớ cả năm",
+    "line3": "Thương nhau thì đừng nói lời làm đau nhau."
+   },
+   "caption": "Bạn từng nói lời làm người thân buồn chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-25"
+  },
+  {
+   "num": 19,
+   "series": 2,
+   "title": "Khi bị chê ngoại hình",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 10,
+   "date": "26/12/2026",
+   "weekday": "Thứ Bảy",
+   "words": 45,
+   "hook": "Bị chê ngoại hình, đừng vội thay đổi để vừa lòng họ.",
+   "script": "Bị chê ngoại hình, đừng vội thay đổi để vừa lòng họ. Người chê bạn hôm nay, ngày mai sẽ chê thứ khác. Bạn thay đổi vì họ, bạn sẽ không bao giờ đủ tốt trong mắt họ. Bạn đủ tốt, không cần ai duyệt.",
+   "points": [
+    "1. Người chê bạn hôm nay, ngày mai sẽ chê thứ khác.",
+    "2. Bạn thay đổi vì họ, bạn sẽ không bao giờ đủ tốt trong mắt họ."
+   ],
+   "punchline": "Bạn đủ tốt, không cần ai duyệt.",
+   "subs": {
+    "line1": "BỊ CHÊ NGOẠI HÌNH, ĐỪNG VỘI THAY ĐỔI ĐỂ VỪA LÒNG HỌ",
+    "line2": "Người chê bạn hôm nay, ngày mai sẽ chê thứ khác",
+    "line3": "Bạn đủ tốt, không cần ai duyệt."
+   },
+   "caption": "Bạn có từng thay đổi vì một lời chê không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-26"
+  },
+  {
+   "num": 20,
+   "series": 2,
+   "title": "Tự ái và lòng tự trọng",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 10,
+   "date": "26/12/2026",
+   "weekday": "Thứ Bảy",
+   "words": 54,
+   "hook": "Phân biệt tự ái và lòng tự trọng, hai thứ này khác nhau hoàn toàn.",
+   "script": "Phân biệt tự ái và lòng tự trọng, hai thứ này khác nhau hoàn toàn. Tự trọng là bạn biết mình đáng giá bao nhiêu và không hạ thấp mình. Tự ái là bạn bắt người khác phải công nhận giá trị đó ngay lập tức. Tự trọng thì giữ, tự ái thì bỏ.",
+   "points": [
+    "1. Tự trọng là bạn biết mình đáng giá bao nhiêu và không hạ thấp mình.",
+    "2. Tự ái là bạn bắt người khác phải công nhận giá trị đó ngay lập tức."
+   ],
+   "punchline": "Tự trọng thì giữ, tự ái thì bỏ.",
+   "subs": {
+    "line1": "PHÂN BIỆT TỰ ÁI VÀ LÒNG TỰ TRỌNG, HAI THỨ NÀY KHÁC NHAU HOÀN TOÀN",
+    "line2": "Tự trọng là bạn biết mình đáng giá bao nhiêu và không hạ thấp mình",
+    "line3": "Tự trọng thì giữ, tự ái thì bỏ."
+   },
+   "caption": "Bạn phân biệt được hai thứ này chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-26"
+  },
+  {
+   "num": 21,
+   "series": 3,
+   "title": "Nóng giận 3 giây đầu",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 11,
+   "date": "27/12/2026",
+   "weekday": "Chủ nhật",
+   "words": 48,
+   "hook": "Ba giây đầu khi nóng giận quyết định tất cả.",
+   "script": "Ba giây đầu khi nóng giận quyết định tất cả. Trong ba giây đó, bạn có thể nói một câu làm hỏng mười năm quan hệ. Hãy hít sâu, đặt điện thoại xuống, đừng gõ, đừng nói. Ba giây im lặng cứu được cả một mối quan hệ.",
+   "points": [
+    "1. Trong ba giây đó, bạn có thể nói một câu làm hỏng mười năm quan hệ.",
+    "2. Hãy hít sâu, đặt điện thoại xuống, đừng gõ, đừng nói."
+   ],
+   "punchline": "Ba giây im lặng cứu được cả một mối quan hệ.",
+   "subs": {
+    "line1": "BA GIÂY ĐẦU KHI NÓNG GIẬN QUYẾT ĐỊNH TẤT CẢ",
+    "line2": "Trong ba giây đó, bạn có thể nói một câu làm hỏng mười năm quan hệ",
+    "line3": "Ba giây im lặng cứu được cả một mối quan hệ."
+   },
+   "caption": "Bạn làm gì trong ba giây đầu khi giận? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-27"
+  },
+  {
+   "num": 22,
+   "series": 3,
+   "title": "Nóng giận trong tin nhắn",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 11,
+   "date": "27/12/2026",
+   "weekday": "Chủ nhật",
+   "words": 41,
+   "hook": "Đừng bao giờ trả lời tin nhắn khi đang giận.",
+   "script": "Đừng bao giờ trả lời tin nhắn khi đang giận. Tin nhắn lúc giận không có giọng nói, không có ánh mắt, chỉ còn chữ lạnh lùng. Người đọc sẽ hiểu theo hướng tệ nhất. Muốn nói, hãy để mai nói.",
+   "points": [
+    "1. Tin nhắn lúc giận không có giọng nói, không có ánh mắt, chỉ còn chữ lạnh lùng.",
+    "2. Người đọc sẽ hiểu theo hướng tệ nhất."
+   ],
+   "punchline": "Muốn nói, hãy để mai nói.",
+   "subs": {
+    "line1": "ĐỪNG BAO GIỜ TRẢ LỜI TIN NHẮN KHI ĐANG GIẬN",
+    "line2": "Tin nhắn lúc giận không có giọng nói, không có ánh mắt, chỉ còn chữ lạnh lùng",
+    "line3": "Muốn nói, hãy để mai nói."
+   },
+   "caption": "Bạn từng gửi tin nhắn lúc giận rồi hối hận chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-27"
+  },
+  {
+   "num": 23,
+   "series": 3,
+   "title": "Giận mà vẫn nói nhẹ",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 12,
+   "date": "28/12/2026",
+   "weekday": "Thứ Hai",
+   "words": 44,
+   "hook": "Người mạnh không phải người nói to nhất khi giận.",
+   "script": "Người mạnh không phải người nói to nhất khi giận. Người mạnh là người giận mà vẫn nói nhẹ, vẫn rõ ràng, vẫn không xúc phạm ai. Giọng nhẹ nhưng lời có sức nặng. Giận mà vẫn tử tế, đó mới là đẳng cấp.",
+   "points": [
+    "1. Người mạnh là người giận mà vẫn nói nhẹ, vẫn rõ ràng, vẫn không xúc phạm ai.",
+    "2. Giọng nhẹ nhưng lời có sức nặng."
+   ],
+   "punchline": "Giận mà vẫn tử tế, đó mới là đẳng cấp.",
+   "subs": {
+    "line1": "NGƯỜI MẠNH KHÔNG PHẢI NGƯỜI NÓI TO NHẤT KHI GIẬN",
+    "line2": "Người mạnh là người giận mà vẫn nói nhẹ, vẫn rõ ràng, vẫn không xúc phạm ai",
+    "line3": "Giận mà vẫn tử tế, đó mới là đẳng cấp."
+   },
+   "caption": "Bạn có giữ được giọng nhẹ khi giận không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-28"
+  },
+  {
+   "num": 24,
+   "series": 3,
+   "title": "Nóng giận với người yếu hơn",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 12,
+   "date": "28/12/2026",
+   "weekday": "Thứ Hai",
+   "words": 46,
+   "hook": "Giận với người yếu hơn mình không làm bạn mạnh hơn.",
+   "script": "Giận với người yếu hơn mình không làm bạn mạnh hơn. Nó chỉ cho thấy bạn đang trút giận lên chỗ dễ nhất. Người mạnh dám điềm tĩnh với người yếu và dám thẳng thắn với người mạnh. Mạnh là bảo vệ, không phải áp đảo.",
+   "points": [
+    "1. Nó chỉ cho thấy bạn đang trút giận lên chỗ dễ nhất.",
+    "2. Người mạnh dám điềm tĩnh với người yếu và dám thẳng thắn với người mạnh."
+   ],
+   "punchline": "Mạnh là bảo vệ, không phải áp đảo.",
+   "subs": {
+    "line1": "GIẬN VỚI NGƯỜI YẾU HƠN MÌNH KHÔNG LÀM BẠN MẠNH HƠN",
+    "line2": "Nó chỉ cho thấy bạn đang trút giận lên chỗ dễ nhất",
+    "line3": "Mạnh là bảo vệ, không phải áp đảo."
+   },
+   "caption": "Bạn có từng trút giận lên người không liên quan không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-28"
+  },
+  {
+   "num": 25,
+   "series": 3,
+   "title": "Khi bị chọc giận trong họp",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 13,
+   "date": "29/12/2026",
+   "weekday": "Thứ Ba",
+   "words": 45,
+   "hook": "Bị chọc giận trong cuộc họp, đừng biến mình thành tâm điểm.",
+   "script": "Bị chọc giận trong cuộc họp, đừng biến mình thành tâm điểm. Ai cũng đang nhìn. Bạn nổi giận, họ nhớ bạn mất kiểm soát. Bạn cười nhẹ và quay lại việc chính, họ nể bạn. Trong họp, ai điềm người đó có tiếng nói.",
+   "points": [
+    "1. Ai cũng đang nhìn.",
+    "2. Bạn nổi giận, họ nhớ bạn mất kiểm soát.",
+    "3. Bạn cười nhẹ và quay lại việc chính, họ nể bạn."
+   ],
+   "punchline": "Trong họp, ai điềm người đó có tiếng nói.",
+   "subs": {
+    "line1": "BỊ CHỌC GIẬN TRONG CUỘC HỌP, ĐỪNG BIẾN MÌNH THÀNH TÂM ĐIỂM",
+    "line2": "Ai cũng đang nhìn",
+    "line3": "Trong họp, ai điềm người đó có tiếng nói."
+   },
+   "caption": "Bạn từng mất bình tĩnh trong cuộc họp chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-29"
+  },
+  {
+   "num": 26,
+   "series": 3,
+   "title": "Giận nhưng không nói lời tuyệt tình",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 13,
+   "date": "29/12/2026",
+   "weekday": "Thứ Ba",
+   "words": 45,
+   "hook": "Lúc giận, đừng nói những câu không rút lại được.",
+   "script": "Lúc giận, đừng nói những câu không rút lại được. Câu nói chúng ta chấm dứt, tôi không cần bạn nữa, nói ra thì dễ, rút lại thì khó. Giận rồi sẽ hết, nhưng lời nói thì ở lại. Đừng đốt cầu khi đang giận.",
+   "points": [
+    "1. Câu nói chúng ta chấm dứt, tôi không cần bạn nữa, nói ra thì dễ, rút lại thì khó.",
+    "2. Giận rồi sẽ hết, nhưng lời nói thì ở lại."
+   ],
+   "punchline": "Đừng đốt cầu khi đang giận.",
+   "subs": {
+    "line1": "LÚC GIẬN, ĐỪNG NÓI NHỮNG CÂU KHÔNG RÚT LẠI ĐƯỢC",
+    "line2": "Câu nói chúng ta chấm dứt, tôi không cần bạn nữa, nói ra thì dễ, rút lại thì khó",
+    "line3": "Đừng đốt cầu khi đang giận."
+   },
+   "caption": "Bạn từng nói lời tuyệt tình lúc giận chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-29"
+  },
+  {
+   "num": 27,
+   "series": 3,
+   "title": "Nóng giận và sự im lặng",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 14,
+   "date": "30/12/2026",
+   "weekday": "Thứ Tư",
+   "words": 46,
+   "hook": "Im lặng khi giận không phải thua, mà là đang bảo vệ mình.",
+   "script": "Im lặng khi giận không phải thua, mà là đang bảo vệ mình. Bạn im lặng không phải vì không có gì để nói, mà vì bạn biết nói lúc này chỉ làm mọi thứ tệ hơn. Im lặng đúng lúc là một loại trí tuệ.",
+   "points": [
+    "1. Bạn im lặng không phải vì không có gì để nói.",
+    "2. mà vì bạn biết nói lúc này chỉ làm mọi thứ tệ hơn.."
+   ],
+   "punchline": "Im lặng đúng lúc là một loại trí tuệ.",
+   "subs": {
+    "line1": "IM LẶNG KHI GIẬN KHÔNG PHẢI THUA, MÀ LÀ ĐANG BẢO VỆ MÌNH",
+    "line2": "Bạn im lặng không phải vì không có gì để nói",
+    "line3": "Im lặng đúng lúc là một loại trí tuệ."
+   },
+   "caption": "Im lặng khi giận, bạn thấy khó nhất ở đâu? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-30"
+  },
+  {
+   "num": 28,
+   "series": 3,
+   "title": "Sau cơn giận",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 14,
+   "date": "30/12/2026",
+   "weekday": "Thứ Tư",
+   "words": 47,
+   "hook": "Sau cơn giận, đừng giả vờ như không có gì.",
+   "script": "Sau cơn giận, đừng giả vờ như không có gì. Hãy quay lại, nói một câu xin lỗi ngắn gọn nếu bạn sai, hoặc nói rõ quan điểm khi đã bình tĩnh. Người ta nể người biết chịu trách nhiệm. Dám quay lại mới là người lớn.",
+   "points": [
+    "1. Hãy quay lại, nói một câu xin lỗi ngắn gọn nếu bạn sai, hoặc nói rõ quan điểm khi đã bình tĩnh.",
+    "2. Người ta nể người biết chịu trách nhiệm."
+   ],
+   "punchline": "Dám quay lại mới là người lớn.",
+   "subs": {
+    "line1": "SAU CƠN GIẬN, ĐỪNG GIẢ VỜ NHƯ KHÔNG CÓ GÌ",
+    "line2": "Hãy quay lại, nói một câu xin lỗi ngắn gọn nếu bạn sai, hoặc nói rõ quan điểm khi đã bình tĩnh",
+    "line3": "Dám quay lại mới là người lớn."
+   },
+   "caption": "Bạn có dám quay lại xin lỗi sau khi giận không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-30"
+  },
+  {
+   "num": 29,
+   "series": 3,
+   "title": "Luyện không nóng vội",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 15,
+   "date": "31/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 48,
+   "hook": "Không ai sinh ra đã điềm tĩnh, tất cả đều phải luyện.",
+   "script": "Không ai sinh ra đã điềm tĩnh, tất cả đều phải luyện. Mỗi lần bạn muốn phản ứng vội, hãy tập dừng lại năm giây. Lần một khó, lần mười dễ hơn, lần một trăm thành thói quen. Điềm tĩnh là một cơ bắp, càng luyện càng khỏe.",
+   "points": [
+    "1. Mỗi lần bạn muốn phản ứng vội, hãy tập dừng lại năm giây.",
+    "2. Lần một khó, lần mười dễ hơn, lần một trăm thành thói quen."
+   ],
+   "punchline": "Điềm tĩnh là một cơ bắp, càng luyện càng khỏe.",
+   "subs": {
+    "line1": "KHÔNG AI SINH RA ĐÃ ĐIỀM TĨNH, TẤT CẢ ĐỀU PHẢI LUYỆN",
+    "line2": "Mỗi lần bạn muốn phản ứng vội, hãy tập dừng lại năm giây",
+    "line3": "Điềm tĩnh là một cơ bắp, càng luyện càng khỏe."
+   },
+   "caption": "Bạn sẵn sàng luyện năm giây dừng lại không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-31"
+  },
+  {
+   "num": 30,
+   "series": 3,
+   "title": "Giận là tín hiệu",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 15,
+   "date": "31/12/2026",
+   "weekday": "Thứ Năm",
+   "words": 48,
+   "hook": "Giận không xấu, giận là tín hiệu cho bạn biết điều gì quan trọng với mình.",
+   "script": "Giận không xấu, giận là tín hiệu cho bạn biết điều gì quan trọng với mình. Vấn đề không phải bạn có giận hay không, mà là bạn để cơn giận lái xe hay bạn là người cầm lái. Đừng để cơn giận cầm lái cuộc đời bạn.",
+   "points": [
+    "1. Vấn đề không phải bạn có giận hay không.",
+    "2. mà là bạn để cơn giận lái xe hay bạn là người cầm lái.."
+   ],
+   "punchline": "Đừng để cơn giận cầm lái cuộc đời bạn.",
+   "subs": {
+    "line1": "GIẬN KHÔNG XẤU, GIẬN LÀ TÍN HIỆU CHO BẠN BIẾT ĐIỀU GÌ QUAN TRỌNG VỚI MÌNH",
+    "line2": "Vấn đề không phải bạn có giận hay không",
+    "line3": "Đừng để cơn giận cầm lái cuộc đời bạn."
+   },
+   "caption": "Cơn giận của bạn thường báo hiệu điều gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2026-12-31"
+  },
+  {
+   "num": 31,
+   "series": 4,
+   "title": "Giữa đám đông, đừng cố thắng",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 16,
+   "date": "01/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 50,
+   "hook": "Giữa đám đông, người cố thắng thường là người thua đầu tiên.",
+   "script": "Giữa đám đông, người cố thắng thường là người thua đầu tiên. Bạn nói to để át người khác, người ta chỉ thấy bạn đang thiếu tự tin. Người có giá nói vừa đủ nghe, và để người khác muốn nghe tiếp. Nói vừa đủ nghe mới là nghệ thuật.",
+   "points": [
+    "1. Bạn nói to để át người khác, người ta chỉ thấy bạn đang thiếu tự tin.",
+    "2. Người có giá nói vừa đủ nghe, và để người khác muốn nghe tiếp."
+   ],
+   "punchline": "Nói vừa đủ nghe mới là nghệ thuật.",
+   "subs": {
+    "line1": "GIỮA ĐÁM ĐÔNG, NGƯỜI CỐ THẮNG THƯỜNG LÀ NGƯỜI THUA ĐẦU TIÊN",
+    "line2": "Bạn nói to để át người khác, người ta chỉ thấy bạn đang thiếu tự tin",
+    "line3": "Nói vừa đủ nghe mới là nghệ thuật."
+   },
+   "caption": "Bạn có hay nói to để át người khác không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-01"
+  },
+  {
+   "num": 32,
+   "series": 4,
+   "title": "Đừng kể xấu ai giữa đông người",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 16,
+   "date": "01/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 48,
+   "hook": "Đừng bao giờ kể xấu một người khi đang ở giữa đám đông.",
+   "script": "Đừng bao giờ kể xấu một người khi đang ở giữa đám đông. Bạn nghĩ mình đang hài hước, nhưng người nghe sẽ nghĩ hôm nay bạn nói xấu người khác, ngày mai bạn sẽ nói xấu họ. Nói xấu người vắng mặt là tự hạ giá mình.",
+   "points": [
+    "1. Bạn nghĩ mình đang hài hước.",
+    "2. nhưng người nghe sẽ nghĩ hôm nay bạn nói xấu người khác.",
+    "3. ngày mai bạn sẽ nói xấu họ.."
+   ],
+   "punchline": "Nói xấu người vắng mặt là tự hạ giá mình.",
+   "subs": {
+    "line1": "ĐỪNG BAO GIỜ KỂ XẤU MỘT NGƯỜI KHI ĐANG Ở GIỮA ĐÁM ĐÔNG",
+    "line2": "Bạn nghĩ mình đang hài hước",
+    "line3": "Nói xấu người vắng mặt là tự hạ giá mình."
+   },
+   "caption": "Bạn từng nghe ai nói xấu giữa đám đông chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-01"
+  },
+  {
+   "num": 33,
+   "series": 4,
+   "title": "Khi bị bẽ mặt trước nhiều người",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 17,
+   "date": "02/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 45,
+   "hook": "Bị bẽ mặt trước đám đông, phản ứng của bạn quyết định tất cả.",
+   "script": "Bị bẽ mặt trước đám đông, phản ứng của bạn quyết định tất cả. Nếu bạn cười nhẹ và tiếp tục, người ta sẽ quên sau năm phút. Nếu bạn nổi giận, người ta sẽ nhớ cả năm. Cười nhẹ một cái, rồi đi tiếp.",
+   "points": [
+    "1. Nếu bạn cười nhẹ và tiếp tục, người ta sẽ quên sau năm phút.",
+    "2. Nếu bạn nổi giận, người ta sẽ nhớ cả năm."
+   ],
+   "punchline": "Cười nhẹ một cái, rồi đi tiếp.",
+   "subs": {
+    "line1": "BỊ BẼ MẶT TRƯỚC ĐÁM ĐÔNG, PHẢN ỨNG CỦA BẠN QUYẾT ĐỊNH TẤT CẢ",
+    "line2": "Nếu bạn cười nhẹ và tiếp tục, người ta sẽ quên sau năm phút",
+    "line3": "Cười nhẹ một cái, rồi đi tiếp."
+   },
+   "caption": "Bạn từng bị bẽ mặt trước nhiều người chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-02"
+  },
+  {
+   "num": 34,
+   "series": 4,
+   "title": "Đừng cố hài hước bằng cách hạ thấp mình",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 17,
+   "date": "02/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 47,
+   "hook": "Đừng cố gây cười bằng cách tự hạ thấp mình.",
+   "script": "Đừng cố gây cười bằng cách tự hạ thấp mình. Người ta cười lúc đó, nhưng sau đó họ sẽ không còn coi trọng bạn nữa. Hài hước thật là làm người khác vui mà không cần hạ thấp ai. Vui thôi, đừng tự hạ giá mình.",
+   "points": [
+    "1. Người ta cười lúc đó, nhưng sau đó họ sẽ không còn coi trọng bạn nữa.",
+    "2. Hài hước thật là làm người khác vui mà không cần hạ thấp ai."
+   ],
+   "punchline": "Vui thôi, đừng tự hạ giá mình.",
+   "subs": {
+    "line1": "ĐỪNG CỐ GÂY CƯỜI BẰNG CÁCH TỰ HẠ THẤP MÌNH",
+    "line2": "Người ta cười lúc đó, nhưng sau đó họ sẽ không còn coi trọng bạn nữa",
+    "line3": "Vui thôi, đừng tự hạ giá mình."
+   },
+   "caption": "Bạn có hay tự hạ mình để gây cười không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-02"
+  },
+  {
+   "num": 35,
+   "series": 4,
+   "title": "Người điềm giữa đám đông",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 18,
+   "date": "03/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 44,
+   "hook": "Bạn có để ý người điềm nhất trong phòng thường là người được nghe nhất không?",
+   "script": "Bạn có để ý người điềm nhất trong phòng thường là người được nghe nhất không? Họ không chen ngang, không nói to, không cố gây chú ý. Nhưng khi họ nói, cả phòng im lặng. Điềm là một loại sức hút thầm lặng.",
+   "points": [
+    "1. Họ không chen ngang, không nói to, không cố gây chú ý.",
+    "2. Nhưng khi họ nói, cả phòng im lặng."
+   ],
+   "punchline": "Điềm là một loại sức hút thầm lặng.",
+   "subs": {
+    "line1": "BẠN CÓ ĐỂ Ý NGƯỜI ĐIỀM NHẤT TRONG PHÒNG THƯỜNG LÀ NGƯỜI ĐƯỢC NGHE NHẤT KHÔNG?",
+    "line2": "Họ không chen ngang, không nói to, không cố gây chú ý",
+    "line3": "Điềm là một loại sức hút thầm lặng."
+   },
+   "caption": "Người điềm nhất bạn từng gặp có đặc điểm gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-03"
+  },
+  {
+   "num": 36,
+   "series": 4,
+   "title": "Khi mọi người đang tranh cãi",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 18,
+   "date": "03/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 40,
+   "hook": "Khi mọi người đang tranh cãi, đừng vội nhảy vào chọn phe.",
+   "script": "Khi mọi người đang tranh cãi, đừng vội nhảy vào chọn phe. Người nhảy vào sớm nhất thường là người hối hận sớm nhất. Hãy nghe đủ, hiểu đủ, rồi mới nói nếu cần nói. Nghe đủ rồi hãy nói.",
+   "points": [
+    "1. Người nhảy vào sớm nhất thường là người hối hận sớm nhất.",
+    "2. Hãy nghe đủ, hiểu đủ, rồi mới nói nếu cần nói."
+   ],
+   "punchline": "Nghe đủ rồi hãy nói.",
+   "subs": {
+    "line1": "KHI MỌI NGƯỜI ĐANG TRANH CÃI, ĐỪNG VỘI NHẢY VÀO CHỌN PHE",
+    "line2": "Người nhảy vào sớm nhất thường là người hối hận sớm nhất",
+    "line3": "Nghe đủ rồi hãy nói."
+   },
+   "caption": "Bạn có hay nhảy vào tranh cãi của người khác không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-03"
+  },
+  {
+   "num": 37,
+   "series": 4,
+   "title": "Đừng khoe giữa đám đông",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 19,
+   "date": "04/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 41,
+   "hook": "Đừng khoe thành tích giữa đám đông nếu không ai hỏi.",
+   "script": "Đừng khoe thành tích giữa đám đông nếu không ai hỏi. Bạn khoe để được ngưỡng mộ, nhưng người ta chỉ thấy bạn đang cần được công nhận. Hãy để thành quả tự nói. Để thành quả tự nói thay bạn.",
+   "points": [
+    "1. Bạn khoe để được ngưỡng mộ, nhưng người ta chỉ thấy bạn đang cần được công nhận.",
+    "2. Hãy để thành quả tự nói."
+   ],
+   "punchline": "Để thành quả tự nói thay bạn.",
+   "subs": {
+    "line1": "ĐỪNG KHOE THÀNH TÍCH GIỮA ĐÁM ĐÔNG NẾU KHÔNG AI HỎI",
+    "line2": "Bạn khoe để được ngưỡng mộ, nhưng người ta chỉ thấy bạn đang cần được công nhận",
+    "line3": "Để thành quả tự nói thay bạn."
+   },
+   "caption": "Bạn nghĩ khoe đúng lúc và khoe quá đà khác nhau ở đâu? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-04"
+  },
+  {
+   "num": 38,
+   "series": 4,
+   "title": "Khi bạn là tâm điểm",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 19,
+   "date": "04/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 45,
+   "hook": "Khi bạn là tâm điểm, hãy nói ít hơn bình thường.",
+   "script": "Khi bạn là tâm điểm, hãy nói ít hơn bình thường. Càng được chú ý, càng dễ nói hớ. Người khôn biết lúc nào nên dừng lại, để người khác còn muốn nghe mình lần sau. Được chú ý là lúc cần cẩn thận nhất.",
+   "points": [
+    "1. Càng được chú ý, càng dễ nói hớ.",
+    "2. Người khôn biết lúc nào nên dừng lại, để người khác còn muốn nghe mình lần sau."
+   ],
+   "punchline": "Được chú ý là lúc cần cẩn thận nhất.",
+   "subs": {
+    "line1": "KHI BẠN LÀ TÂM ĐIỂM, HÃY NÓI ÍT HƠN BÌNH THƯỜNG",
+    "line2": "Càng được chú ý, càng dễ nói hớ",
+    "line3": "Được chú ý là lúc cần cẩn thận nhất."
+   },
+   "caption": "Khi được chú ý, bạn nói nhiều hơn hay ít hơn? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-04"
+  },
+  {
+   "num": 39,
+   "series": 4,
+   "title": "Giữa đám đông, giữ ánh mắt",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 20,
+   "date": "05/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 49,
+   "hook": "Giữa đám đông, hãy giữ ánh mắt bình tĩnh và nụ cười nhẹ.",
+   "script": "Giữa đám đông, hãy giữ ánh mắt bình tĩnh và nụ cười nhẹ. Ánh mắt vội vàng, liếc ngang liếc dọc tố cáo bạn đang lo lắng. Ánh mắt bình tĩnh cho người khác cảm giác bạn đang làm chủ. Ánh mắt bình tĩnh là một loại vị thế.",
+   "points": [
+    "1. Ánh mắt vội vàng, liếc ngang liếc dọc tố cáo bạn đang lo lắng.",
+    "2. Ánh mắt bình tĩnh cho người khác cảm giác bạn đang làm chủ."
+   ],
+   "punchline": "Ánh mắt bình tĩnh là một loại vị thế.",
+   "subs": {
+    "line1": "GIỮA ĐÁM ĐÔNG, HÃY GIỮ ÁNH MẮT BÌNH TĨNH VÀ NỤ CƯỜI NHẸ",
+    "line2": "Ánh mắt vội vàng, liếc ngang liếc dọc tố cáo bạn đang lo lắng",
+    "line3": "Ánh mắt bình tĩnh là một loại vị thế."
+   },
+   "caption": "Bạn có để ý ánh mắt của mình khi đông người không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-05"
+  },
+  {
+   "num": 40,
+   "series": 4,
+   "title": "Rời đám đông đúng lúc",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 20,
+   "date": "05/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 53,
+   "hook": "Biết rời đám đông đúng lúc cũng là khí chất.",
+   "script": "Biết rời đám đông đúng lúc cũng là khí chất. Không phải cuộc vui nào cũng cần ở lại đến cuối. Rời đi khi mình vẫn còn vui, vẫn còn tỉnh táo, người ta sẽ nhớ bạn ở phiên bản đẹp nhất. Rời đi đúng lúc, để người ta còn muốn gặp lại.",
+   "points": [
+    "1. Không phải cuộc vui nào cũng cần ở lại đến cuối.",
+    "2. Rời đi khi mình vẫn còn vui, vẫn còn tỉnh táo, người ta sẽ nhớ bạn ở phiên bản đẹp nhất."
+   ],
+   "punchline": "Rời đi đúng lúc, để người ta còn muốn gặp lại.",
+   "subs": {
+    "line1": "BIẾT RỜI ĐÁM ĐÔNG ĐÚNG LÚC CŨNG LÀ KHÍ CHẤT",
+    "line2": "Không phải cuộc vui nào cũng cần ở lại đến cuối",
+    "line3": "Rời đi đúng lúc, để người ta còn muốn gặp lại."
+   },
+   "caption": "Bạn có biết khi nào nên rời đi không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-05"
+  },
+  {
+   "num": 41,
+   "series": 5,
+   "title": "Giỏi mà không ai nể",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 21,
+   "date": "06/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 49,
+   "hook": "Bạn giỏi, nhưng sao không ai nể bạn?",
+   "script": "Bạn giỏi, nhưng sao không ai nể bạn? Vì bạn giỏi theo cách làm người khác thấy nhỏ bé. Bạn sửa lỗi người khác trước mặt mọi người, bạn nói như thể chỉ mình bạn đúng. Giỏi mà làm người khác nhỏ đi, thì giỏi đó không có giá.",
+   "points": [
+    "1. Vì bạn giỏi theo cách làm người khác thấy nhỏ bé.",
+    "2. Bạn sửa lỗi người khác trước mặt mọi người, bạn nói như thể chỉ mình bạn đúng."
+   ],
+   "punchline": "Giỏi mà làm người khác nhỏ đi, thì giỏi đó không có giá.",
+   "subs": {
+    "line1": "BẠN GIỎI, NHƯNG SAO KHÔNG AI NỂ BẠN?",
+    "line2": "Vì bạn giỏi theo cách làm người khác thấy nhỏ bé",
+    "line3": "Giỏi mà làm người khác nhỏ đi, thì giỏi đó không có giá."
+   },
+   "caption": "Bạn từng gặp người giỏi nhưng khó gần chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-06"
+  },
+  {
+   "num": 42,
+   "series": 5,
+   "title": "Giỏi và khó gần",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 21,
+   "date": "06/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 41,
+   "hook": "Người giỏi mà khó gần thường không phải vì họ kiêu.",
+   "script": "Người giỏi mà khó gần thường không phải vì họ kiêu. Mà vì họ dùng sự giỏi để bảo vệ mình. Họ sợ bị xem thường nên lúc nào cũng phải chứng tỏ. Chứng tỏ càng nhiều, người ta càng xa.",
+   "points": [
+    "1. Mà vì họ dùng sự giỏi để bảo vệ mình.",
+    "2. Họ sợ bị xem thường nên lúc nào cũng phải chứng tỏ."
+   ],
+   "punchline": "Chứng tỏ càng nhiều, người ta càng xa.",
+   "subs": {
+    "line1": "NGƯỜI GIỎI MÀ KHÓ GẦN THƯỜNG KHÔNG PHẢI VÌ HỌ KIÊU",
+    "line2": "Mà vì họ dùng sự giỏi để bảo vệ mình",
+    "line3": "Chứng tỏ càng nhiều, người ta càng xa."
+   },
+   "caption": "Bạn có đang dùng sự giỏi để tự bảo vệ mình không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-06"
+  },
+  {
+   "num": 43,
+   "series": 5,
+   "title": "Đừng sửa lỗi người khác giữa đông người",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 22,
+   "date": "07/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 45,
+   "hook": "Đừng sửa lỗi người khác trước mặt nhiều người, dù bạn đúng.",
+   "script": "Đừng sửa lỗi người khác trước mặt nhiều người, dù bạn đúng. Bạn đúng về kiến thức, nhưng sai về cách đối xử. Người ta không nhớ bạn sửa đúng chỗ nào, chỉ nhớ bạn làm họ mất mặt. Muốn góp ý, hãy nói riêng.",
+   "points": [
+    "1. Bạn đúng về kiến thức, nhưng sai về cách đối xử.",
+    "2. Người ta không nhớ bạn sửa đúng chỗ nào, chỉ nhớ bạn làm họ mất mặt."
+   ],
+   "punchline": "Muốn góp ý, hãy nói riêng.",
+   "subs": {
+    "line1": "ĐỪNG SỬA LỖI NGƯỜI KHÁC TRƯỚC MẶT NHIỀU NGƯỜI, DÙ BẠN ĐÚNG",
+    "line2": "Bạn đúng về kiến thức, nhưng sai về cách đối xử",
+    "line3": "Muốn góp ý, hãy nói riêng."
+   },
+   "caption": "Bạn từng bị sửa lỗi trước mặt mọi người chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-07"
+  },
+  {
+   "num": 44,
+   "series": 5,
+   "title": "Giỏi nhưng nói khó nghe",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 22,
+   "date": "07/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 47,
+   "hook": "Giỏi mà nói khó nghe thì giỏi đó bị trừ điểm rất nhiều.",
+   "script": "Giỏi mà nói khó nghe thì giỏi đó bị trừ điểm rất nhiều. Cùng một ý, nói nhẹ người ta nghe, nói nặng người ta chống lại. Không phải người ta không hiểu, mà là họ không muốn nghe nữa. Nói nhẹ không làm bạn yếu đi.",
+   "points": [
+    "1. Cùng một ý, nói nhẹ người ta nghe, nói nặng người ta chống lại.",
+    "2. Không phải người ta không hiểu, mà là họ không muốn nghe nữa."
+   ],
+   "punchline": "Nói nhẹ không làm bạn yếu đi.",
+   "subs": {
+    "line1": "GIỎI MÀ NÓI KHÓ NGHE THÌ GIỎI ĐÓ BỊ TRỪ ĐIỂM RẤT NHIỀU",
+    "line2": "Cùng một ý, nói nhẹ người ta nghe, nói nặng người ta chống lại",
+    "line3": "Nói nhẹ không làm bạn yếu đi."
+   },
+   "caption": "Bạn có hay nói thẳng đến mức làm người khác đau không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-07"
+  },
+  {
+   "num": 45,
+   "series": 5,
+   "title": "Người giỏi thật không cần khoe",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 23,
+   "date": "08/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 43,
+   "hook": "Người giỏi thật thường không cần khoe mình giỏi.",
+   "script": "Người giỏi thật thường không cần khoe mình giỏi. Họ để việc họ làm nói lên tất cả. Còn người chưa chắc về bản thân mới cần nói đi nói lại về thành tích. Giỏi thật thì không cần chứng minh liên tục.",
+   "points": [
+    "1. Họ để việc họ làm nói lên tất cả.",
+    "2. Còn người chưa chắc về bản thân mới cần nói đi nói lại về thành tích."
+   ],
+   "punchline": "Giỏi thật thì không cần chứng minh liên tục.",
+   "subs": {
+    "line1": "NGƯỜI GIỎI THẬT THƯỜNG KHÔNG CẦN KHOE MÌNH GIỎI",
+    "line2": "Họ để việc họ làm nói lên tất cả",
+    "line3": "Giỏi thật thì không cần chứng minh liên tục."
+   },
+   "caption": "Bạn nghĩ người giỏi thật có cần khoe không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-08"
+  },
+  {
+   "num": 46,
+   "series": 5,
+   "title": "Khi bạn giỏi hơn sếp",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 23,
+   "date": "08/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 45,
+   "hook": "Khi bạn giỏi hơn sếp, đừng vội chứng tỏ điều đó.",
+   "script": "Khi bạn giỏi hơn sếp, đừng vội chứng tỏ điều đó. Bạn chứng tỏ bạn giỏi hơn, bạn sẽ khiến sếp thấy bị đe dọa. Hãy để sếp được tỏa sáng, bạn vẫn có đất của mình. Giỏi mà biết nhường, mới đi xa được.",
+   "points": [
+    "1. Bạn chứng tỏ bạn giỏi hơn, bạn sẽ khiến sếp thấy bị đe dọa.",
+    "2. Hãy để sếp được tỏa sáng, bạn vẫn có đất của mình."
+   ],
+   "punchline": "Giỏi mà biết nhường, mới đi xa được.",
+   "subs": {
+    "line1": "KHI BẠN GIỎI HƠN SẾP, ĐỪNG VỘI CHỨNG TỎ ĐIỀU ĐÓ",
+    "line2": "Bạn chứng tỏ bạn giỏi hơn, bạn sẽ khiến sếp thấy bị đe dọa",
+    "line3": "Giỏi mà biết nhường, mới đi xa được."
+   },
+   "caption": "Bạn từng giỏi hơn người dẫn dắt mình chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-08"
+  },
+  {
+   "num": 47,
+   "series": 5,
+   "title": "Giỏi mà không lắng nghe",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 24,
+   "date": "09/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 44,
+   "hook": "Người giỏi mà không lắng nghe sẽ sớm ngừng giỏi.",
+   "script": "Người giỏi mà không lắng nghe sẽ sớm ngừng giỏi. Vì họ không còn học được gì từ ai nữa. Họ đóng cửa với mọi góp ý, và dần dần bị bỏ lại phía sau. Lắng nghe là cách người giỏi tiếp tục giỏi.",
+   "points": [
+    "1. Vì họ không còn học được gì từ ai nữa.",
+    "2. Họ đóng cửa với mọi góp ý, và dần dần bị bỏ lại phía sau."
+   ],
+   "punchline": "Lắng nghe là cách người giỏi tiếp tục giỏi.",
+   "subs": {
+    "line1": "NGƯỜI GIỎI MÀ KHÔNG LẮNG NGHE SẼ SỚM NGỪNG GIỎI",
+    "line2": "Vì họ không còn học được gì từ ai nữa",
+    "line3": "Lắng nghe là cách người giỏi tiếp tục giỏi."
+   },
+   "caption": "Bạn có đang thật sự lắng nghe người khác không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-09"
+  },
+  {
+   "num": 48,
+   "series": 5,
+   "title": "Được nể vì cách đối xử",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 24,
+   "date": "09/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 45,
+   "hook": "Người ta nể bạn không phải vì bạn giỏi nhất.",
+   "script": "Người ta nể bạn không phải vì bạn giỏi nhất. Mà vì khi ở gần bạn, họ thấy mình được tôn trọng. Bạn nhớ tên họ, bạn nghe họ nói hết câu, bạn không cắt ngang. Được nể bắt đầu từ cách bạn đối xử.",
+   "points": [
+    "1. Mà vì khi ở gần bạn, họ thấy mình được tôn trọng.",
+    "2. Bạn nhớ tên họ, bạn nghe họ nói hết câu, bạn không cắt ngang."
+   ],
+   "punchline": "Được nể bắt đầu từ cách bạn đối xử.",
+   "subs": {
+    "line1": "NGƯỜI TA NỂ BẠN KHÔNG PHẢI VÌ BẠN GIỎI NHẤT",
+    "line2": "Mà vì khi ở gần bạn, họ thấy mình được tôn trọng",
+    "line3": "Được nể bắt đầu từ cách bạn đối xử."
+   },
+   "caption": "Ai là người khiến bạn cảm thấy được tôn trọng nhất? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-09"
+  },
+  {
+   "num": 49,
+   "series": 5,
+   "title": "Giỏi mà vẫn khiêm tốn",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 25,
+   "date": "10/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 45,
+   "hook": "Khiêm tốn không phải là hạ thấp mình, mà là không cần dẫm lên người khác để cao lên.",
+   "script": "Khiêm tốn không phải là hạ thấp mình, mà là không cần dẫm lên người khác để cao lên. Người khiêm tốn không nói tôi không giỏi, họ nói chúng ta cùng làm tốt hơn. Khiêm tốn là sức mạnh, không phải sự yếu đuối.",
+   "points": [
+    "1. Người khiêm tốn không nói tôi không giỏi.",
+    "2. họ nói chúng ta cùng làm tốt hơn.."
+   ],
+   "punchline": "Khiêm tốn là sức mạnh, không phải sự yếu đuối.",
+   "subs": {
+    "line1": "KHIÊM TỐN KHÔNG PHẢI LÀ HẠ THẤP MÌNH, MÀ LÀ KHÔNG CẦN DẪM LÊN NGƯỜI KHÁC ĐỂ CAO LÊN",
+    "line2": "Người khiêm tốn không nói tôi không giỏi",
+    "line3": "Khiêm tốn là sức mạnh, không phải sự yếu đuối."
+   },
+   "caption": "Bạn hiểu khiêm tốn theo cách nào? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-10"
+  },
+  {
+   "num": 50,
+   "series": 5,
+   "title": "Giỏi để giúp, không để thắng",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 25,
+   "date": "10/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 51,
+   "hook": "Hãy dùng cái giỏi của mình để giúp người khác tốt lên.",
+   "script": "Hãy dùng cái giỏi của mình để giúp người khác tốt lên. Khi bạn giúp người khác giỏi hơn, bạn không mất đi vị trí của mình. Bạn còn được nể hơn, vì bạn là người nâng người khác lên. Giỏi để nâng người khác, đó là đẳng cấp cao nhất.",
+   "points": [
+    "1. Khi bạn giúp người khác giỏi hơn, bạn không mất đi vị trí của mình.",
+    "2. Bạn còn được nể hơn, vì bạn là người nâng người khác lên."
+   ],
+   "punchline": "Giỏi để nâng người khác, đó là đẳng cấp cao nhất.",
+   "subs": {
+    "line1": "HÃY DÙNG CÁI GIỎI CỦA MÌNH ĐỂ GIÚP NGƯỜI KHÁC TỐT LÊN",
+    "line2": "Khi bạn giúp người khác giỏi hơn, bạn không mất đi vị trí của mình",
+    "line3": "Giỏi để nâng người khác, đó là đẳng cấp cao nhất."
+   },
+   "caption": "Bạn dùng sự giỏi của mình để làm gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-10"
+  },
+  {
+   "num": 51,
+   "series": 6,
+   "title": "Càng giải thích càng bị xem nhẹ",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 26,
+   "date": "11/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 46,
+   "hook": "Bạn có để ý càng giải thích, người ta càng không tin bạn không?",
+   "script": "Bạn có để ý càng giải thích, người ta càng không tin bạn không? Vì giải thích quá nhiều cho thấy bạn đang sợ người ta không tin. Mà cái gì càng sợ mất, càng dễ mất. Giải thích ít lại, giá trị tự trở lại.",
+   "points": [
+    "1. Vì giải thích quá nhiều cho thấy bạn đang sợ người ta không tin.",
+    "2. Mà cái gì càng sợ mất, càng dễ mất."
+   ],
+   "punchline": "Giải thích ít lại, giá trị tự trở lại.",
+   "subs": {
+    "line1": "BẠN CÓ ĐỂ Ý CÀNG GIẢI THÍCH, NGƯỜI TA CÀNG KHÔNG TIN BẠN KHÔNG?",
+    "line2": "Vì giải thích quá nhiều cho thấy bạn đang sợ người ta không tin",
+    "line3": "Giải thích ít lại, giá trị tự trở lại."
+   },
+   "caption": "Bạn có hay giải thích dài khi bị hiểu lầm không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-11"
+  },
+  {
+   "num": 52,
+   "series": 6,
+   "title": "Giải thích là xin được tin",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 26,
+   "date": "11/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 42,
+   "hook": "Mỗi lần bạn giải thích dài, bạn đang xin người ta tin mình.",
+   "script": "Mỗi lần bạn giải thích dài, bạn đang xin người ta tin mình. Vị thế của bạn lúc đó thấp hơn người nghe. Bạn ở thế phải chứng minh, họ ở thế phán xét. Đừng đặt mình vào thế xin được tin.",
+   "points": [
+    "1. Vị thế của bạn lúc đó thấp hơn người nghe.",
+    "2. Bạn ở thế phải chứng minh, họ ở thế phán xét."
+   ],
+   "punchline": "Đừng đặt mình vào thế xin được tin.",
+   "subs": {
+    "line1": "MỖI LẦN BẠN GIẢI THÍCH DÀI, BẠN ĐANG XIN NGƯỜI TA TIN MÌNH",
+    "line2": "Vị thế của bạn lúc đó thấp hơn người nghe",
+    "line3": "Đừng đặt mình vào thế xin được tin."
+   },
+   "caption": "Bạn có thấy mình đang ở thế xin khi giải thích không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-11"
+  },
+  {
+   "num": 53,
+   "series": 6,
+   "title": "Người hiểu sẽ không cần bạn giải thích",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 27,
+   "date": "12/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 42,
+   "hook": "Người thật sự hiểu bạn sẽ không bắt bạn giải thích dài.",
+   "script": "Người thật sự hiểu bạn sẽ không bắt bạn giải thích dài. Họ nhìn cách bạn sống, không nhìn lời bạn nói. Còn người đã không muốn tin, bạn nói bao nhiêu cũng không đủ. Nói ít với người không muốn hiểu.",
+   "points": [
+    "1. Họ nhìn cách bạn sống, không nhìn lời bạn nói.",
+    "2. Còn người đã không muốn tin, bạn nói bao nhiêu cũng không đủ."
+   ],
+   "punchline": "Nói ít với người không muốn hiểu.",
+   "subs": {
+    "line1": "NGƯỜI THẬT SỰ HIỂU BẠN SẼ KHÔNG BẮT BẠN GIẢI THÍCH DÀI",
+    "line2": "Họ nhìn cách bạn sống, không nhìn lời bạn nói",
+    "line3": "Nói ít với người không muốn hiểu."
+   },
+   "caption": "Bạn từng giải thích rất nhiều mà người ta vẫn không tin chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-12"
+  },
+  {
+   "num": 54,
+   "series": 6,
+   "title": "Giải thích với người không muốn nghe",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 27,
+   "date": "12/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 42,
+   "hook": "Đừng giải thích với người đang không muốn nghe.",
+   "script": "Đừng giải thích với người đang không muốn nghe. Họ không nghe để hiểu, họ nghe để bắt lỗi. Bạn nói thêm một câu, họ có thêm một thứ để bắt bẻ. Im lặng đôi khi là câu trả lời rõ nhất.",
+   "points": [
+    "1. Họ không nghe để hiểu, họ nghe để bắt lỗi.",
+    "2. Bạn nói thêm một câu, họ có thêm một thứ để bắt bẻ."
+   ],
+   "punchline": "Im lặng đôi khi là câu trả lời rõ nhất.",
+   "subs": {
+    "line1": "ĐỪNG GIẢI THÍCH VỚI NGƯỜI ĐANG KHÔNG MUỐN NGHE",
+    "line2": "Họ không nghe để hiểu, họ nghe để bắt lỗi",
+    "line3": "Im lặng đôi khi là câu trả lời rõ nhất."
+   },
+   "caption": "Bạn có từng giải thích cho người không muốn nghe chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-12"
+  },
+  {
+   "num": 55,
+   "series": 6,
+   "title": "Khi bị hiểu lầm trong công việc",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 28,
+   "date": "13/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 43,
+   "hook": "Bị hiểu lầm trong công việc, đừng vội viết một đoạn dài để thanh minh.",
+   "script": "Bị hiểu lầm trong công việc, đừng vội viết một đoạn dài để thanh minh. Hãy gửi một câu ngắn gọn, rõ ràng, và để kết quả công việc nói phần còn lại. Ngắn gọn, rõ ràng, rồi để kết quả lên tiếng.",
+   "points": [
+    "1. Hãy gửi một câu ngắn gọn.",
+    "2. rõ ràng.",
+    "3. và để kết quả công việc nói phần còn lại.."
+   ],
+   "punchline": "Ngắn gọn, rõ ràng, rồi để kết quả lên tiếng.",
+   "subs": {
+    "line1": "BỊ HIỂU LẦM TRONG CÔNG VIỆC, ĐỪNG VỘI VIẾT MỘT ĐOẠN DÀI ĐỂ THANH MINH",
+    "line2": "Hãy gửi một câu ngắn gọn",
+    "line3": "Ngắn gọn, rõ ràng, rồi để kết quả lên tiếng."
+   },
+   "caption": "Bạn hay giải thích dài hay ngắn trong công việc? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-13"
+  },
+  {
+   "num": 56,
+   "series": 6,
+   "title": "Giải thích và thanh minh",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 28,
+   "date": "13/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 44,
+   "hook": "Thanh minh khác với giải thích, nhưng người nghe thường không phân biệt được.",
+   "script": "Thanh minh khác với giải thích, nhưng người nghe thường không phân biệt được. Bạn càng thanh minh, họ càng nghĩ bạn có gì đó cần giấu. Hãy nói sự thật một lần, rồi dừng lại. Nói sự thật một lần, rồi dừng lại.",
+   "points": [
+    "1. Bạn càng thanh minh, họ càng nghĩ bạn có gì đó cần giấu.",
+    "2. Hãy nói sự thật một lần, rồi dừng lại."
+   ],
+   "punchline": "Nói sự thật một lần, rồi dừng lại.",
+   "subs": {
+    "line1": "THANH MINH KHÁC VỚI GIẢI THÍCH, NHƯNG NGƯỜI NGHE THƯỜNG KHÔNG PHÂN BIỆT ĐƯỢC",
+    "line2": "Bạn càng thanh minh, họ càng nghĩ bạn có gì đó cần giấu",
+    "line3": "Nói sự thật một lần, rồi dừng lại."
+   },
+   "caption": "Bạn có hay thanh minh quá nhiều không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-13"
+  },
+  {
+   "num": 57,
+   "series": 6,
+   "title": "Bị nghi ngờ thì làm gì",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 29,
+   "date": "14/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 43,
+   "hook": "Bị nghi ngờ, đừng vội chứng minh mình trong sạch.",
+   "script": "Bị nghi ngờ, đừng vội chứng minh mình trong sạch. Người nghi ngờ bạn đang chờ bạn cuống lên. Bạn càng cuống, họ càng nghi ngờ. Bạn bình tĩnh, họ tự thấy mình đang quá đáng. Bình tĩnh là bằng chứng mạnh nhất.",
+   "points": [
+    "1. Người nghi ngờ bạn đang chờ bạn cuống lên.",
+    "2. Bạn càng cuống, họ càng nghi ngờ.",
+    "3. Bạn bình tĩnh, họ tự thấy mình đang quá đáng."
+   ],
+   "punchline": "Bình tĩnh là bằng chứng mạnh nhất.",
+   "subs": {
+    "line1": "BỊ NGHI NGỜ, ĐỪNG VỘI CHỨNG MINH MÌNH TRONG SẠCH",
+    "line2": "Người nghi ngờ bạn đang chờ bạn cuống lên",
+    "line3": "Bình tĩnh là bằng chứng mạnh nhất."
+   },
+   "caption": "Khi bị nghi ngờ, bạn cuống lên hay bình tĩnh? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-14"
+  },
+  {
+   "num": 58,
+   "series": 6,
+   "title": "Giải thích trong tình cảm",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 29,
+   "date": "14/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 49,
+   "hook": "Trong tình cảm, giải thích quá nhiều cũng làm bạn mất giá.",
+   "script": "Trong tình cảm, giải thích quá nhiều cũng làm bạn mất giá. Bạn nhắn mười tin để giải thích một chuyện nhỏ, người kia chỉ thấy bạn đang bất an. Bất an càng nhiều, người ta càng xa. Yêu thì tin, không tin thì giải thích cũng vô ích.",
+   "points": [
+    "1. Bạn nhắn mười tin để giải thích một chuyện nhỏ, người kia chỉ thấy bạn đang bất an.",
+    "2. Bất an càng nhiều, người ta càng xa."
+   ],
+   "punchline": "Yêu thì tin, không tin thì giải thích cũng vô ích.",
+   "subs": {
+    "line1": "TRONG TÌNH CẢM, GIẢI THÍCH QUÁ NHIỀU CŨNG LÀM BẠN MẤT GIÁ",
+    "line2": "Bạn nhắn mười tin để giải thích một chuyện nhỏ, người kia chỉ thấy bạn đang bất an",
+    "line3": "Yêu thì tin, không tin thì giải thích cũng vô ích."
+   },
+   "caption": "Bạn có từng nhắn rất dài để giải thích với người yêu chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-14"
+  },
+  {
+   "num": 59,
+   "series": 6,
+   "title": "Khi nào cần giải thích",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 30,
+   "date": "15/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 46,
+   "hook": "Không phải lúc nào cũng im lặng, có lúc bạn cần giải thích.",
+   "script": "Không phải lúc nào cũng im lặng, có lúc bạn cần giải thích. Khi người đó quan trọng, khi chuyện đó ảnh hưởng đến niềm tin lâu dài, hãy giải thích một lần, ngắn gọn và chân thành. Giải thích một lần, cho người xứng đáng.",
+   "points": [
+    "1. Khi người đó quan trọng.",
+    "2. khi chuyện đó ảnh hưởng đến niềm tin lâu dài.",
+    "3. hãy giải thích một lần."
+   ],
+   "punchline": "Giải thích một lần, cho người xứng đáng.",
+   "subs": {
+    "line1": "KHÔNG PHẢI LÚC NÀO CŨNG IM LẶNG, CÓ LÚC BẠN CẦN GIẢI THÍCH",
+    "line2": "Khi người đó quan trọng",
+    "line3": "Giải thích một lần, cho người xứng đáng."
+   },
+   "caption": "Ai là người xứng đáng để bạn giải thích? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-15"
+  },
+  {
+   "num": 60,
+   "series": 6,
+   "title": "Dừng giải thích, bắt đầu sống",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 30,
+   "date": "15/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 43,
+   "hook": "Thay vì giải thích, hãy sống sao cho không cần giải thích.",
+   "script": "Thay vì giải thích, hãy sống sao cho không cần giải thích. Sống nhất quán, làm đúng, giữ lời hứa. Lâu dần, người ta không cần bạn nói, họ tự hiểu bạn là người thế nào. Sống đúng thì không cần nói nhiều.",
+   "points": [
+    "1. Sống nhất quán, làm đúng, giữ lời hứa.",
+    "2. Lâu dần, người ta không cần bạn nói, họ tự hiểu bạn là người thế nào."
+   ],
+   "punchline": "Sống đúng thì không cần nói nhiều.",
+   "subs": {
+    "line1": "THAY VÌ GIẢI THÍCH, HÃY SỐNG SAO CHO KHÔNG CẦN GIẢI THÍCH",
+    "line2": "Sống nhất quán, làm đúng, giữ lời hứa",
+    "line3": "Sống đúng thì không cần nói nhiều."
+   },
+   "caption": "Bạn có muốn sống đến mức không cần giải thích không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-15"
+  },
+  {
+   "num": 61,
+   "series": 7,
+   "title": "Càng chứng minh càng mất vị thế",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 31,
+   "date": "16/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 43,
+   "hook": "Càng chứng minh mình đúng, bạn càng mất vị thế.",
+   "script": "Càng chứng minh mình đúng, bạn càng mất vị thế. Vì người đúng thật không cần chứng minh liên tục. Chỉ người sợ bị coi là sai mới phải nói đi nói lại mình đúng. Người đúng thì không cần thắng bằng lời.",
+   "points": [
+    "1. Vì người đúng thật không cần chứng minh liên tục.",
+    "2. Chỉ người sợ bị coi là sai mới phải nói đi nói lại mình đúng."
+   ],
+   "punchline": "Người đúng thì không cần thắng bằng lời.",
+   "subs": {
+    "line1": "CÀNG CHỨNG MINH MÌNH ĐÚNG, BẠN CÀNG MẤT VỊ THẾ",
+    "line2": "Vì người đúng thật không cần chứng minh liên tục",
+    "line3": "Người đúng thì không cần thắng bằng lời."
+   },
+   "caption": "Bạn có hay cố chứng minh mình đúng không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-16"
+  },
+  {
+   "num": 62,
+   "series": 7,
+   "title": "Chứng minh chân thành",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 31,
+   "date": "16/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 43,
+   "hook": "Bị nghi ngờ chân thành, đừng vội chứng minh mình chân thành.",
+   "script": "Bị nghi ngờ chân thành, đừng vội chứng minh mình chân thành. Chân thành không chứng minh bằng lời nói, mà bằng cách bạn đối xử mỗi ngày, nhất là khi không ai nhìn thấy. Chân thành là thứ không cần chứng minh.",
+   "points": [
+    "1. Chân thành không chứng minh bằng lời nói.",
+    "2. mà bằng cách bạn đối xử mỗi ngày.",
+    "3. nhất là khi không ai nhìn thấy.."
+   ],
+   "punchline": "Chân thành là thứ không cần chứng minh.",
+   "subs": {
+    "line1": "BỊ NGHI NGỜ CHÂN THÀNH, ĐỪNG VỘI CHỨNG MINH MÌNH CHÂN THÀNH",
+    "line2": "Chân thành không chứng minh bằng lời nói",
+    "line3": "Chân thành là thứ không cần chứng minh."
+   },
+   "caption": "Bạn chứng minh chân thành bằng lời hay bằng hành động? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-16"
+  },
+  {
+   "num": 63,
+   "series": 7,
+   "title": "Chứng minh mình giỏi",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 32,
+   "date": "17/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 44,
+   "hook": "Đừng chứng minh mình giỏi bằng cách hạ thấp người khác.",
+   "script": "Đừng chứng minh mình giỏi bằng cách hạ thấp người khác. Bạn giỏi hơn người khác trong một cuộc tranh cãi không làm bạn giỏi hơn trong mắt mọi người. Nó chỉ làm bạn nhỏ đi. Giỏi thật thì không cần dẫm lên ai.",
+   "points": [
+    "1. Bạn giỏi hơn người khác trong một cuộc tranh cãi không làm bạn giỏi hơn trong mắt mọi người.",
+    "2. Nó chỉ làm bạn nhỏ đi."
+   ],
+   "punchline": "Giỏi thật thì không cần dẫm lên ai.",
+   "subs": {
+    "line1": "ĐỪNG CHỨNG MINH MÌNH GIỎI BẰNG CÁCH HẠ THẤP NGƯỜI KHÁC",
+    "line2": "Bạn giỏi hơn người khác trong một cuộc tranh cãi không làm bạn giỏi hơn trong mắt mọi người",
+    "line3": "Giỏi thật thì không cần dẫm lên ai."
+   },
+   "caption": "Bạn từng hạ thấp ai để chứng minh mình giỏi chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-17"
+  },
+  {
+   "num": 64,
+   "series": 7,
+   "title": "Chứng minh mình giàu",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 32,
+   "date": "17/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 34,
+   "hook": "Đừng chứng minh mình giàu bằng đồ đạc.",
+   "script": "Đừng chứng minh mình giàu bằng đồ đạc. Người giàu thật thường rất lặng. Người cần chứng minh mình giàu thường đang sợ người khác nghĩ mình nghèo. Giàu thật thì không cần khoe.",
+   "points": [
+    "1. Người giàu thật thường rất lặng.",
+    "2. Người cần chứng minh mình giàu thường đang sợ người khác nghĩ mình nghèo."
+   ],
+   "punchline": "Giàu thật thì không cần khoe.",
+   "subs": {
+    "line1": "ĐỪNG CHỨNG MINH MÌNH GIÀU BẰNG ĐỒ ĐẠC",
+    "line2": "Người giàu thật thường rất lặng",
+    "line3": "Giàu thật thì không cần khoe."
+   },
+   "caption": "Bạn nghĩ khoe của có làm người ta nể mình hơn không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-17"
+  },
+  {
+   "num": 65,
+   "series": 7,
+   "title": "Chứng minh mình hạnh phúc",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 33,
+   "date": "18/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 38,
+   "hook": "Đừng chứng minh mình hạnh phúc bằng những bức ảnh hoàn hảo.",
+   "script": "Đừng chứng minh mình hạnh phúc bằng những bức ảnh hoàn hảo. Hạnh phúc thật không cần khán giả. Càng cần chứng minh, càng cho thấy bên trong đang thiếu. Hạnh phúc thật thì không cần chứng minh.",
+   "points": [
+    "1. Hạnh phúc thật không cần khán giả.",
+    "2. Càng cần chứng minh, càng cho thấy bên trong đang thiếu."
+   ],
+   "punchline": "Hạnh phúc thật thì không cần chứng minh.",
+   "subs": {
+    "line1": "ĐỪNG CHỨNG MINH MÌNH HẠNH PHÚC BẰNG NHỮNG BỨC ẢNH HOÀN HẢO",
+    "line2": "Hạnh phúc thật không cần khán giả",
+    "line3": "Hạnh phúc thật thì không cần chứng minh."
+   },
+   "caption": "Bạn có từng đăng ảnh để chứng minh mình ổn không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-18"
+  },
+  {
+   "num": 66,
+   "series": 7,
+   "title": "Bẫy hơn thua",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 33,
+   "date": "18/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 42,
+   "hook": "Tranh cãi để hơn thua là cái bẫy lớn nhất.",
+   "script": "Tranh cãi để hơn thua là cái bẫy lớn nhất. Bạn thắng cuộc cãi nhau, nhưng mất đi một người bạn, một đối tác, một người thân. Cái giá đó có đáng không? Thắng hơn thua, thua lòng người thì được gì?",
+   "points": [
+    "1. Bạn thắng cuộc cãi nhau, nhưng mất đi một người bạn, một đối tác, một người thân.",
+    "2. Cái giá đó có đáng không?."
+   ],
+   "punchline": "Thắng hơn thua, thua lòng người thì được gì?",
+   "subs": {
+    "line1": "TRANH CÃI ĐỂ HƠN THUA LÀ CÁI BẪY LỚN NHẤT",
+    "line2": "Bạn thắng cuộc cãi nhau, nhưng mất đi một người bạn, một đối tác, một người thân",
+    "line3": "Thắng hơn thua, thua lòng người thì được gì?"
+   },
+   "caption": "Bạn từng thắng một cuộc cãi nhau nhưng mất gì chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-18"
+  },
+  {
+   "num": 67,
+   "series": 7,
+   "title": "Khi bị nói sai sự thật",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 34,
+   "date": "19/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 48,
+   "hook": "Bị nói sai sự thật, đừng vội lao vào chứng minh.",
+   "script": "Bị nói sai sự thật, đừng vội lao vào chứng minh. Hãy nói một câu ngắn gọn về sự thật, rồi để thời gian chứng minh phần còn lại. Thời gian là người chứng minh công bằng nhất. Nói một lần, để thời gian làm phần còn lại.",
+   "points": [
+    "1. Hãy nói một câu ngắn gọn về sự thật, rồi để thời gian chứng minh phần còn lại.",
+    "2. Thời gian là người chứng minh công bằng nhất."
+   ],
+   "punchline": "Nói một lần, để thời gian làm phần còn lại.",
+   "subs": {
+    "line1": "BỊ NÓI SAI SỰ THẬT, ĐỪNG VỘI LAO VÀO CHỨNG MINH",
+    "line2": "Hãy nói một câu ngắn gọn về sự thật, rồi để thời gian chứng minh phần còn lại",
+    "line3": "Nói một lần, để thời gian làm phần còn lại."
+   },
+   "caption": "Bạn có đủ kiên nhẫn để đợi thời gian không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-19"
+  },
+  {
+   "num": 68,
+   "series": 7,
+   "title": "Chứng minh bằng kết quả",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 34,
+   "date": "19/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 41,
+   "hook": "Cách chứng minh tốt nhất không phải nói, mà là làm.",
+   "script": "Cách chứng minh tốt nhất không phải nói, mà là làm. Bạn nói bạn giỏi, người ta nghi ngờ. Bạn làm ra kết quả, người ta tự im lặng. Kết quả không cần tranh cãi. Để kết quả nói thay bạn.",
+   "points": [
+    "1. Bạn nói bạn giỏi, người ta nghi ngờ.",
+    "2. Bạn làm ra kết quả, người ta tự im lặng.",
+    "3. Kết quả không cần tranh cãi."
+   ],
+   "punchline": "Để kết quả nói thay bạn.",
+   "subs": {
+    "line1": "CÁCH CHỨNG MINH TỐT NHẤT KHÔNG PHẢI NÓI, MÀ LÀ LÀM",
+    "line2": "Bạn nói bạn giỏi, người ta nghi ngờ",
+    "line3": "Để kết quả nói thay bạn."
+   },
+   "caption": "Kết quả nào của bạn từng khiến người khác phải im lặng? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-19"
+  },
+  {
+   "num": 69,
+   "series": 7,
+   "title": "Khi người ta không tin bạn",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 35,
+   "date": "20/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 37,
+   "hook": "Khi người ta không tin bạn, đừng cố làm họ tin.",
+   "script": "Khi người ta không tin bạn, đừng cố làm họ tin. Bạn càng cố, họ càng lùi. Hãy sống đúng, làm đúng, và để những người tin bạn ở lại. Đừng chạy theo người không tin mình.",
+   "points": [
+    "1. Bạn càng cố, họ càng lùi.",
+    "2. Hãy sống đúng, làm đúng, và để những người tin bạn ở lại."
+   ],
+   "punchline": "Đừng chạy theo người không tin mình.",
+   "subs": {
+    "line1": "KHI NGƯỜI TA KHÔNG TIN BẠN, ĐỪNG CỐ LÀM HỌ TIN",
+    "line2": "Bạn càng cố, họ càng lùi",
+    "line3": "Đừng chạy theo người không tin mình."
+   },
+   "caption": "Bạn có đang chạy theo ai không tin mình không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-20"
+  },
+  {
+   "num": 70,
+   "series": 7,
+   "title": "Thôi chứng minh, giữ vị thế",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 35,
+   "date": "20/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 37,
+   "hook": "Từ hôm nay, hãy thôi chứng minh.",
+   "script": "Từ hôm nay, hãy thôi chứng minh. Đừng chứng minh mình đúng, mình giỏi, mình tốt. Hãy giữ vị thế bằng cách sống nhất quán và điềm tĩnh mỗi ngày. Không chứng minh nữa, chỉ sống đúng.",
+   "points": [
+    "1. Đừng chứng minh mình đúng, mình giỏi, mình tốt.",
+    "2. Hãy giữ vị thế bằng cách sống nhất quán và điềm tĩnh mỗi ngày."
+   ],
+   "punchline": "Không chứng minh nữa, chỉ sống đúng.",
+   "subs": {
+    "line1": "TỪ HÔM NAY, HÃY THÔI CHỨNG MINH",
+    "line2": "Đừng chứng minh mình đúng, mình giỏi, mình tốt",
+    "line3": "Không chứng minh nữa, chỉ sống đúng."
+   },
+   "caption": "Bạn sẵn sàng bỏ thói quen chứng minh từ hôm nay không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-20"
+  },
+  {
+   "num": 71,
+   "series": 8,
+   "title": "Khi nào nên nói",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 36,
+   "date": "21/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 46,
+   "hook": "Không phải lúc nào im lặng cũng đúng, có lúc bạn phải nói.",
+   "script": "Không phải lúc nào im lặng cũng đúng, có lúc bạn phải nói. Khi ai đó xúc phạm danh dự của bạn, khi sự im lặng khiến người khác hiểu sai, hãy nói một lần, rõ ràng và bình tĩnh. Nói khi cần, nói cho đáng.",
+   "points": [
+    "1. Khi ai đó xúc phạm danh dự của bạn.",
+    "2. khi sự im lặng khiến người khác hiểu sai.",
+    "3. hãy nói một lần."
+   ],
+   "punchline": "Nói khi cần, nói cho đáng.",
+   "subs": {
+    "line1": "KHÔNG PHẢI LÚC NÀO IM LẶNG CŨNG ĐÚNG, CÓ LÚC BẠN PHẢI NÓI",
+    "line2": "Khi ai đó xúc phạm danh dự của bạn",
+    "line3": "Nói khi cần, nói cho đáng."
+   },
+   "caption": "Bạn có biết khi nào mình cần lên tiếng không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-21"
+  },
+  {
+   "num": 72,
+   "series": 8,
+   "title": "Khi nào nên im lặng",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 36,
+   "date": "21/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 40,
+   "hook": "Khi người ta đang giận, đó là lúc bạn nên im lặng.",
+   "script": "Khi người ta đang giận, đó là lúc bạn nên im lặng. Người đang giận không nghe lý lẽ, họ chỉ nghe cảm xúc. Bạn nói lúc đó, dù đúng cũng thành sai. Đợi cơn giận qua rồi hãy nói.",
+   "points": [
+    "1. Người đang giận không nghe lý lẽ, họ chỉ nghe cảm xúc.",
+    "2. Bạn nói lúc đó, dù đúng cũng thành sai."
+   ],
+   "punchline": "Đợi cơn giận qua rồi hãy nói.",
+   "subs": {
+    "line1": "KHI NGƯỜI TA ĐANG GIẬN, ĐÓ LÀ LÚC BẠN NÊN IM LẶNG",
+    "line2": "Người đang giận không nghe lý lẽ, họ chỉ nghe cảm xúc",
+    "line3": "Đợi cơn giận qua rồi hãy nói."
+   },
+   "caption": "Bạn có hay nói khi người khác đang giận không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-21"
+  },
+  {
+   "num": 73,
+   "series": 8,
+   "title": "Im lặng không phải yếu",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 37,
+   "date": "22/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 45,
+   "hook": "Im lặng không phải là yếu đuối, mà là đang chọn thời điểm.",
+   "script": "Im lặng không phải là yếu đuối, mà là đang chọn thời điểm. Người yếu im lặng vì sợ. Người mạnh im lặng vì họ biết nói lúc này không có ích gì. Im lặng của người mạnh khác với im lặng của người sợ.",
+   "points": [
+    "1. Người yếu im lặng vì sợ.",
+    "2. Người mạnh im lặng vì họ biết nói lúc này không có ích gì."
+   ],
+   "punchline": "Im lặng của người mạnh khác với im lặng của người sợ.",
+   "subs": {
+    "line1": "IM LẶNG KHÔNG PHẢI LÀ YẾU ĐUỐI, MÀ LÀ ĐANG CHỌN THỜI ĐIỂM",
+    "line2": "Người yếu im lặng vì sợ",
+    "line3": "Im lặng của người mạnh khác với im lặng của người sợ."
+   },
+   "caption": "Bạn im lặng vì sợ hay vì chọn thời điểm? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-22"
+  },
+  {
+   "num": 74,
+   "series": 8,
+   "title": "Nói một câu đáng giá",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 37,
+   "date": "22/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 47,
+   "hook": "Đừng nói mười câu để giải thích, hãy nói một câu cho rõ.",
+   "script": "Đừng nói mười câu để giải thích, hãy nói một câu cho rõ. Một câu rõ ràng, bình tĩnh, đúng trọng tâm có sức nặng hơn mười câu dài dòng. Người nghe sẽ nhớ câu đó rất lâu. Một câu rõ ràng hơn mười câu dài dòng.",
+   "points": [
+    "1. Một câu rõ ràng, bình tĩnh, đúng trọng tâm có sức nặng hơn mười câu dài dòng.",
+    "2. Người nghe sẽ nhớ câu đó rất lâu."
+   ],
+   "punchline": "Một câu rõ ràng hơn mười câu dài dòng.",
+   "subs": {
+    "line1": "ĐỪNG NÓI MƯỜI CÂU ĐỂ GIẢI THÍCH, HÃY NÓI MỘT CÂU CHO RÕ",
+    "line2": "Một câu rõ ràng, bình tĩnh, đúng trọng tâm có sức nặng hơn mười câu dài dòng",
+    "line3": "Một câu rõ ràng hơn mười câu dài dòng."
+   },
+   "caption": "Bạn có câu nào nói một lần mà người ta nhớ mãi không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-22"
+  },
+  {
+   "num": 75,
+   "series": 8,
+   "title": "Khi bị hỏi khó",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 38,
+   "date": "23/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 41,
+   "hook": "Bị hỏi khó, đừng vội trả lời ngay.",
+   "script": "Bị hỏi khó, đừng vội trả lời ngay. Hãy dừng lại ba giây, hít thở, rồi trả lời chậm rãi. Ba giây đó giúp bạn tránh được những câu nói vội vàng. Trả lời chậm lại, nghĩ kỹ rồi hãy nói.",
+   "points": [
+    "1. Hãy dừng lại ba giây, hít thở, rồi trả lời chậm rãi.",
+    "2. Ba giây đó giúp bạn tránh được những câu nói vội vàng."
+   ],
+   "punchline": "Trả lời chậm lại, nghĩ kỹ rồi hãy nói.",
+   "subs": {
+    "line1": "BỊ HỎI KHÓ, ĐỪNG VỘI TRẢ LỜI NGAY",
+    "line2": "Hãy dừng lại ba giây, hít thở, rồi trả lời chậm rãi",
+    "line3": "Trả lời chậm lại, nghĩ kỹ rồi hãy nói."
+   },
+   "caption": "Bạn có hay trả lời vội khi bị hỏi khó không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-23"
+  },
+  {
+   "num": 76,
+   "series": 8,
+   "title": "Nói thẳng nhưng không làm đau",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 38,
+   "date": "23/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 51,
+   "hook": "Nói thẳng không có nghĩa là nói làm người khác đau.",
+   "script": "Nói thẳng không có nghĩa là nói làm người khác đau. Bạn có thể nói sự thật mà vẫn giữ được sự tôn trọng. Nói thẳng với giọng nhẹ, người ta nghe. Nói thẳng với giọng nặng, người ta chống lại. Thẳng thắn và tử tế có thể đi cùng nhau.",
+   "points": [
+    "1. Bạn có thể nói sự thật mà vẫn giữ được sự tôn trọng.",
+    "2. Nói thẳng với giọng nhẹ, người ta nghe.",
+    "3. Nói thẳng với giọng nặng, người ta chống lại."
+   ],
+   "punchline": "Thẳng thắn và tử tế có thể đi cùng nhau.",
+   "subs": {
+    "line1": "NÓI THẲNG KHÔNG CÓ NGHĨA LÀ NÓI LÀM NGƯỜI KHÁC ĐAU",
+    "line2": "Bạn có thể nói sự thật mà vẫn giữ được sự tôn trọng",
+    "line3": "Thẳng thắn và tử tế có thể đi cùng nhau."
+   },
+   "caption": "Bạn nói thẳng theo cách nào? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-23"
+  },
+  {
+   "num": 77,
+   "series": 8,
+   "title": "Im lặng trước lời khiêu khích",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 39,
+   "date": "24/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 41,
+   "hook": "Trước lời khiêu khích, im lặng là câu trả lời mạnh nhất.",
+   "script": "Trước lời khiêu khích, im lặng là câu trả lời mạnh nhất. Người khiêu khích bạn đang chờ bạn phản ứng. Bạn im lặng, họ tự thấy mình đang làm trò vô nghĩa. Đừng cho lời khiêu khích một khán giả.",
+   "points": [
+    "1. Người khiêu khích bạn đang chờ bạn phản ứng.",
+    "2. Bạn im lặng, họ tự thấy mình đang làm trò vô nghĩa."
+   ],
+   "punchline": "Đừng cho lời khiêu khích một khán giả.",
+   "subs": {
+    "line1": "TRƯỚC LỜI KHIÊU KHÍCH, IM LẶNG LÀ CÂU TRẢ LỜI MẠNH NHẤT",
+    "line2": "Người khiêu khích bạn đang chờ bạn phản ứng",
+    "line3": "Đừng cho lời khiêu khích một khán giả."
+   },
+   "caption": "Bạn có từng im lặng trước lời khiêu khích chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-24"
+  },
+  {
+   "num": 78,
+   "series": 8,
+   "title": "Nói để giữ mối quan hệ",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 39,
+   "date": "24/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 50,
+   "hook": "Có những lúc nói không phải để thắng, mà để giữ mối quan hệ.",
+   "script": "Có những lúc nói không phải để thắng, mà để giữ mối quan hệ. Hãy nói anh hiểu cảm giác của em, thay vì nói em sai ở đâu. Một câu thấu hiểu giữ được nhiều hơn mười câu lý lẽ. Nói để giữ nhau, không phải để thắng nhau.",
+   "points": [
+    "1. Hãy nói anh hiểu cảm giác của em, thay vì nói em sai ở đâu.",
+    "2. Một câu thấu hiểu giữ được nhiều hơn mười câu lý lẽ."
+   ],
+   "punchline": "Nói để giữ nhau, không phải để thắng nhau.",
+   "subs": {
+    "line1": "CÓ NHỮNG LÚC NÓI KHÔNG PHẢI ĐỂ THẮNG, MÀ ĐỂ GIỮ MỐI QUAN HỆ",
+    "line2": "Hãy nói anh hiểu cảm giác của em, thay vì nói em sai ở đâu",
+    "line3": "Nói để giữ nhau, không phải để thắng nhau."
+   },
+   "caption": "Bạn nói để thắng hay để giữ nhau? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-24"
+  },
+  {
+   "num": 79,
+   "series": 8,
+   "title": "Khi im lặng là giới hạn",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 40,
+   "date": "25/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 41,
+   "hook": "Đôi khi im lặng chính là cách bạn đặt giới hạn.",
+   "script": "Đôi khi im lặng chính là cách bạn đặt giới hạn. Bạn không cần nói tôi không đồng ý, bạn chỉ cần im lặng và không làm theo. Im lặng đó đủ rõ ràng. Im lặng cũng là một ranh giới.",
+   "points": [
+    "1. Bạn không cần nói tôi không đồng ý, bạn chỉ cần im lặng và không làm theo.",
+    "2. Im lặng đó đủ rõ ràng."
+   ],
+   "punchline": "Im lặng cũng là một ranh giới.",
+   "subs": {
+    "line1": "ĐÔI KHI IM LẶNG CHÍNH LÀ CÁCH BẠN ĐẶT GIỚI HẠN",
+    "line2": "Bạn không cần nói tôi không đồng ý, bạn chỉ cần im lặng và không làm theo",
+    "line3": "Im lặng cũng là một ranh giới."
+   },
+   "caption": "Bạn có từng dùng im lặng để đặt giới hạn chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-25"
+  },
+  {
+   "num": 80,
+   "series": 8,
+   "title": "Luyện nói chậm",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 40,
+   "date": "25/01/2027",
+   "weekday": "Thứ Hai",
+   "words": 39,
+   "hook": "Muốn nói hay, hãy tập nói chậm lại.",
+   "script": "Muốn nói hay, hãy tập nói chậm lại. Nói chậm giúp bạn nghĩ kỹ hơn, giúp người nghe hiểu rõ hơn, và giúp bạn trông điềm tĩnh hơn rất nhiều. Nói chậm lại, giá trị lời nói sẽ lên.",
+   "points": [
+    "1. Nói chậm giúp bạn nghĩ kỹ hơn.",
+    "2. giúp người nghe hiểu rõ hơn.",
+    "3. và giúp bạn trông điềm tĩnh hơn rất nhiều.."
+   ],
+   "punchline": "Nói chậm lại, giá trị lời nói sẽ lên.",
+   "subs": {
+    "line1": "MUỐN NÓI HAY, HÃY TẬP NÓI CHẬM LẠI",
+    "line2": "Nói chậm giúp bạn nghĩ kỹ hơn",
+    "line3": "Nói chậm lại, giá trị lời nói sẽ lên."
+   },
+   "caption": "Bạn có sẵn sàng nói chậm lại từ hôm nay không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-25"
+  },
+  {
+   "num": 81,
+   "series": 9,
+   "title": "Ranh giới là gì",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 41,
+   "date": "26/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 44,
+   "hook": "Ranh giới không phải là bức tường, mà là cánh cửa có chìa khóa.",
+   "script": "Ranh giới không phải là bức tường, mà là cánh cửa có chìa khóa. Bạn không đóng cửa với mọi người, bạn chỉ quyết định ai được vào, vào đến đâu, và ở lại bao lâu. Có ranh giới mới có sự tôn trọng.",
+   "points": [
+    "1. Bạn không đóng cửa với mọi người.",
+    "2. bạn chỉ quyết định ai được vào.",
+    "3. vào đến đâu."
+   ],
+   "punchline": "Có ranh giới mới có sự tôn trọng.",
+   "subs": {
+    "line1": "RANH GIỚI KHÔNG PHẢI LÀ BỨC TƯỜNG, MÀ LÀ CÁNH CỬA CÓ CHÌA KHÓA",
+    "line2": "Bạn không đóng cửa với mọi người",
+    "line3": "Có ranh giới mới có sự tôn trọng."
+   },
+   "caption": "Bạn có ranh giới rõ ràng cho mình chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-26"
+  },
+  {
+   "num": 82,
+   "series": 9,
+   "title": "Nói không mà không áy náy",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 41,
+   "date": "26/01/2027",
+   "weekday": "Thứ Ba",
+   "words": 45,
+   "hook": "Học cách nói không mà không thấy áy náy.",
+   "script": "Học cách nói không mà không thấy áy náy. Bạn nói có với mọi thứ, bạn sẽ kiệt sức và bị xem nhẹ. Nói không một lần, người ta sẽ tôn trọng thời gian của bạn hơn. Nói không cũng là một cách giữ giá.",
+   "points": [
+    "1. Bạn nói có với mọi thứ, bạn sẽ kiệt sức và bị xem nhẹ.",
+    "2. Nói không một lần, người ta sẽ tôn trọng thời gian của bạn hơn."
+   ],
+   "punchline": "Nói không cũng là một cách giữ giá.",
+   "subs": {
+    "line1": "HỌC CÁCH NÓI KHÔNG MÀ KHÔNG THẤY ÁY NÁY",
+    "line2": "Bạn nói có với mọi thứ, bạn sẽ kiệt sức và bị xem nhẹ",
+    "line3": "Nói không cũng là một cách giữ giá."
+   },
+   "caption": "Bạn có khó nói không với người khác không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-26"
+  },
+  {
+   "num": 83,
+   "series": 9,
+   "title": "Đừng để ai lấn tới",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 42,
+   "date": "27/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 49,
+   "hook": "Nếu bạn không đặt ranh giới, người ta sẽ lấn tới.",
+   "script": "Nếu bạn không đặt ranh giới, người ta sẽ lấn tới. Hôm nay họ nhờ một việc nhỏ, ngày mai họ coi đó là điều hiển nhiên. Không phải họ xấu, mà vì bạn chưa từng nói dừng lại. Không nói dừng lại, người ta sẽ không tự dừng.",
+   "points": [
+    "1. Hôm nay họ nhờ một việc nhỏ, ngày mai họ coi đó là điều hiển nhiên.",
+    "2. Không phải họ xấu, mà vì bạn chưa từng nói dừng lại."
+   ],
+   "punchline": "Không nói dừng lại, người ta sẽ không tự dừng.",
+   "subs": {
+    "line1": "NẾU BẠN KHÔNG ĐẶT RANH GIỚI, NGƯỜI TA SẼ LẤN TỚI",
+    "line2": "Hôm nay họ nhờ một việc nhỏ, ngày mai họ coi đó là điều hiển nhiên",
+    "line3": "Không nói dừng lại, người ta sẽ không tự dừng."
+   },
+   "caption": "Bạn từng để ai lấn tới quá nhiều chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-27"
+  },
+  {
+   "num": 84,
+   "series": 9,
+   "title": "Giữ vị thế trong công việc",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 42,
+   "date": "27/01/2027",
+   "weekday": "Thứ Tư",
+   "words": 46,
+   "hook": "Giữ vị thế trong công việc không phải là tỏ ra quyền lực.",
+   "script": "Giữ vị thế trong công việc không phải là tỏ ra quyền lực. Là bạn làm đúng việc, giữ đúng lời hứa, và không để cảm xúc quyết định thay bạn. Người ta nể bạn vì bạn đáng tin. Đáng tin là vị thế bền nhất.",
+   "points": [
+    "1. Là bạn làm đúng việc, giữ đúng lời hứa, và không để cảm xúc quyết định thay bạn.",
+    "2. Người ta nể bạn vì bạn đáng tin."
+   ],
+   "punchline": "Đáng tin là vị thế bền nhất.",
+   "subs": {
+    "line1": "GIỮ VỊ THẾ TRONG CÔNG VIỆC KHÔNG PHẢI LÀ TỎ RA QUYỀN LỰC",
+    "line2": "Là bạn làm đúng việc, giữ đúng lời hứa, và không để cảm xúc quyết định thay bạn",
+    "line3": "Đáng tin là vị thế bền nhất."
+   },
+   "caption": "Bạn nghĩ vị thế đến từ chức danh hay sự đáng tin? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-27"
+  },
+  {
+   "num": 85,
+   "series": 9,
+   "title": "Khi bị lợi dụng",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 43,
+   "date": "28/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 47,
+   "hook": "Bị lợi dụng, đừng vội trách người lợi dụng bạn.",
+   "script": "Bị lợi dụng, đừng vội trách người lợi dụng bạn. Hãy hỏi mình đã để ranh giới ở đâu. Khi bạn đặt lại ranh giới, người lợi dụng sẽ tự rời đi, người thật lòng sẽ ở lại. Đặt lại ranh giới, người cần đi sẽ đi.",
+   "points": [
+    "1. Hãy hỏi mình đã để ranh giới ở đâu.",
+    "2. Khi bạn đặt lại ranh giới, người lợi dụng sẽ tự rời đi, người thật lòng sẽ ở lại."
+   ],
+   "punchline": "Đặt lại ranh giới, người cần đi sẽ đi.",
+   "subs": {
+    "line1": "BỊ LỢI DỤNG, ĐỪNG VỘI TRÁCH NGƯỜI LỢI DỤNG BẠN",
+    "line2": "Hãy hỏi mình đã để ranh giới ở đâu",
+    "line3": "Đặt lại ranh giới, người cần đi sẽ đi."
+   },
+   "caption": "Bạn có nhận ra ai đang lợi dụng sự tốt bụng của mình không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-28"
+  },
+  {
+   "num": 86,
+   "series": 9,
+   "title": "Giữ giá trong tình cảm",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 43,
+   "date": "28/01/2027",
+   "weekday": "Thứ Năm",
+   "words": 45,
+   "hook": "Giữ giá trong tình cảm không phải là lạnh lùng.",
+   "script": "Giữ giá trong tình cảm không phải là lạnh lùng. Là bạn vẫn yêu hết lòng, nhưng không đánh mất chính mình. Bạn không chạy theo, không van xin, không hạ thấp mình để giữ ai đó. Yêu hết lòng, nhưng không đánh mất mình.",
+   "points": [
+    "1. Là bạn vẫn yêu hết lòng, nhưng không đánh mất chính mình.",
+    "2. Bạn không chạy theo, không van xin, không hạ thấp mình để giữ ai đó."
+   ],
+   "punchline": "Yêu hết lòng, nhưng không đánh mất mình.",
+   "subs": {
+    "line1": "GIỮ GIÁ TRONG TÌNH CẢM KHÔNG PHẢI LÀ LẠNH LÙNG",
+    "line2": "Là bạn vẫn yêu hết lòng, nhưng không đánh mất chính mình",
+    "line3": "Yêu hết lòng, nhưng không đánh mất mình."
+   },
+   "caption": "Bạn có từng đánh mất mình vì yêu ai đó không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-28"
+  },
+  {
+   "num": 87,
+   "series": 9,
+   "title": "Không trả lời ngay cũng là ranh giới",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 44,
+   "date": "29/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 46,
+   "hook": "Không trả lời tin nhắn ngay cũng là một ranh giới.",
+   "script": "Không trả lời tin nhắn ngay cũng là một ranh giới. Bạn không cần lúc nào cũng có mặt ngay lập tức. Bạn có cuộc sống của mình, và người tôn trọng bạn sẽ hiểu điều đó. Bạn không cần lúc nào cũng có mặt ngay.",
+   "points": [
+    "1. Bạn không cần lúc nào cũng có mặt ngay lập tức.",
+    "2. Bạn có cuộc sống của mình, và người tôn trọng bạn sẽ hiểu điều đó."
+   ],
+   "punchline": "Bạn không cần lúc nào cũng có mặt ngay.",
+   "subs": {
+    "line1": "KHÔNG TRẢ LỜI TIN NHẮN NGAY CŨNG LÀ MỘT RANH GIỚI",
+    "line2": "Bạn không cần lúc nào cũng có mặt ngay lập tức",
+    "line3": "Bạn không cần lúc nào cũng có mặt ngay."
+   },
+   "caption": "Bạn có hay trả lời ngay dù đang bận không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-29"
+  },
+  {
+   "num": 88,
+   "series": 9,
+   "title": "Giữ vị thế khi bị từ chối",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 44,
+   "date": "29/01/2027",
+   "weekday": "Thứ Sáu",
+   "words": 52,
+   "hook": "Bị từ chối, hãy giữ vị thế bằng cách chấp nhận một cách đẹp.",
+   "script": "Bị từ chối, hãy giữ vị thế bằng cách chấp nhận một cách đẹp. Đừng van xin, đừng giận dỗi, đừng nói lời cay đắng. Cảm ơn, mỉm cười, và bước tiếp. Người ta sẽ nhớ bạn ở phiên bản đẹp nhất. Bị từ chối mà vẫn đẹp, đó là khí chất.",
+   "points": [
+    "1. Đừng van xin, đừng giận dỗi, đừng nói lời cay đắng.",
+    "2. Cảm ơn, mỉm cười, và bước tiếp.",
+    "3. Người ta sẽ nhớ bạn ở phiên bản đẹp nhất."
+   ],
+   "punchline": "Bị từ chối mà vẫn đẹp, đó là khí chất.",
+   "subs": {
+    "line1": "BỊ TỪ CHỐI, HÃY GIỮ VỊ THẾ BẰNG CÁCH CHẤP NHẬN MỘT CÁCH ĐẸP",
+    "line2": "Đừng van xin, đừng giận dỗi, đừng nói lời cay đắng",
+    "line3": "Bị từ chối mà vẫn đẹp, đó là khí chất."
+   },
+   "caption": "Bạn phản ứng thế nào khi bị từ chối? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-29"
+  },
+  {
+   "num": 89,
+   "series": 9,
+   "title": "Ranh giới với người thân",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 45,
+   "date": "30/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 42,
+   "hook": "Ranh giới với người thân khó nhất, nhưng cũng cần nhất.",
+   "script": "Ranh giới với người thân khó nhất, nhưng cũng cần nhất. Thương nhau không có nghĩa là cho phép nhau làm tổn thương nhau. Nói rõ giới hạn là cách giữ tình cảm lâu dài. Thương nhau thì càng cần ranh giới.",
+   "points": [
+    "1. Thương nhau không có nghĩa là cho phép nhau làm tổn thương nhau.",
+    "2. Nói rõ giới hạn là cách giữ tình cảm lâu dài."
+   ],
+   "punchline": "Thương nhau thì càng cần ranh giới.",
+   "subs": {
+    "line1": "RANH GIỚI VỚI NGƯỜI THÂN KHÓ NHẤT, NHƯNG CŨNG CẦN NHẤT",
+    "line2": "Thương nhau không có nghĩa là cho phép nhau làm tổn thương nhau",
+    "line3": "Thương nhau thì càng cần ranh giới."
+   },
+   "caption": "Bạn có dám đặt ranh giới với người thân không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-30"
+  },
+  {
+   "num": 90,
+   "series": 9,
+   "title": "Vị thế không cần gồng",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 45,
+   "date": "30/01/2027",
+   "weekday": "Thứ Bảy",
+   "words": 43,
+   "hook": "Vị thế thật không cần gồng lên để giữ.",
+   "script": "Vị thế thật không cần gồng lên để giữ. Bạn không cần tỏ ra mạnh mẽ mọi lúc, không cần nói to, không cần chứng tỏ. Bạn chỉ cần sống đúng và điềm tĩnh mỗi ngày. Vị thế thật thì không cần gồng.",
+   "points": [
+    "1. Bạn không cần tỏ ra mạnh mẽ mọi lúc, không cần nói to, không cần chứng tỏ.",
+    "2. Bạn chỉ cần sống đúng và điềm tĩnh mỗi ngày."
+   ],
+   "punchline": "Vị thế thật thì không cần gồng.",
+   "subs": {
+    "line1": "VỊ THẾ THẬT KHÔNG CẦN GỒNG LÊN ĐỂ GIỮ",
+    "line2": "Bạn không cần tỏ ra mạnh mẽ mọi lúc, không cần nói to, không cần chứng tỏ",
+    "line3": "Vị thế thật thì không cần gồng."
+   },
+   "caption": "Bạn có đang gồng để giữ vị thế không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-30"
+  },
+  {
+   "num": 91,
+   "series": 10,
+   "title": "Luyện điềm mỗi sáng",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 46,
+   "date": "31/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 47,
+   "hook": "Mỗi sáng, hãy dành năm phút để luyện điềm.",
+   "script": "Mỗi sáng, hãy dành năm phút để luyện điềm. Không điện thoại, không tin tức, chỉ hít thở và tự hỏi hôm nay điều gì có thể làm mình nóng giận, và mình sẽ phản ứng thế nào. Năm phút buổi sáng, cả ngày điềm tĩnh hơn.",
+   "points": [
+    "1. Không điện thoại.",
+    "2. không tin tức.",
+    "3. chỉ hít thở và tự hỏi hôm nay điều gì có thể làm mình nóng giận."
+   ],
+   "punchline": "Năm phút buổi sáng, cả ngày điềm tĩnh hơn.",
+   "subs": {
+    "line1": "MỖI SÁNG, HÃY DÀNH NĂM PHÚT ĐỂ LUYỆN ĐIỀM",
+    "line2": "Không điện thoại",
+    "line3": "Năm phút buổi sáng, cả ngày điềm tĩnh hơn."
+   },
+   "caption": "Sáng nay bạn đã dành năm phút cho mình chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-31"
+  },
+  {
+   "num": 92,
+   "series": 10,
+   "title": "Viết xuống trước khi nói",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 46,
+   "date": "31/01/2027",
+   "weekday": "Chủ nhật",
+   "words": 47,
+   "hook": "Khi giận, hãy viết xuống trước khi nói ra.",
+   "script": "Khi giận, hãy viết xuống trước khi nói ra. Viết giúp bạn nhìn rõ cảm xúc của mình. Nhiều câu khi viết ra, bạn sẽ thấy nó không đáng nói. Và bạn đã tránh được một lần hối hận. Viết trước khi nói, hối hận ít đi.",
+   "points": [
+    "1. Viết giúp bạn nhìn rõ cảm xúc của mình.",
+    "2. Nhiều câu khi viết ra, bạn sẽ thấy nó không đáng nói.",
+    "3. Và bạn đã tránh được một lần hối hận."
+   ],
+   "punchline": "Viết trước khi nói, hối hận ít đi.",
+   "subs": {
+    "line1": "KHI GIẬN, HÃY VIẾT XUỐNG TRƯỚC KHI NÓI RA",
+    "line2": "Viết giúp bạn nhìn rõ cảm xúc của mình",
+    "line3": "Viết trước khi nói, hối hận ít đi."
+   },
+   "caption": "Bạn có thử viết ra khi giận chưa? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-01-31"
+  },
+  {
+   "num": 93,
+   "series": 10,
+   "title": "Nghe hết câu",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 47,
+   "date": "01/02/2027",
+   "weekday": "Thứ Hai",
+   "words": 44,
+   "hook": "Mỗi ngày, hãy luyện nghe hết câu của người khác.",
+   "script": "Mỗi ngày, hãy luyện nghe hết câu của người khác. Đừng cắt ngang, đừng vội kết luận, đừng chuẩn bị câu trả lời khi người ta chưa nói xong. Nghe hết là một loại tôn trọng. Nghe hết câu là tôn trọng lớn nhất.",
+   "points": [
+    "1. Đừng cắt ngang, đừng vội kết luận, đừng chuẩn bị câu trả lời khi người ta chưa nói xong.",
+    "2. Nghe hết là một loại tôn trọng."
+   ],
+   "punchline": "Nghe hết câu là tôn trọng lớn nhất.",
+   "subs": {
+    "line1": "MỖI NGÀY, HÃY LUYỆN NGHE HẾT CÂU CỦA NGƯỜI KHÁC",
+    "line2": "Đừng cắt ngang, đừng vội kết luận, đừng chuẩn bị câu trả lời khi người ta chưa nói xong",
+    "line3": "Nghe hết câu là tôn trọng lớn nhất."
+   },
+   "caption": "Bạn có hay cắt ngang lời người khác không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-01"
+  },
+  {
+   "num": 94,
+   "series": 10,
+   "title": "Nói ít, làm nhiều",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 47,
+   "date": "01/02/2027",
+   "weekday": "Thứ Hai",
+   "words": 44,
+   "hook": "Hôm nay, hãy nói ít hơn một chút và làm nhiều hơn một chút.",
+   "script": "Hôm nay, hãy nói ít hơn một chút và làm nhiều hơn một chút. Đừng nói về kế hoạch, hãy làm một bước nhỏ. Đừng nói về sự thay đổi, hãy thay đổi một thói quen nhỏ. Nói ít, làm nhiều, giá tự lên.",
+   "points": [
+    "1. Đừng nói về kế hoạch, hãy làm một bước nhỏ.",
+    "2. Đừng nói về sự thay đổi, hãy thay đổi một thói quen nhỏ."
+   ],
+   "punchline": "Nói ít, làm nhiều, giá tự lên.",
+   "subs": {
+    "line1": "HÔM NAY, HÃY NÓI ÍT HƠN MỘT CHÚT VÀ LÀM NHIỀU HƠN MỘT CHÚT",
+    "line2": "Đừng nói về kế hoạch, hãy làm một bước nhỏ",
+    "line3": "Nói ít, làm nhiều, giá tự lên."
+   },
+   "caption": "Hôm nay bạn sẽ làm thay vì nói điều gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-01"
+  },
+  {
+   "num": 95,
+   "series": 10,
+   "title": "Chọn một câu chốt",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 48,
+   "date": "02/02/2027",
+   "weekday": "Thứ Ba",
+   "words": 37,
+   "hook": "Mỗi ngày, hãy chọn cho mình một câu chốt.",
+   "script": "Mỗi ngày, hãy chọn cho mình một câu chốt. Một câu nhắc bạn giữ bình tĩnh, giữ vị thế, giữ lòng người. Khi nóng lên, hãy nhớ lại câu đó. Một câu chốt, giữ cả một ngày.",
+   "points": [
+    "1. Một câu nhắc bạn giữ bình tĩnh, giữ vị thế, giữ lòng người.",
+    "2. Khi nóng lên, hãy nhớ lại câu đó."
+   ],
+   "punchline": "Một câu chốt, giữ cả một ngày.",
+   "subs": {
+    "line1": "MỖI NGÀY, HÃY CHỌN CHO MÌNH MỘT CÂU CHỐT",
+    "line2": "Một câu nhắc bạn giữ bình tĩnh, giữ vị thế, giữ lòng người",
+    "line3": "Một câu chốt, giữ cả một ngày."
+   },
+   "caption": "Câu chốt của bạn hôm nay là gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-02"
+  },
+  {
+   "num": 96,
+   "series": 10,
+   "title": "Nhìn lại cuối ngày",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 48,
+   "date": "02/02/2027",
+   "weekday": "Thứ Ba",
+   "words": 49,
+   "hook": "Cuối ngày, hãy nhìn lại một lần mình đã phản ứng vội.",
+   "script": "Cuối ngày, hãy nhìn lại một lần mình đã phản ứng vội. Không phải để trách mình, mà để ngày mai làm tốt hơn một chút. Người tiến bộ không phải người không sai, mà là người sửa sai. Nhìn lại một chút, ngày mai tốt hơn một chút.",
+   "points": [
+    "1. Không phải để trách mình, mà để ngày mai làm tốt hơn một chút.",
+    "2. Người tiến bộ không phải người không sai, mà là người sửa sai."
+   ],
+   "punchline": "Nhìn lại một chút, ngày mai tốt hơn một chút.",
+   "subs": {
+    "line1": "CUỐI NGÀY, HÃY NHÌN LẠI MỘT LẦN MÌNH ĐÃ PHẢN ỨNG VỘI",
+    "line2": "Không phải để trách mình, mà để ngày mai làm tốt hơn một chút",
+    "line3": "Nhìn lại một chút, ngày mai tốt hơn một chút."
+   },
+   "caption": "Hôm nay bạn đã phản ứng vội ở đâu? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-02"
+  },
+  {
+   "num": 97,
+   "series": 10,
+   "title": "Tập nói không với drama",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 49,
+   "date": "03/02/2027",
+   "weekday": "Thứ Tư",
+   "words": 37,
+   "hook": "Từ hôm nay, hãy tập nói không với drama.",
+   "script": "Từ hôm nay, hãy tập nói không với drama. Không hóng chuyện, không tham gia tranh cãi, không kể chuyện của người khác. Bạn sẽ thấy đầu mình nhẹ hơn rất nhiều. Ít drama, nhiều bình an.",
+   "points": [
+    "1. Không hóng chuyện, không tham gia tranh cãi, không kể chuyện của người khác.",
+    "2. Bạn sẽ thấy đầu mình nhẹ hơn rất nhiều."
+   ],
+   "punchline": "Ít drama, nhiều bình an.",
+   "subs": {
+    "line1": "TỪ HÔM NAY, HÃY TẬP NÓI KHÔNG VỚI DRAMA",
+    "line2": "Không hóng chuyện, không tham gia tranh cãi, không kể chuyện của người khác",
+    "line3": "Ít drama, nhiều bình an."
+   },
+   "caption": "Bạn có sẵn sàng rời xa drama từ hôm nay không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-03"
+  },
+  {
+   "num": 98,
+   "series": 10,
+   "title": "Giữ dáng, giữ giọng",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 49,
+   "date": "03/02/2027",
+   "weekday": "Thứ Tư",
+   "words": 42,
+   "hook": "Khí chất bắt đầu từ những thứ rất nhỏ.",
+   "script": "Khí chất bắt đầu từ những thứ rất nhỏ. Giữ lưng thẳng, nói chậm, nhìn vào mắt người đối diện, cười nhẹ. Những thứ nhỏ này tạo nên cảm giác điềm tĩnh rất lớn. Nhỏ thôi, nhưng tạo nên khí chất lớn.",
+   "points": [
+    "1. Giữ lưng thẳng, nói chậm, nhìn vào mắt người đối diện, cười nhẹ.",
+    "2. Những thứ nhỏ này tạo nên cảm giác điềm tĩnh rất lớn."
+   ],
+   "punchline": "Nhỏ thôi, nhưng tạo nên khí chất lớn.",
+   "subs": {
+    "line1": "KHÍ CHẤT BẮT ĐẦU TỪ NHỮNG THỨ RẤT NHỎ",
+    "line2": "Giữ lưng thẳng, nói chậm, nhìn vào mắt người đối diện, cười nhẹ",
+    "line3": "Nhỏ thôi, nhưng tạo nên khí chất lớn."
+   },
+   "caption": "Bạn có để ý dáng và giọng của mình không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-03"
+  },
+  {
+   "num": 99,
+   "series": 10,
+   "title": "Kiên nhẫn 100 ngày",
+   "time": "07:00",
+   "type": "Triết lý",
+   "day": 50,
+   "date": "04/02/2027",
+   "weekday": "Thứ Năm",
+   "words": 44,
+   "hook": "Khí chất không luyện trong một ngày, mà trong một trăm ngày.",
+   "script": "Khí chất không luyện trong một ngày, mà trong một trăm ngày. Mỗi ngày bạn điềm hơn một chút, nói chậm hơn một chút, im đúng lúc hơn một chút. Một trăm ngày sau, bạn sẽ khác. Một trăm ngày, một con người khác.",
+   "points": [
+    "1. Mỗi ngày bạn điềm hơn một chút, nói chậm hơn một chút, im đúng lúc hơn một chút.",
+    "2. Một trăm ngày sau, bạn sẽ khác."
+   ],
+   "punchline": "Một trăm ngày, một con người khác.",
+   "subs": {
+    "line1": "KHÍ CHẤT KHÔNG LUYỆN TRONG MỘT NGÀY, MÀ TRONG MỘT TRĂM NGÀY",
+    "line2": "Mỗi ngày bạn điềm hơn một chút, nói chậm hơn một chút, im đúng lúc hơn một chút",
+    "line3": "Một trăm ngày, một con người khác."
+   },
+   "caption": "Bạn có dám kiên nhẫn một trăm ngày không? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-04"
+  },
+  {
+   "num": 100,
+   "series": 10,
+   "title": "Bạn giữ được giá của mình",
+   "time": "20:00",
+   "type": "Tình huống thực tế",
+   "day": 50,
+   "date": "04/02/2027",
+   "weekday": "Thứ Năm",
+   "words": 49,
+   "hook": "Đi đến clip cuối cùng này, tôi chỉ muốn nói một điều.",
+   "script": "Đi đến clip cuối cùng này, tôi chỉ muốn nói một điều. Bạn không cần trở thành ai khác, không cần gồng lên, không cần chứng minh. Bạn chỉ cần giữ được bình tĩnh, giữ được vị thế, giữ được lòng người. Giữ được mình, là giữ được giá.",
+   "points": [
+    "1. Bạn không cần trở thành ai khác, không cần gồng lên, không cần chứng minh.",
+    "2. Bạn chỉ cần giữ được bình tĩnh, giữ được vị thế, giữ được lòng người."
+   ],
+   "punchline": "Giữ được mình, là giữ được giá.",
+   "subs": {
+    "line1": "ĐI ĐẾN CLIP CUỐI CÙNG NÀY, TÔI CHỈ MUỐN NÓI MỘT ĐIỀU",
+    "line2": "Bạn không cần trở thành ai khác, không cần gồng lên, không cần chứng minh",
+    "line3": "Giữ được mình, là giữ được giá."
+   },
+   "caption": "Sau một trăm clip, điều bạn muốn giữ nhất là gì? #GiuGia #KhiChat #QuyCocTu",
+   "iso": "2027-02-04"
+  }
+ ]
+}

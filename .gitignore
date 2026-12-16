@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# runtime data (generated videos, audio, renders, db)
+data/
+public/generated/
+
+# env & secrets
+.env
+.env.*
+
+# deploy tooling
+.zcode-site/
+.zcode-site.json
+
+# misc
+*.log
+.DS_Store
