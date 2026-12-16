@@ -111,7 +111,7 @@ export default function Shell({ meta, clips }) {
           <div className="brand">
             <div className="seal">鬼谷</div>
             <div className="brand-t">
-              <b>QUỶ CỐC TỬ</b>
+              <b>HUYEN BAO SOCIAL</b>
               <span>MƯU LƯỢC ĐÔNG PHƯƠNG • TRANG CÁ NHÂN</span>
             </div>
           </div>

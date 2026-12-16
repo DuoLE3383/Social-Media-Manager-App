@@ -31,12 +31,12 @@ function resolveTarget(segments) {
 export async function GET(req, ctx) {
   const { path: segments } = await ctx.params;
   const target = resolveTarget(segments);
-  if (!target || !fs.existsSync(target) || !fs.statSync(target).isFile()) {
+  if (!target || !fs.existsSync(/*turbopackIgnore: true*/ target) || !fs.statSync(/*turbopackIgnore: true*/ target).isFile()) {
     return NextResponse.json({ error: 'Không tìm thấy file' }, { status: 404 });
   }
 
   const type = MIME[path.extname(target).toLowerCase()] || 'application/octet-stream';
-  const size = fs.statSync(target).size;
+  const size = fs.statSync(/*turbopackIgnore: true*/ target).size;
   const range = req.headers.get('range');
 
   if (range) {
@@ -47,7 +47,7 @@ export async function GET(req, ctx) {
       return new NextResponse(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
     }
     end = Math.min(end, size - 1);
-    const stream = fs.createReadStream(target, { start, end });
+    const stream = fs.createReadStream(/*turbopackIgnore: true*/ target, { start, end });
     return new NextResponse(stream, {
       status: 206,
       headers: {
@@ -60,7 +60,7 @@ export async function GET(req, ctx) {
     });
   }
 
-  const stream = fs.createReadStream(target);
+  const stream = fs.createReadStream(/*turbopackIgnore: true*/ target);
   return new NextResponse(stream, {
     status: 200,
     headers: {
