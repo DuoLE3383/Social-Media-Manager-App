@@ -438,3 +438,34 @@ button { font-family: inherit; }
   padding-left: 10px;
   margin-top: 8px;
 }
+
+/* ---------- AI Studio ---------- */
+.ai-studio .page-head h2 { font-size: 20px; margin: 10px 0 6px; }
+.ai-studio .muted { color: var(--muted); font-size: 13px; }
+.ai-warn {
+  background: var(--gold-dim); border: 1px solid var(--gold-line); border-radius: 12px;
+  padding: 16px 18px; margin: 14px 0;
+}
+.ai-warn b { color: var(--gold-bright); }
+.ai-warn p { font-size: 13px; margin: 6px 0; color: var(--text); }
+.ai-status { display: flex; gap: 8px; align-items: center; margin: 14px 0; flex-wrap: wrap; }
+.ai-row { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+.ai-row .grow { flex: 1; min-width: 160px; }
+.ai-row .chip input { accent-color: var(--gold); margin-right: 4px; }
+.ai-step {
+  margin: 10px 0; padding: 12px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--bg2);
+}
+.field-l {
+  display: block; font-size: 12px; letter-spacing: 1px; color: var(--muted);
+  font-weight: 600; margin: 12px 0 6px; text-transform: uppercase;
+}
+.ai-out {
+  white-space: pre-wrap; word-break: break-word; font-size: 13.5px; line-height: 1.55;
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 14px; margin: 8px 0; font-family: inherit; color: var(--text);
+}
+.ai-out-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ai-err { border-color: rgba(224, 96, 79, 0.5); }
+.ai-err-text { color: var(--red); font-size: 13px; }
+.field.area { width: 100%; resize: vertical; line-height: 1.5; }

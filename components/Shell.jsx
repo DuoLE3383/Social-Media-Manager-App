@@ -6,12 +6,14 @@ import ClipsView from './ClipsView';
 import CalendarView from './CalendarView';
 import StudioView from './StudioView';
 import PublishView from './PublishView';
+import AiStudioView from './AiStudioView';
 
 const TABS = [
   { id: 'dash', label: 'Tổng quan' },
   { id: 'clips', label: '100 Clip' },
   { id: 'calendar', label: 'Lịch 50 ngày' },
   { id: 'studio', label: 'Xưởng Video AI' },
+  { id: 'ai', label: 'AI Studio' },
   { id: 'publish', label: 'Đăng bài' },
 ];
 
@@ -144,6 +146,9 @@ export default function Shell({ meta, clips }) {
         )}
         {tab === 'studio' && (
           <StudioView clips={clips} db={db} notify={notify} refresh={refresh} />
+        )}
+        {tab === 'ai' && (
+          <AiStudioView notify={notify} />
         )}
         {tab === 'publish' && (
           <PublishView clips={clips} db={db} notify={notify} refresh={refresh} />
