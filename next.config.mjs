@@ -5,6 +5,9 @@ const nextConfig = {
   serverExternalPackages: ['z-ai-web-dev-sdk'],
   typescript: { ignoreBuildErrors: true },
   // App also reachable at /100clip (and /100clip/*) — e.g. /100clip, /100clip/api/state
+  async redirects() {
+    return [{ source: '/dang', destination: '/', permanent: false }];
+  },
   async rewrites() {
     return {
       beforeFiles: [

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import PublishQueue from './PublishQueue';
 
 const TAGS = '#quycocu #muuluat #trietly #danly #thanhhoc #fyp';
 
@@ -223,8 +224,7 @@ export default function PublishView({ clips, db, notify, refresh }) {
                     <div style={{ fontSize: 12.5, color: 'var(--muted)' }}>
                       {yt?.connected ? 'Đã kết nối' : 'Chưa kết nối'}
                       {!st.configured.youtube && ' • Chưa cấu hình API'}
-                      {' • '}<a href="/dang">Hàng đợi 100 clip</a>
-                    </div>
+                                          </div>
                   </div>
                   {yt?.connected ? (
                     <button className="btn sm red" onClick={() => disconnect('youtube')}>Ngắt kết nối</button>
@@ -357,6 +357,9 @@ export default function PublishView({ clips, db, notify, refresh }) {
             ))}
           </div>
         </div>
+      </div>
+      <div className="card" style={{ marginTop: 16 }}>
+        <PublishQueue />
       </div>
     </>
   );

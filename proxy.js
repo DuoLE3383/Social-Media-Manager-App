@@ -18,7 +18,7 @@ export function proxy(req) {
 
   const password = process.env.APP_PASSWORD;
   if (!password) {
-    if (path.startsWith('/api/social/') || path === '/dang') {
+    if (path.startsWith('/api/social/') ) {
       return new NextResponse('Đăng bài đang bị khoá: thêm APP_PASSWORD vào .env rồi khởi động lại app.', {
         status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' },
       });
