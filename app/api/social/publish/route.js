@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { writeDB, readDB, resolveStored } from '../../../../lib/store';
 import { tiktokPublishVideo, tiktokPublishStatus } from '../../../../lib/social/tiktok';
 import { fbPublishPageVideo } from '../../../../lib/social/facebook';
-import { remux } from '../../../../lib/queue';
+import { remux, postThreadsImage } from '../../../../lib/queue';
 import { ytUpload } from '../../../../lib/social/youtube';
 import fs from 'fs';
 import { siteOrigin, ensureFreshTikTok, markPosted } from '../../../../lib/social/core';
@@ -14,11 +14,39 @@ export async function POST(req) {
   const body = await req.json().catch(() => ({}));
   const { platform, clip, sourceId, pageId, caption, privacyLevel, title, publishAt } = body;
 
-  if (!['tiktok', 'facebook', 'youtube'].includes(platform)) {
+  if (!['tiktok', 'facebook', 'youtube', 'threads'].includes(platform)) {
     return NextResponse.json({ error: 'Nền tảng không hợp lệ' }, { status: 400 });
   }
 
   const db = readDB();
+
+  if (platform === 'threads') {
+    const num = Number(clip);
+    if (!Number.isInteger(num) || num < 1 || num > 100) return NextResponse.json({ error: 'Số clip không hợp lệ' }, { status: 400 });
+    const q = (db.queue || []).find((x) => x.clip === num && x.platform === 'threads');
+    if ((num >= 3 && num <= 10) || q?.status === 'EXTERNAL'
+      || db.publications.some((x) => Number(x.clip) === num && x.platform === 'threads' && x.status === 'SUCCESS')) {
+      return NextResponse.json({ error: `Clip ${num} đã được đăng/lên lịch Threads — không đăng trùng` }, { status: 409 });
+    }
+    const text = String(caption || '').trim();
+    if (!text || text.length > 500) return NextResponse.json({ error: 'Caption Threads cần 1–500 ký tự' }, { status: 400 });
+    try {
+      const postId = await postThreadsImage(num, text);
+      const publication = {
+        id: `pub_${Date.now()}_threads`, clip: num, platform: 'threads', target: 'Threads', status: 'SUCCESS',
+        postId, url: null, error: null, caption: text, createdAt: new Date().toISOString(), finishedAt: new Date().toISOString(),
+      };
+      await writeDB((d) => {
+        d.publications.unshift(publication);
+        markPosted(d, num, 'threads', publication.id);
+        const it = (d.queue || []).find((x) => x.clip === num && x.platform === 'threads');
+        if (it) it.status = 'DONE';
+      });
+      return NextResponse.json({ ok: true, publication });
+    } catch (e) {
+      return NextResponse.json({ error: e?.message || 'Đăng Threads thất bại' }, { status: 500 });
+    }
+  }
 
   // resolve the media source to a PUBLIC absolute URL (TikTok/Facebook pull from it)
   const source = String(sourceId || '');
