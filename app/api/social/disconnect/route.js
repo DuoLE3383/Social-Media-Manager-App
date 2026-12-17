@@ -5,7 +5,7 @@ import { writeDB } from '../../../../lib/store';
 export async function POST(req) {
   const body = await req.json().catch(() => ({}));
   const platform = body.platform;
-  if (!['tiktok', 'facebook'].includes(platform)) {
+  if (!['tiktok', 'facebook', 'youtube'].includes(platform)) {
     return NextResponse.json({ error: 'Nền tảng không hợp lệ' }, { status: 400 });
   }
   await writeDB((db) => {

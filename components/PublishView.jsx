@@ -7,6 +7,7 @@ const TAGS = '#quycocu #muuluat #trietly #danly #thanhhoc #fyp';
 const PLATFORM_LABEL = {
   tiktok: 'TikTok',
   facebook: 'Facebook',
+  youtube: 'YouTube',
 };
 
 function fmtTime(iso) {
@@ -43,6 +44,7 @@ export default function PublishView({ clips, db, notify, refresh }) {
   const [captionTouched, setCaptionTouched] = useState(false);
   const [privacy, setPrivacy] = useState('SELF_ONLY');
   const [pageId, setPageId] = useState('');
+  const [ytWhen, setYtWhen] = useState('');
   const [publishing, setPublishing] = useState(null); // 'tiktok' | 'facebook'
 
   const clip = useMemo(() => clips.find((c) => c.num === clipNum) || clips[0], [clips, clipNum]);
@@ -54,8 +56,11 @@ export default function PublishView({ clips, db, notify, refresh }) {
       .map((r) => ({ id: `render:${r.id}`, label: `Clip hoàn chỉnh (có tiếng) • ${(r.bytes / 1048576).toFixed(1)} MB` }));
     const videos = (db.videos || []).filter((v) => v.clip === clipNum && v.status === 'SUCCESS')
       .map((v) => ({ id: `video:${v.id}`, label: `Video AI • ${v.opts?.duration}s • ${v.opts?.size}` }));
-    return [...renders, ...videos];
-  }, [db.renders, db.videos, clipNum]);
+    const files = (st?.clipFiles || []).includes(clipNum)
+      ? [{ id: `file:${clipNum}`, label: `File clip ${String(clipNum).padStart(2, '0')} có sẵn trong thư mục` }]
+      : [];
+    return [...renders, ...videos, ...files];
+  }, [db.renders, db.videos, clipNum, st]);
 
   useEffect(() => {
     let alive = true;
@@ -137,7 +142,7 @@ export default function PublishView({ clips, db, notify, refresh }) {
       const r = await fetch('/api/social/publish', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ platform, clip: clip.num, sourceId, pageId, caption, privacyLevel: privacy }),
+        body: JSON.stringify({ platform, clip: clip.num, sourceId, pageId, caption, privacyLevel: privacy, title: clip.title, publishAt: ytWhen ? new Date(ytWhen).toISOString() : null }),
       });
       const d = await r.json();
       if (r.ok) {
@@ -157,6 +162,7 @@ export default function PublishView({ clips, db, notify, refresh }) {
 
   const tt = st?.tiktok;
   const fb = st?.facebook;
+  const yt = st?.youtube;
   const clipStat = statuses[String(clip?.num)] || {};
 
   return (
@@ -212,8 +218,19 @@ export default function PublishView({ clips, db, notify, refresh }) {
                 </div>
                 <div className="conn-row">
                   <div className="conn-logo">▶</div>
-                  <div className="conn-name"><b>YouTube &amp; hàng đợi 100 clip</b></div>
-                  <a className="btn sm primary" href="/dang">Mở YouTube</a>
+                  <div className="conn-name">
+                    <b>YouTube Shorts</b>
+                    <div style={{ fontSize: 12.5, color: 'var(--muted)' }}>
+                      {yt?.connected ? 'Đã kết nối' : 'Chưa kết nối'}
+                      {!st.configured.youtube && ' • Chưa cấu hình API'}
+                      {' • '}<a href="/dang">Hàng đợi 100 clip</a>
+                    </div>
+                  </div>
+                  {yt?.connected ? (
+                    <button className="btn sm red" onClick={() => disconnect('youtube')}>Ngắt kết nối</button>
+                  ) : (
+                    <button className="btn sm primary" onClick={() => connect('youtube')}>Kết nối YouTube</button>
+                  )}
                 </div>
                 <SetupHint st={st} />
               </>
@@ -275,7 +292,19 @@ export default function PublishView({ clips, db, notify, refresh }) {
               )}
             </div>
 
+            <div className="field">
+              <label>HẸN GIỜ YOUTUBE (để trống = công khai ngay)</label>
+              <input type="datetime-local" value={ytWhen} onChange={(e) => setYtWhen(e.target.value)} />
+            </div>
+
             <div className="pub-actions">
+              <button
+                className="btn primary"
+                onClick={() => publish('youtube')}
+                disabled={publishing !== null || !yt?.connected || !sourceId}
+              >
+                {publishing === 'youtube' ? <span className="spin" /> : null} Đăng lên YouTube
+              </button>
               <button
                 className="btn primary"
                 onClick={() => publish('tiktok')}

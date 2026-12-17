@@ -46,7 +46,7 @@ export default function Shell({ meta, clips }) {
       const ok = q.get('social_connected');
       const err = q.get('social_error');
       if (ok) {
-        notify(`Đã kết nối ${ok === 'tiktok' ? 'TikTok' : 'Facebook'} thành công`);
+        notify(`Đã kết nối ${({ tiktok: 'TikTok', youtube: 'YouTube' })[ok] || 'Facebook'} thành công`);
         refresh();
       }
       if (err) notify(decodeURIComponent(err), true);

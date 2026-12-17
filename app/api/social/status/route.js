@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import { readDB } from '../../../../lib/store';
 import { tiktokConfigured } from '../../../../lib/social/tiktok';
 import { fbConfigured } from '../../../../lib/social/facebook';
+import { clipFile } from '../../../../lib/queue';
+import { ytConfigured } from '../../../../lib/social/youtube';
 import { siteOrigin } from '../../../../lib/social/core';
 
 // Connection status for the UI. Never exposes access/refresh tokens.
@@ -14,7 +16,9 @@ export async function GET(req) {
   const fbExpired = fb?.expiresAt ? fb.expiresAt < Date.now() : false;
 
   return NextResponse.json({
-    configured: { tiktok: tiktokConfigured(), facebook: fbConfigured() },
+    configured: { tiktok: tiktokConfigured(), facebook: fbConfigured(), youtube: ytConfigured() },
+    youtube: { connected: !!db.social?.youtube?.refreshToken },
+    clipFiles: Array.from({ length: 100 }, (_, i) => i + 1).filter((n) => clipFile(n)),
     origin,
     redirectUris: {
       tiktok: `${origin}/api/social/tiktok/callback`,
