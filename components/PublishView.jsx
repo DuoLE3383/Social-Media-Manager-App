@@ -210,6 +210,11 @@ export default function PublishView({ clips, db, notify, refresh }) {
                     <button className="btn sm primary" onClick={() => connect('facebook')}>Kết nối Facebook</button>
                   )}
                 </div>
+                <div className="conn-row">
+                  <div className="conn-logo">▶</div>
+                  <div className="conn-name"><b>YouTube &amp; hàng đợi 100 clip</b></div>
+                  <a className="btn sm primary" href="/dang">Mở YouTube</a>
+                </div>
                 <SetupHint st={st} />
               </>
             )}
