@@ -24,7 +24,7 @@ function resolveTarget(segments) {
   if (clean[0] === 'generated' || clean[0] === 'api' || clean[0] === 'files') clean.shift();
   if (!clean.length) return null;
   const target = path.join(GEN_DIR, ...clean);
-  if (!target.startsWith(GEN_DIR)) return null; // containment check
+  if (!target.startsWith(GEN_DIR + path.sep)) return null; // containment check
   return target;
 }
 

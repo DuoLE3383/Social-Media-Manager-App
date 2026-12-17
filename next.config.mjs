@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone',
+  experimental: { proxyClientMaxBodySize: '200mb' },
   serverExternalPackages: ['z-ai-web-dev-sdk'],
   typescript: { ignoreBuildErrors: true },
   // App also reachable at /100clip (and /100clip/*) — e.g. /100clip, /100clip/api/state
