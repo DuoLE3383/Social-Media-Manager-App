@@ -185,9 +185,9 @@ export default function AiStudioView({ notify }) {
       )}
       {status?.ok && (
         <div className="ai-status">
-          <span className="chip gold">Ollama đã kết nối</span>
+          <span className="chip gold">{status.provider === 'openai' ? 'AI server đã kết nối' : 'Ollama đã kết nối'}</span>
           <span className="chip">model: {status.model}</span>
-          {status.modelPremium && <span className="chip">premium: {status.modelPremium}</span>}
+          <span className="chip">{status.url}</span>
         </div>
       )}
 
