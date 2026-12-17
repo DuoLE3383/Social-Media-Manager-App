@@ -10,7 +10,11 @@ const same = (a, b) => {
 
 export function proxy(req) {
   const path = req.nextUrl.pathname.replace(/^\/100clip(?=\/|$)/, '') || '/';
-  if (path.startsWith('/api/files/') || /^\/tiktok[\w.-]*\.txt$/.test(path)) return NextResponse.next();
+  if (
+    path.startsWith('/api/files/') ||
+    /^\/tiktok[\w.-]*\.txt$/.test(path) ||
+    path === '/terms.html' || path === '/privacy.html'
+  ) return NextResponse.next();
 
   const password = process.env.APP_PASSWORD;
   if (!password) {
