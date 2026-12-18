@@ -2,36 +2,23 @@ import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 import { GEN_DIR } from '../../../../lib/store';
+import { resolveAllowedFile } from '../../../../lib/fileAccess';
 
 const MIME = {
   '.mp4': 'video/mp4',
+  '.mov': 'video/quicktime',
   '.webm': 'video/webm',
-  '.wav': 'audio/wav',
-  '.mp3': 'audio/mpeg',
-  '.png': 'image/png',
   '.jpg': 'image/jpeg',
-  '.jpeg': 'image/jpeg',
 };
 
-// Serve generated files (videos / audio / renders / character image).
-// Accepts /api/files/<rel>; also tolerates legacy /generated/<rel> URLs
-// stored in old DB records.
-function resolveTarget(segments) {
-  const clean = (segments || [])
-    .map((s) => decodeURIComponent(s))
-    .filter((s) => s && s !== '.' && s !== '..');
-  // drop a leading 'generated' if the record used the legacy prefix
-  if (clean[0] === 'generated' || clean[0] === 'api' || clean[0] === 'files') clean.shift();
-  if (!clean.length) return null;
-  const target = path.join(GEN_DIR, ...clean);
-  if (!target.startsWith(GEN_DIR + path.sep)) return null; // containment check
-  return target;
-}
-
+// Route công khai (proxy.js không đòi mật khẩu) nên chỉ phục vụ video thư mục san-sang:
+//   /api/files/san-sang/<file>.mp4|.mov|.webm  (CLIP_DIR)
+//   /api/files/queue/clipNN.mp4|.jpg           (bản remux + ảnh Threads của clip san-sang)
+// Mọi đường dẫn khác → 404. Xem lib/fileAccess.mjs.
 export async function GET(req, ctx) {
   const { path: segments } = await ctx.params;
-  const target = resolveTarget(segments);
-  if (!target || !fs.existsSync(/*turbopackIgnore: true*/ target) || !fs.statSync(/*turbopackIgnore: true*/ target).isFile()) {
+  const target = resolveAllowedFile(segments, { genDir: GEN_DIR });
+  if (!target) {
     return NextResponse.json({ error: 'Không tìm thấy file' }, { status: 404 });
   }
 
