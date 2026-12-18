@@ -155,8 +155,28 @@ for (const [name, load] of [['facebook', () => facebook(db)], ['instagram', () =
     out.push(`### ${name}`, `Không đọc được số liệu: ${String(e.message).slice(0, 200)}`, '');
   }
 }
-out.push('### youtube', 'Không đọc được số liệu: token chỉ có quyền đăng video. Xem YouTube Studio.', '',
-  '### tiktok', 'Không đọc được số liệu: kết nối thiếu quyền thống kê. Xem TikTok Studio.', '');
+// YouTube, TikTok không đọc được qua API: tác vụ của Claude đọc Studio trên web rồi ghi data/reports/web.json.
+let web = {};
+try { web = JSON.parse(fs.readFileSync(path.join(DIR, 'web.json'), 'utf-8')); } catch { /* chưa có */ }
+const LABELS = { views: 'lượt xem', watchHours: 'giờ xem', likes: 'thích', comments: 'bình luận', shares: 'chia sẻ' };
+for (const name of ['youtube', 'tiktok']) {
+  const w = web[name];
+  out.push(`### ${name}`);
+  if (!w) { out.push('Chưa có số liệu đọc từ web.', ''); continue; }
+  snap.totals[name] = w;
+  const d = (k) => {
+    const before = prev?.totals?.[name]?.[k];
+    if (before == null || w[k] == null) return '';
+    const diff = Math.round((w[k] - before) * 10) / 10;
+    return ` (${diff >= 0 ? '+' : ''}${diff})`;
+  };
+  const old = now - new Date(w.at).getTime() > 9 * H ? ' ⚠️ số cũ' : '';
+  out.push(`- Đọc từ web lúc ${vn(w.at)}${old}${w.account ? `, tài khoản ${w.account}` : ''}`);
+  if (w.followers != null) out.push(`- Người theo dõi: ${w.followers}${d('followers')}`);
+  const parts = Object.entries(LABELS).filter(([k]) => w[k] != null).map(([k, label]) => `${w[k]} ${label}${d(k)}`);
+  if (parts.length) out.push(`- ${w.period || 'Gần đây'}: ${parts.join(', ')}`);
+  out.push('');
+}
 
 chat.push('', '📈 Từng nền tảng', ...out.slice(sectionStart).map((l) => l.replace(/^### /, '• ')).filter(Boolean));
 const text = out.join('\n');
