@@ -7,8 +7,10 @@ import CalendarView from './CalendarView';
 import StudioView from './StudioView';
 import PublishView from './PublishView';
 import AiStudioView from './AiStudioView';
+import AnalyticsView from './AnalyticsView';
 
 const TABS = [
+  { id: 'analytics', label: 'Phân tích' },
   { id: 'dash', label: 'Tổng quan' },
   { id: 'clips', label: '100 Clip' },
   { id: 'calendar', label: 'Lịch 50 ngày' },
@@ -18,7 +20,7 @@ const TABS = [
 ];
 
 export default function Shell({ meta, clips }) {
-  const [tab, setTab] = useState('dash');
+  const [tab, setTab] = useState('analytics');
   const [db, setDb] = useState({ statuses: {}, videos: [], audios: [], renders: [], character: null });
   const [toast, setToast] = useState(null);
   const toastTimer = useRef(null);
@@ -135,6 +137,7 @@ export default function Shell({ meta, clips }) {
       </header>
 
       <main className="wrap">
+        {tab === 'analytics' && <AnalyticsView notify={notify} />}
         {tab === 'dash' && (
           <DashboardView meta={meta} clips={clips} db={db} onOpenClip={openClipInList} openStudio={openStudio} notify={notify} refresh={refresh} />
         )}
