@@ -9,6 +9,42 @@ import { igAccountForPage } from '../lib/social/meta.mjs';
 const FB = 'https://graph.facebook.com/v23.0';
 const TH = 'https://graph.threads.net/v1.0';
 const DIR = path.join('data', 'reports');
+// Bot Telegram: lấy từ env, hoặc chỉ đúng 3 biến TELEGRAM_* trong file TELEGRAM_ENV_FILE
+// (dùng chung bot giám sát sẵn có, không chép token sang repo này).
+function telegramConfig() {
+  const cfg = {};
+  let file = '';
+  try { file = fs.readFileSync(process.env.TELEGRAM_ENV_FILE || '/home/duong/Elliot/.env', 'utf-8'); } catch { /* không có file */ }
+  for (const k of ['TELEGRAM_BOT_TOKEN', 'TELEGRAM_CHAT_ID', 'TELEGRAM_API_BASE']) {
+    const m = file.match(new RegExp(`^${k}=(.*)$`, 'm'));
+    // bỏ chú thích cuối dòng và dấu nháy
+    cfg[k] = process.env[k] || (m ? m[1].replace(/\s+#.*$/, '').trim().replace(/^["']|["']$/g, '') : '');
+  }
+  return cfg;
+}
+
+async function sendTelegram(body) {
+  const { TELEGRAM_BOT_TOKEN: token, TELEGRAM_CHAT_ID: chatId, TELEGRAM_API_BASE: base } = telegramConfig();
+  if (!token || !chatId) return console.error('[telegram] chưa cấu hình bot');
+  // giá trị mẫu trong .env (có <...>) không phải URL thật → dùng API gốc
+  const root = /^https?:\/\/[A-Za-z0-9.-]+(:\d+)?(\/[\w./-]*)?$/.test(base) ? base : 'https://api.telegram.org';
+  const url = `${root.replace(/\/$/, '')}/bot${token}/sendMessage`;
+  for (let i = 1; i <= 3; i += 1) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ chat_id: chatId, text: body.slice(0, 4000) }), signal: AbortSignal.timeout(20_000),
+      });
+      const j = await res.json().catch(() => ({}));
+      if (j.ok) return console.log('[telegram] đã gửi');
+      console.error(`[telegram] lỗi ${res.status}: ${j.description || ''}`);
+    } catch (e) {
+      console.error(`[telegram] lỗi mạng lần ${i}: ${e.cause?.code || e.name}`);
+    }
+    await new Promise((r) => setTimeout(r, 3000 * i));
+  }
+}
+
 const vn = (d) => new Date(d).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour12: false });
 
 // Lỗi chỉ giữ message của API, không bao giờ in URL (URL chứa token).
@@ -75,6 +111,7 @@ const out = [`# Tổng kết ${vn(now)}`, ''];
 if (prev) out.push(`So với báo cáo trước (${vn(prev.at)}).`, '');
 out.push('## Hàng đợi', '', '| Nền tảng | Tự đăng | Đăng 8h qua | Đã đăng qua app | Chờ | Lỗi | Bỏ qua | Đến hạn 8h tới | Bài kế tiếp |', '|---|---|---|---|---|---|---|---|---|');
 const problems = [];
+const chat = [`📊 Social: tổng kết ${vn(now)}`, ''];
 for (const p of PLATFORMS) {
   const q = queue.filter((i) => i.platform === p);
   const n = (s) => q.filter((i) => i.status === s).length;
@@ -83,6 +120,7 @@ for (const p of PLATFORMS) {
   const due = pending.filter((i) => new Date(i.runAt).getTime() <= now + 8 * H).length;
   const next = pending[0] ? `clip ${pending[0].clip}, ${vn(pending[0].runAt)}` : '-';
   out.push(`| ${p} | ${cfg[p].auto ? 'bật' : 'TẮT'} | ${recent} | ${n('DONE')} | ${n('PENDING')} | ${n('FAIL')} | ${n('SKIPPED')} | ${due} | ${next} |`);
+  chat.push(`${p}: ${cfg[p].auto ? 'bật' : 'TẮT'} | đăng 8h qua ${recent} | chờ ${n('PENDING')}${n('FAIL') ? ` | lỗi ${n('FAIL')}` : ''}${n('SKIPPED') ? ` | bỏ qua ${n('SKIPPED')}` : ''}${due ? ` | 8h tới ${due}` : ''}`);
   for (const i of q.filter((x) => x.status === 'FAIL' || (x.status === 'PENDING' && x.error))) {
     problems.push(`${p} clip ${i.clip}: ${String(i.error || '').replace(/access_token=[^&\s]+/g, 'access_token=***').slice(0, 160)}`);
   }
@@ -96,6 +134,9 @@ if (missing.length) out.push(`- Thiếu file video cho clip sắp đăng trong 7
 if (later) out.push(`- Video đầu tiên còn thiếu: clip ${later.clip}, đến hạn ${vn(later.runAt)}`);
 if (!problems.length && !missing.length) out.push('- Không có bài lỗi; đủ video cho 7 ngày tới.');
 
+const notes = out.slice(out.indexOf('## Cần chú ý') + 2);
+chat.push('', '⚠️ Cần chú ý', ...notes);
+const sectionStart = out.length + 3;
 out.push('', '## Từng nền tảng', '');
 for (const [name, load] of [['facebook', () => facebook(db)], ['instagram', () => instagram(db)], ['threads', threads]]) {
   try {
@@ -117,9 +158,11 @@ for (const [name, load] of [['facebook', () => facebook(db)], ['instagram', () =
 out.push('### youtube', 'Không đọc được số liệu: token chỉ có quyền đăng video. Xem YouTube Studio.', '',
   '### tiktok', 'Không đọc được số liệu: kết nối thiếu quyền thống kê. Xem TikTok Studio.', '');
 
+chat.push('', '📈 Từng nền tảng', ...out.slice(sectionStart).map((l) => l.replace(/^### /, '• ')).filter(Boolean));
 const text = out.join('\n');
 const stamp = new Date(now + 7 * H).toISOString().slice(0, 16).replace(/[T:]/g, '-');
 fs.writeFileSync(path.join(DIR, `${stamp}.md`), text);
 fs.writeFileSync(path.join(DIR, 'moi-nhat.md'), text);
 fs.writeFileSync(snapFile, JSON.stringify(snap));
 console.log(text);
+await sendTelegram(chat.join('\n'));
