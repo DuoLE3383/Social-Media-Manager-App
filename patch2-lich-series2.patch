@@ -1,0 +1,3932 @@
+From 958706692424d9544e3fb12c02fd434067f45b14 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 02:14:39 +0700
+Subject: [PATCH] feat: series 2 2 clip/ngay tu 20/12 (12:00,21:00),
+ TikTok/YouTube series 2 dang bang client web
+
+---
+ lib/clips2.json | 3040 ++++++++++++++++++++++++++++++++++++++++++-----
+ lib/queue.mjs   |   14 +-
+ 2 files changed, 2732 insertions(+), 322 deletions(-)
+
+diff --git a/lib/clips2.json b/lib/clips2.json
+index 043743d..9d06fc3 100644
+--- a/lib/clips2.json
++++ b/lib/clips2.json
+@@ -5,11 +5,11 @@
+    "num": 101,
+    "series": 11,
+    "title": "Thở ra dài hơn thở vào, cả người sẽ dịu lại",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 51,
+-   "date": "05/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 1,
++   "date": "20/12/2026",
++   "weekday": "Chủ nhật",
+    "words": 40,
+    "hook": "Khi căng thẳng, hãy thở vào bốn nhịp, thở ra sáu nhịp.",
+    "script": "Khi căng thẳng, hãy thở vào bốn nhịp, thở ra sáu nhịp. Làm ba lần thôi. Hơi thở dài hơn khiến cơ thể hiểu rằng mình đang an toàn. Thở ra dài hơn thở vào, cả người sẽ dịu lại.",
+@@ -24,17 +24,17 @@
+     "line3": "Thở ra dài hơn thở vào, cả người sẽ dịu lại."
+    },
+    "caption": "Thở ra dài hơn thở vào, cả người sẽ dịu lại. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-05"
++   "iso": "2026-12-20"
+   },
+   {
+    "num": 102,
+    "series": 11,
+    "title": "Mười phút đầu ngày, hãy giữ cho riêng mình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 51,
+-   "date": "05/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 1,
++   "date": "20/12/2026",
++   "weekday": "Chủ nhật",
+    "words": 44,
+    "hook": "Mười phút đầu ngày, đừng chạm vào điện thoại.",
+    "script": "Mười phút đầu ngày, đừng chạm vào điện thoại. Hãy để đầu óc thức dậy bằng suy nghĩ của chính mình. Người cầm lái ngày mới của bạn nên là bạn, không phải thông báo. Mười phút đầu ngày, hãy giữ cho riêng mình.",
+@@ -49,17 +49,17 @@
+     "line3": "Mười phút đầu ngày, hãy giữ cho riêng mình."
+    },
+    "caption": "Mười phút đầu ngày, hãy giữ cho riêng mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-05"
++   "iso": "2026-12-20"
+   },
+   {
+    "num": 103,
+    "series": 11,
+    "title": "Uống nước trước, trả lời sau",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 52,
+-   "date": "06/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 2,
++   "date": "21/12/2026",
++   "weekday": "Thứ Hai",
+    "words": 36,
+    "hook": "Nhận tin nhắn khó chịu, đừng trả lời ngay.",
+    "script": "Nhận tin nhắn khó chịu, đừng trả lời ngay. Hãy uống một ngụm nước, rồi đọc lại một lần nữa. Thường thì cơn giận qua đi nhanh hơn bạn nghĩ. Uống nước trước, trả lời sau.",
+@@ -74,17 +74,17 @@
+     "line3": "Uống nước trước, trả lời sau."
+    },
+    "caption": "Uống nước trước, trả lời sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-06"
++   "iso": "2026-12-21"
+   },
+   {
+    "num": 104,
+    "series": 11,
+    "title": "Đếm đến ba, bớt được cả trăm lần hối hận",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 52,
+-   "date": "06/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 2,
++   "date": "21/12/2026",
++   "weekday": "Thứ Hai",
+    "words": 45,
+    "hook": "Trước khi nói điều có thể làm người khác đau, hãy đếm thầm đến ba.",
+    "script": "Trước khi nói điều có thể làm người khác đau, hãy đếm thầm đến ba. Một, bạn có chắc đúng không. Hai, có cần nói bây giờ không. Ba, nói ra có giúp gì không. Đếm đến ba, bớt được cả trăm lần hối hận.",
+@@ -100,17 +100,17 @@
+     "line3": "Đếm đến ba, bớt được cả trăm lần hối hận."
+    },
+    "caption": "Đếm đến ba, bớt được cả trăm lần hối hận. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-06"
++   "iso": "2026-12-21"
+   },
+   {
+    "num": 105,
+    "series": 11,
+    "title": "Một phút im lặng, đổi lấy cả ngày sáng suốt",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 53,
+-   "date": "07/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 3,
++   "date": "22/12/2026",
++   "weekday": "Thứ Ba",
+    "words": 46,
+    "hook": "Mỗi ngày, hãy dành một phút nhìn ra cửa sổ, không làm gì cả.",
+    "script": "Mỗi ngày, hãy dành một phút nhìn ra cửa sổ, không làm gì cả. Không điện thoại, không suy nghĩ về việc phải làm. Bộ não cần những khoảng trống để sắp xếp lại mọi thứ. Một phút im lặng, đổi lấy cả ngày sáng suốt.",
+@@ -125,17 +125,17 @@
+     "line3": "Một phút im lặng, đổi lấy cả ngày sáng suốt."
+    },
+    "caption": "Một phút im lặng, đổi lấy cả ngày sáng suốt. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-07"
++   "iso": "2026-12-22"
+   },
+   {
+    "num": 106,
+    "series": 11,
+    "title": "Ba dòng ngắn thôi, nhưng sau một tháng bạn sẽ thấy mình đã đi xa thế nào",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 53,
+-   "date": "07/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 3,
++   "date": "22/12/2026",
++   "weekday": "Thứ Ba",
+    "words": 41,
+    "hook": "Cuối ngày, hãy viết ba dòng.",
+    "script": "Cuối ngày, hãy viết ba dòng. Hôm nay mình làm được gì. Hôm nay mình học được gì. Ngày mai mình muốn thử gì. Ba dòng ngắn thôi, nhưng sau một tháng bạn sẽ thấy mình đã đi xa thế nào.",
+@@ -151,17 +151,17 @@
+     "line3": "Ba dòng ngắn thôi, nhưng sau một tháng bạn sẽ thấy mình đã đi xa thế nào."
+    },
+    "caption": "Ba dòng ngắn thôi, nhưng sau một tháng bạn sẽ thấy mình đã đi xa thế nào. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-07"
++   "iso": "2026-12-22"
+   },
+   {
+    "num": 107,
+    "series": 11,
+    "title": "Đi chậm một chút, đầu óc nhẹ đi nhiều",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 54,
+-   "date": "08/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 4,
++   "date": "23/12/2026",
++   "weekday": "Thứ Tư",
+    "words": 41,
+    "hook": "Hôm nay, hãy thử đi bộ chậm hơn bình thường.",
+    "script": "Hôm nay, hãy thử đi bộ chậm hơn bình thường. Chỉ năm phút thôi. Bước chậm, thở đều, nhìn xung quanh. Khi bước chân chậm lại, suy nghĩ cũng chậm lại theo. Đi chậm một chút, đầu óc nhẹ đi nhiều.",
+@@ -177,17 +177,17 @@
+     "line3": "Đi chậm một chút, đầu óc nhẹ đi nhiều."
+    },
+    "caption": "Đi chậm một chút, đầu óc nhẹ đi nhiều. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-08"
++   "iso": "2026-12-23"
+   },
+   {
+    "num": 108,
+    "series": 11,
+    "title": "Biết nói để mình nghĩ đã, đó là sự điềm tĩnh",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 54,
+-   "date": "08/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 4,
++   "date": "23/12/2026",
++   "weekday": "Thứ Tư",
+    "words": 53,
+    "hook": "Có người hỏi mà bạn chưa chắc câu trả lời, đừng vội đáp.",
+    "script": "Có người hỏi mà bạn chưa chắc câu trả lời, đừng vội đáp. Hãy nói, để mình nghĩ một chút rồi trả lời bạn. Câu này không làm bạn yếu đi, nó cho thấy bạn đủ vững để không trả lời bừa. Biết nói để mình nghĩ đã, đó là sự điềm tĩnh.",
+@@ -202,17 +202,17 @@
+     "line3": "Biết nói để mình nghĩ đã, đó là sự điềm tĩnh."
+    },
+    "caption": "Biết nói để mình nghĩ đã, đó là sự điềm tĩnh. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-08"
++   "iso": "2026-12-23"
+   },
+   {
+    "num": 109,
+    "series": 11,
+    "title": "Cảm ơn chậm một chút, ấm hơn rất nhiều",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 55,
+-   "date": "09/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 5,
++   "date": "24/12/2026",
++   "weekday": "Thứ Năm",
+    "words": 42,
+    "hook": "Hôm nay, hãy nói lời cảm ơn thật chậm với một người.",
+    "script": "Hôm nay, hãy nói lời cảm ơn thật chậm với một người. Nhìn vào mắt họ, nói rõ vì điều gì. Lời cảm ơn có chủ đích làm người nghe nhớ rất lâu. Cảm ơn chậm một chút, ấm hơn rất nhiều.",
+@@ -227,17 +227,17 @@
+     "line3": "Cảm ơn chậm một chút, ấm hơn rất nhiều."
+    },
+    "caption": "Cảm ơn chậm một chút, ấm hơn rất nhiều. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-09"
++   "iso": "2026-12-24"
+   },
+   {
+    "num": 110,
+    "series": 11,
+    "title": "Một việc một lúc, đó là cách tôn trọng người và tôn trọng mình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 55,
+-   "date": "09/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 5,
++   "date": "24/12/2026",
++   "weekday": "Thứ Năm",
+    "words": 44,
+    "hook": "Mỗi lần chỉ làm một việc.",
+    "script": "Mỗi lần chỉ làm một việc. Đừng vừa trả lời tin nhắn vừa nghe người khác nói. Khi bạn chú tâm trọn vẹn, người đối diện cảm nhận được ngay. Một việc một lúc, đó là cách tôn trọng người và tôn trọng mình.",
+@@ -252,17 +252,17 @@
+     "line3": "Một việc một lúc, đó là cách tôn trọng người và tôn trọng mình."
+    },
+    "caption": "Một việc một lúc, đó là cách tôn trọng người và tôn trọng mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-09"
++   "iso": "2026-12-24"
+   },
+   {
+    "num": 111,
+    "series": 11,
+    "title": "Tắt bớt thông báo, bật lại sự bình yên",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 56,
+-   "date": "10/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 6,
++   "date": "25/12/2026",
++   "weekday": "Thứ Sáu",
+    "words": 40,
+    "hook": "Hãy tắt những thông báo không cần thiết.",
+    "script": "Hãy tắt những thông báo không cần thiết. Mỗi tiếng ting là một lần sự chú ý của bạn bị cướp đi. Bạn không cần biết mọi thứ ngay lập tức. Tắt bớt thông báo, bật lại sự bình yên.",
+@@ -277,17 +277,17 @@
+     "line3": "Tắt bớt thông báo, bật lại sự bình yên."
+    },
+    "caption": "Tắt bớt thông báo, bật lại sự bình yên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-10"
++   "iso": "2026-12-25"
+   },
+   {
+    "num": 112,
+    "series": 11,
+    "title": "Một nụ cười nhẹ, mở cửa cho cả cuộc gặp",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 56,
+-   "date": "10/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 6,
++   "date": "25/12/2026",
++   "weekday": "Thứ Sáu",
+    "words": 53,
+    "hook": "Trước khi bước vào cuộc họp hay cuộc gặp khó, hãy dừng một nhịp và mỉm cười nhẹ.",
+    "script": "Trước khi bước vào cuộc họp hay cuộc gặp khó, hãy dừng một nhịp và mỉm cười nhẹ. Nụ cười nhẹ làm vai bạn buông xuống và giọng bạn mềm lại. Người bước vào với sự bình tĩnh luôn chiếm được thiện cảm. Một nụ cười nhẹ, mở cửa cho cả cuộc gặp.",
+@@ -302,17 +302,17 @@
+     "line3": "Một nụ cười nhẹ, mở cửa cho cả cuộc gặp."
+    },
+    "caption": "Một nụ cười nhẹ, mở cửa cho cả cuộc gặp. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-10"
++   "iso": "2026-12-25"
+   },
+   {
+    "num": 113,
+    "series": 11,
+    "title": "Hỏi một câu, nhẹ đi cả buổi",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 57,
+-   "date": "11/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 7,
++   "date": "26/12/2026",
++   "weekday": "Thứ Bảy",
+    "words": 42,
+    "hook": "Khi bực bội, hãy tự hỏi một năm nữa chuyện này còn quan trọng không.",
+    "script": "Khi bực bội, hãy tự hỏi một năm nữa chuyện này còn quan trọng không. Phần lớn câu trả lời là không. Vậy tại sao hôm nay phải đánh đổi sự bình yên cho nó. Hỏi một câu, nhẹ đi cả buổi.",
+@@ -327,17 +327,17 @@
+     "line3": "Hỏi một câu, nhẹ đi cả buổi."
+    },
+    "caption": "Hỏi một câu, nhẹ đi cả buổi. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-11"
++   "iso": "2026-12-26"
+   },
+   {
+    "num": 114,
+    "series": 11,
+    "title": "Hai phút dọn bàn, mười phút bình yên sáng mai",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 57,
+-   "date": "11/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 7,
++   "date": "26/12/2026",
++   "weekday": "Thứ Bảy",
+    "words": 48,
+    "hook": "Dành hai phút dọn bàn làm việc trước khi kết thúc ngày.",
+    "script": "Dành hai phút dọn bàn làm việc trước khi kết thúc ngày. Một cái bàn gọn là một lời hứa nhỏ với chính mình rằng mai sẽ bắt đầu nhẹ nhàng. Sáng mai bạn sẽ thấy biết ơn. Hai phút dọn bàn, mười phút bình yên sáng mai.",
+@@ -352,17 +352,17 @@
+     "line3": "Hai phút dọn bàn, mười phút bình yên sáng mai."
+    },
+    "caption": "Hai phút dọn bàn, mười phút bình yên sáng mai. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-11"
++   "iso": "2026-12-26"
+   },
+   {
+    "num": 115,
+    "series": 11,
+    "title": "Khen đúng chỗ, cả hai cùng giàu lên",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 58,
+-   "date": "12/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 8,
++   "date": "27/12/2026",
++   "weekday": "Chủ nhật",
+    "words": 42,
+    "hook": "Mỗi ngày, hãy khen thật lòng một người.",
+    "script": "Mỗi ngày, hãy khen thật lòng một người. Không phải khen cho có, mà là chỉ ra điều cụ thể bạn thấy ở họ. Lời khen thật lòng làm cả hai cùng vui lên. Khen đúng chỗ, cả hai cùng giàu lên.",
+@@ -377,17 +377,17 @@
+     "line3": "Khen đúng chỗ, cả hai cùng giàu lên."
+    },
+    "caption": "Khen đúng chỗ, cả hai cùng giàu lên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-12"
++   "iso": "2026-12-27"
+   },
+   {
+    "num": 116,
+    "series": 11,
+    "title": "Biết nghỉ, là một phần của sức mạnh",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 58,
+-   "date": "12/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 8,
++   "date": "27/12/2026",
++   "weekday": "Chủ nhật",
+    "words": 42,
+    "hook": "Khi mệt, đừng cố gồng thêm.",
+    "script": "Khi mệt, đừng cố gồng thêm. Hãy cho mình mười phút nghỉ thật sự, không điện thoại. Người điềm tĩnh không phải người không bao giờ mệt, mà là người biết nghỉ đúng lúc. Biết nghỉ, là một phần của sức mạnh.",
+@@ -402,17 +402,17 @@
+     "line3": "Biết nghỉ, là một phần của sức mạnh."
+    },
+    "caption": "Biết nghỉ, là một phần của sức mạnh. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-12"
++   "iso": "2026-12-27"
+   },
+   {
+    "num": 117,
+    "series": 11,
+    "title": "Ba điều nhỏ mỗi tối, đổi cả cách bạn nhìn cuộc sống",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 59,
+-   "date": "13/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 9,
++   "date": "28/12/2026",
++   "weekday": "Thứ Hai",
+    "words": 44,
+    "hook": "Trước khi ngủ, hãy viết ra ba điều đã ổn trong ngày.",
+    "script": "Trước khi ngủ, hãy viết ra ba điều đã ổn trong ngày. Không cần lớn lao, chỉ cần có thật. Não bạn sẽ học cách tìm điều tốt thay vì điều thiếu. Ba điều nhỏ mỗi tối, đổi cả cách bạn nhìn cuộc sống.",
+@@ -427,17 +427,17 @@
+     "line3": "Ba điều nhỏ mỗi tối, đổi cả cách bạn nhìn cuộc sống."
+    },
+    "caption": "Ba điều nhỏ mỗi tối, đổi cả cách bạn nhìn cuộc sống. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-13"
++   "iso": "2026-12-28"
+   },
+   {
+    "num": 118,
+    "series": 11,
+    "title": "Chậm một bước, đến nơi vững hơn",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 59,
+-   "date": "13/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 9,
++   "date": "28/12/2026",
++   "weekday": "Thứ Hai",
+    "words": 38,
+    "hook": "Khi thấy mình đang vội, hãy đi chậm lại một bước.",
+    "script": "Khi thấy mình đang vội, hãy đi chậm lại một bước. Vội vàng làm bạn mệt hơn và sai nhiều hơn. Việc quan trọng luôn xứng đáng với một nhịp thở. Chậm một bước, đến nơi vững hơn.",
+@@ -452,17 +452,17 @@
+     "line3": "Chậm một bước, đến nơi vững hơn."
+    },
+    "caption": "Chậm một bước, đến nơi vững hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-13"
++   "iso": "2026-12-28"
+   },
+   {
+    "num": 119,
+    "series": 11,
+    "title": "Bắt đầu ngày bằng sự tỉnh táo, không phải bằng thông báo",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 60,
+-   "date": "14/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 10,
++   "date": "29/12/2026",
++   "weekday": "Thứ Ba",
+    "words": 44,
+    "hook": "Hãy uống một ly nước chậm rãi trước khi mở điện thoại buổi sáng.",
+    "script": "Hãy uống một ly nước chậm rãi trước khi mở điện thoại buổi sáng. Cho cơ thể thức dậy trước khi cho đầu óc chạy. Mười phút đầu ngày thuộc về bạn. Bắt đầu ngày bằng sự tỉnh táo, không phải bằng thông báo.",
+@@ -477,17 +477,17 @@
+     "line3": "Bắt đầu ngày bằng sự tỉnh táo, không phải bằng thông báo."
+    },
+    "caption": "Bắt đầu ngày bằng sự tỉnh táo, không phải bằng thông báo. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-14"
++   "iso": "2026-12-29"
+   },
+   {
+    "num": 120,
+    "series": 11,
+    "title": "Chọn lời chậm, giữ được người và giữ được mình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 60,
+-   "date": "14/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 10,
++   "date": "29/12/2026",
++   "weekday": "Thứ Ba",
+    "words": 40,
+    "hook": "Khi ai đó nói điều làm bạn khó chịu, đừng đáp lại ngay.",
+    "script": "Khi ai đó nói điều làm bạn khó chịu, đừng đáp lại ngay. Hãy hít vào, thở ra rồi mới chọn lời. Phản ứng nhanh thường để lại hối tiếc. Chọn lời chậm, giữ được người và giữ được mình.",
+@@ -502,17 +502,17 @@
+     "line3": "Chọn lời chậm, giữ được người và giữ được mình."
+    },
+    "caption": "Chọn lời chậm, giữ được người và giữ được mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-14"
++   "iso": "2026-12-29"
+   },
+   {
+    "num": 121,
+    "series": 11,
+    "title": "Một góc sạch, một ngày nhẹ hơn",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 61,
+-   "date": "15/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 11,
++   "date": "30/12/2026",
++   "weekday": "Thứ Tư",
+    "words": 35,
+    "hook": "Hãy dọn gọn một góc nhỏ trong nhà hôm nay.",
+    "script": "Hãy dọn gọn một góc nhỏ trong nhà hôm nay. Chỉ cần một ngăn kéo hay mặt bàn. Không gian gọn gàng làm đầu óc cũng nhẹ đi. Một góc sạch, một ngày nhẹ hơn.",
+@@ -527,17 +527,17 @@
+     "line3": "Một góc sạch, một ngày nhẹ hơn."
+    },
+    "caption": "Một góc sạch, một ngày nhẹ hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-15"
++   "iso": "2026-12-30"
+   },
+   {
+    "num": 122,
+    "series": 11,
+    "title": "Chỉ cần hơn chính mình của hôm qua một chút",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 61,
+-   "date": "15/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 11,
++   "date": "30/12/2026",
++   "weekday": "Thứ Tư",
+    "words": 45,
+    "hook": "Đừng so sánh buổi sáng của bạn với buổi trưa của người khác.",
+    "script": "Đừng so sánh buổi sáng của bạn với buổi trưa của người khác. Mỗi người đang đi trên một con đường, với nhịp riêng. Hãy hỏi hôm qua mình đã tiến thêm chút nào chưa. Chỉ cần hơn chính mình của hôm qua một chút.",
+@@ -552,17 +552,17 @@
+     "line3": "Chỉ cần hơn chính mình của hôm qua một chút."
+    },
+    "caption": "Chỉ cần hơn chính mình của hôm qua một chút. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-15"
++   "iso": "2026-12-30"
+   },
+   {
+    "num": 123,
+    "series": 11,
+    "title": "Nghỉ đúng cách, sức mới quay lại",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 62,
+-   "date": "16/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 12,
++   "date": "31/12/2026",
++   "weekday": "Thứ Năm",
+    "words": 37,
+    "hook": "Khi mệt, hãy nghỉ thật sự, đừng chỉ lướt điện thoại.",
+    "script": "Khi mệt, hãy nghỉ thật sự, đừng chỉ lướt điện thoại. Lướt màn hình không phải là nghỉ ngơi. Hãy nhắm mắt, hít sâu, để vai buông xuống ba nhịp. Nghỉ đúng cách, sức mới quay lại.",
+@@ -577,17 +577,17 @@
+     "line3": "Nghỉ đúng cách, sức mới quay lại."
+    },
+    "caption": "Nghỉ đúng cách, sức mới quay lại. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-16"
++   "iso": "2026-12-31"
+   },
+   {
+    "num": 124,
+    "series": 11,
+    "title": "Cho đi một lời tử tế, mình cũng nhẹ lòng",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 62,
+-   "date": "16/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 12,
++   "date": "31/12/2026",
++   "weekday": "Thứ Năm",
+    "words": 44,
+    "hook": "Hãy khen một người trong hôm nay, bằng lời chân thành.",
+    "script": "Hãy khen một người trong hôm nay, bằng lời chân thành. Một câu khen đúng chỗ có thể sáng cả ngày của họ. Bạn không mất gì, mà người kia nhận được rất nhiều. Cho đi một lời tử tế, mình cũng nhẹ lòng.",
+@@ -602,17 +602,17 @@
+     "line3": "Cho đi một lời tử tế, mình cũng nhẹ lòng."
+    },
+    "caption": "Cho đi một lời tử tế, mình cũng nhẹ lòng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-16"
++   "iso": "2026-12-31"
+   },
+   {
+    "num": 125,
+    "series": 11,
+    "title": "Sự điềm tĩnh khiến lời nói có trọng lượng",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 63,
+-   "date": "17/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 13,
++   "date": "01/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 42,
+    "hook": "Hãy nói chậm hơn một nhịp trong cuộc họp hôm nay.",
+    "script": "Hãy nói chậm hơn một nhịp trong cuộc họp hôm nay. Người nói chậm cho người nghe thời gian để tin. Mỗi câu đặt xuống rõ ràng, không cần vội lấp khoảng lặng. Sự điềm tĩnh khiến lời nói có trọng lượng.",
+@@ -627,17 +627,17 @@
+     "line3": "Sự điềm tĩnh khiến lời nói có trọng lượng."
+    },
+    "caption": "Sự điềm tĩnh khiến lời nói có trọng lượng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-17"
++   "iso": "2027-01-01"
+   },
+   {
+    "num": 126,
+    "series": 11,
+    "title": "Câu trả lời sau mười phút luôn tử tế hơn câu trả lời ngay lập tức",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 63,
+-   "date": "17/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 13,
++   "date": "01/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 39,
+    "hook": "Đừng trả lời tin nhắn khi đang nóng.",
+    "script": "Đừng trả lời tin nhắn khi đang nóng. Hãy để nó nằm đó mười phút. Cơn giận qua đi nhanh hơn ta nghĩ. Câu trả lời sau mười phút luôn tử tế hơn câu trả lời ngay lập tức.",
+@@ -652,17 +652,17 @@
+     "line3": "Câu trả lời sau mười phút luôn tử tế hơn câu trả lời ngay lập tức."
+    },
+    "caption": "Câu trả lời sau mười phút luôn tử tế hơn câu trả lời ngay lập tức. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-17"
++   "iso": "2027-01-01"
+   },
+   {
+    "num": 127,
+    "series": 11,
+    "title": "Giữ ranh giới là cách giữ sức cho những điều quan trọng",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 64,
+-   "date": "18/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 14,
++   "date": "02/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 38,
+    "hook": "Hãy tập nói không một cách nhẹ nhàng.",
+    "script": "Hãy tập nói không một cách nhẹ nhàng. Không cần giải thích dài, chỉ cần rõ ràng và lịch sự. Người tôn trọng bạn sẽ hiểu. Giữ ranh giới là cách giữ sức cho những điều quan trọng.",
+@@ -677,17 +677,17 @@
+     "line3": "Giữ ranh giới là cách giữ sức cho những điều quan trọng."
+    },
+    "caption": "Giữ ranh giới là cách giữ sức cho những điều quan trọng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-18"
++   "iso": "2027-01-02"
+   },
+   {
+    "num": 128,
+    "series": 11,
+    "title": "Ngày trôi nhẹ hơn khi bạn biết mình đang đi đâu",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 64,
+-   "date": "18/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 14,
++   "date": "02/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 43,
+    "hook": "Mỗi sáng, hãy chọn một việc quan trọng nhất trong ngày.",
+    "script": "Mỗi sáng, hãy chọn một việc quan trọng nhất trong ngày. Làm nó trước khi mở bất cứ thứ gì khác. Một việc đúng làm xong còn hơn mười việc dang dở. Ngày trôi nhẹ hơn khi bạn biết mình đang đi đâu.",
+@@ -702,17 +702,17 @@
+     "line3": "Ngày trôi nhẹ hơn khi bạn biết mình đang đi đâu."
+    },
+    "caption": "Ngày trôi nhẹ hơn khi bạn biết mình đang đi đâu. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-18"
++   "iso": "2027-01-02"
+   },
+   {
+    "num": 129,
+    "series": 11,
+    "title": "Lòng tin lớn lên từ những lần ta không vội kết luận",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 65,
+-   "date": "19/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 15,
++   "date": "03/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 39,
+    "hook": "Khi ai đó im lặng với bạn, đừng vội đoán là họ giận.",
+    "script": "Khi ai đó im lặng với bạn, đừng vội đoán là họ giận. Có thể họ chỉ đang mệt. Hãy cho người khác quyền được yên tĩnh. Lòng tin lớn lên từ những lần ta không vội kết luận.",
+@@ -727,17 +727,17 @@
+     "line3": "Lòng tin lớn lên từ những lần ta không vội kết luận."
+    },
+    "caption": "Lòng tin lớn lên từ những lần ta không vội kết luận. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-19"
++   "iso": "2027-01-03"
+   },
+   {
+    "num": 130,
+    "series": 11,
+    "title": "Nó tốn của bạn mười giây, và đáng giá cả ngày của họ",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 65,
+-   "date": "19/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 15,
++   "date": "03/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 49,
+    "hook": "Hãy cảm ơn một người hôm nay, bằng một câu thật cụ thể.",
+    "script": "Hãy cảm ơn một người hôm nay, bằng một câu thật cụ thể. Không chung chung, hãy nói họ đã giúp bạn điều gì. Lời cảm ơn đúng chỗ ở lại trong lòng người rất lâu. Nó tốn của bạn mười giây, và đáng giá cả ngày của họ.",
+@@ -752,17 +752,17 @@
+     "line3": "Nó tốn của bạn mười giây, và đáng giá cả ngày của họ."
+    },
+    "caption": "Nó tốn của bạn mười giây, và đáng giá cả ngày của họ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-19"
++   "iso": "2027-01-03"
+   },
+   {
+    "num": 131,
+    "series": 11,
+    "title": "Người bền là người biết lật trang",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 66,
+-   "date": "20/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 16,
++   "date": "04/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 37,
+    "hook": "Đừng để một ngày xấu quyết định cả tuần của bạn.",
+    "script": "Đừng để một ngày xấu quyết định cả tuần của bạn. Hôm nay chỉ là một trang, chưa phải cả quyển sách. Hãy ngủ sớm, rồi mai viết trang mới. Người bền là người biết lật trang.",
+@@ -777,17 +777,17 @@
+     "line3": "Người bền là người biết lật trang."
+    },
+    "caption": "Người bền là người biết lật trang. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-20"
++   "iso": "2027-01-04"
+   },
+   {
+    "num": 132,
+    "series": 11,
+    "title": "Sự yên lặng là món quà rẻ nhất mà ta hay quên tặng mình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 66,
+-   "date": "20/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 16,
++   "date": "04/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 40,
+    "hook": "Hãy dành năm phút ngồi yên không làm gì.",
+    "script": "Hãy dành năm phút ngồi yên không làm gì. Không điện thoại, không nhạc, chỉ hơi thở. Đầu óc cần khoảng trống để sắp xếp lại. Sự yên lặng là món quà rẻ nhất mà ta hay quên tặng mình.",
+@@ -802,17 +802,17 @@
+     "line3": "Sự yên lặng là món quà rẻ nhất mà ta hay quên tặng mình."
+    },
+    "caption": "Sự yên lặng là món quà rẻ nhất mà ta hay quên tặng mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-20"
++   "iso": "2027-01-04"
+   },
+   {
+    "num": 133,
+    "series": 11,
+    "title": "Nghỉ một chút giữa ngày là cách giữ sức đến tối",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 67,
+-   "date": "21/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 17,
++   "date": "05/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 41,
+    "hook": "Hãy đi bộ chậm năm phút sau bữa trưa.",
+    "script": "Hãy đi bộ chậm năm phút sau bữa trưa. Để cơ thể nhớ rằng nó không phải lúc nào cũng cần chạy. Bước chân đều giúp đầu óc lắng lại. Nghỉ một chút giữa ngày là cách giữ sức đến tối.",
+@@ -827,17 +827,17 @@
+     "line3": "Nghỉ một chút giữa ngày là cách giữ sức đến tối."
+    },
+    "caption": "Nghỉ một chút giữa ngày là cách giữ sức đến tối. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-21"
++   "iso": "2027-01-05"
+   },
+   {
+    "num": 134,
+    "series": 11,
+    "title": "Người thắng thật là người không cần phải chứng minh",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 67,
+-   "date": "21/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 17,
++   "date": "05/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 40,
+    "hook": "Đừng cố thắng trong mọi cuộc tranh luận.",
+    "script": "Đừng cố thắng trong mọi cuộc tranh luận. Có những lúc im lặng là câu trả lời mạnh nhất. Giữ được bình yên quan trọng hơn giữ được lý lẽ. Người thắng thật là người không cần phải chứng minh.",
+@@ -852,17 +852,17 @@
+     "line3": "Người thắng thật là người không cần phải chứng minh."
+    },
+    "caption": "Người thắng thật là người không cần phải chứng minh. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-21"
++   "iso": "2027-01-05"
+   },
+   {
+    "num": 135,
+    "series": 11,
+    "title": "Lo lắng đi cùng hành động sẽ tự nhẹ đi",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 68,
+-   "date": "22/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 18,
++   "date": "06/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 39,
+    "hook": "Hãy viết ra một điều bạn đang lo lắng.",
+    "script": "Hãy viết ra một điều bạn đang lo lắng. Nhìn nó trên giấy, nó nhỏ hơn trong đầu. Rồi viết thêm một việc nhỏ bạn có thể làm ngay. Lo lắng đi cùng hành động sẽ tự nhẹ đi.",
+@@ -877,17 +877,17 @@
+     "line3": "Lo lắng đi cùng hành động sẽ tự nhẹ đi."
+    },
+    "caption": "Lo lắng đi cùng hành động sẽ tự nhẹ đi. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-22"
++   "iso": "2027-01-06"
+   },
+   {
+    "num": 136,
+    "series": 11,
+    "title": "Một phút nhìn xa đáng hơn mười phút nhìn màn hình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 68,
+-   "date": "22/02/2027",
+-   "weekday": "Thứ Hai",
++   "day": 18,
++   "date": "06/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 36,
+    "hook": "Hãy uống nước chậm và nhìn ra cửa sổ một phút.",
+    "script": "Hãy uống nước chậm và nhìn ra cửa sổ một phút. Không cần nghĩ gì cả. Mắt được nghỉ thì đầu óc cũng được nghỉ. Một phút nhìn xa đáng hơn mười phút nhìn màn hình.",
+@@ -902,17 +902,17 @@
+     "line3": "Một phút nhìn xa đáng hơn mười phút nhìn màn hình."
+    },
+    "caption": "Một phút nhìn xa đáng hơn mười phút nhìn màn hình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-22"
++   "iso": "2027-01-06"
+   },
+   {
+    "num": 137,
+    "series": 11,
+    "title": "Người đáng tin là người nhất quán",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 69,
+-   "date": "23/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 19,
++   "date": "07/01/2027",
++   "weekday": "Thứ Năm",
+    "words": 38,
+    "hook": "Đừng nói về người vắng mặt những điều bạn không nói trước mặt họ.",
+    "script": "Đừng nói về người vắng mặt những điều bạn không nói trước mặt họ. Lời nói sau lưng luôn tìm được đường quay về. Giữ miệng sạch là giữ lòng tin. Người đáng tin là người nhất quán.",
+@@ -927,17 +927,17 @@
+     "line3": "Người đáng tin là người nhất quán."
+    },
+    "caption": "Người đáng tin là người nhất quán. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-23"
++   "iso": "2027-01-07"
+   },
+   {
+    "num": 138,
+    "series": 11,
+    "title": "Biết công nhận mình là sức mạnh lặng lẽ",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 69,
+-   "date": "23/02/2027",
+-   "weekday": "Thứ Ba",
++   "day": 19,
++   "date": "07/01/2027",
++   "weekday": "Thứ Năm",
+    "words": 38,
+    "hook": "Hãy dành cho bản thân một lời khen nhỏ hôm nay.",
+    "script": "Hãy dành cho bản thân một lời khen nhỏ hôm nay. Bạn đã làm được nhiều hơn bạn nghĩ. Đừng chờ ai ghi nhận mới thấy mình đáng giá. Biết công nhận mình là sức mạnh lặng lẽ.",
+@@ -952,17 +952,17 @@
+     "line3": "Biết công nhận mình là sức mạnh lặng lẽ."
+    },
+    "caption": "Biết công nhận mình là sức mạnh lặng lẽ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-23"
++   "iso": "2027-01-07"
+   },
+   {
+    "num": 139,
+    "series": 11,
+    "title": "Làm ít cho đúng quý hơn làm nhiều cho xong",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 70,
+-   "date": "24/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 20,
++   "date": "08/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 42,
+    "hook": "Khi cảm thấy quá tải, hãy bỏ bớt một việc, đừng thêm một cách làm.",
+    "script": "Khi cảm thấy quá tải, hãy bỏ bớt một việc, đừng thêm một cách làm. Không phải lúc nào cũng cần cố hơn. Có lúc cần ít hơn nhưng trọn vẹn hơn. Làm ít cho đúng quý hơn làm nhiều cho xong.",
+@@ -977,17 +977,17 @@
+     "line3": "Làm ít cho đúng quý hơn làm nhiều cho xong."
+    },
+    "caption": "Làm ít cho đúng quý hơn làm nhiều cho xong. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-24"
++   "iso": "2027-01-08"
+   },
+   {
+    "num": 140,
+    "series": 11,
+    "title": "Người ta nhớ cảm giác bạn để lại hơn lời bạn nói",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 70,
+-   "date": "24/02/2027",
+-   "weekday": "Thứ Tư",
++   "day": 20,
++   "date": "08/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 43,
+    "hook": "Hãy chào người đối diện bằng cả ánh mắt, không chỉ bằng lời.",
+    "script": "Hãy chào người đối diện bằng cả ánh mắt, không chỉ bằng lời. Một cái gật đầu thật lòng làm không khí mềm lại. Sự ấm áp không cần nhiều lời. Người ta nhớ cảm giác bạn để lại hơn lời bạn nói.",
+@@ -1002,17 +1002,17 @@
+     "line3": "Người ta nhớ cảm giác bạn để lại hơn lời bạn nói."
+    },
+    "caption": "Người ta nhớ cảm giác bạn để lại hơn lời bạn nói. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-24"
++   "iso": "2027-01-08"
+   },
+   {
+    "num": 141,
+    "series": 11,
+    "title": "Một đêm chờ đợi có thể cứu cả năm",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 71,
+-   "date": "25/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 21,
++   "date": "09/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 39,
+    "hook": "Đừng quyết định lớn khi bạn đang đói, đang giận hay đang mệt.",
+    "script": "Đừng quyết định lớn khi bạn đang đói, đang giận hay đang mệt. Hãy ngủ một đêm rồi nhìn lại. Đầu óc tỉnh táo chọn khác đầu óc căng thẳng. Một đêm chờ đợi có thể cứu cả năm.",
+@@ -1027,17 +1027,17 @@
+     "line3": "Một đêm chờ đợi có thể cứu cả năm."
+    },
+    "caption": "Một đêm chờ đợi có thể cứu cả năm. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-25"
++   "iso": "2027-01-09"
+   },
+   {
+    "num": 142,
+    "series": 11,
+    "title": "Giữ chú ý là giữ lấy cuộc sống của mình",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 71,
+-   "date": "25/02/2027",
+-   "weekday": "Thứ Năm",
++   "day": 21,
++   "date": "09/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 43,
+    "hook": "Hãy tắt thông báo không cần thiết trên điện thoại.",
+    "script": "Hãy tắt thông báo không cần thiết trên điện thoại. Mỗi tiếng ting là một lần sự chú ý bị kéo đi. Bạn không cần phải có mặt với mọi người mọi lúc. Giữ chú ý là giữ lấy cuộc sống của mình.",
+@@ -1052,17 +1052,17 @@
+     "line3": "Giữ chú ý là giữ lấy cuộc sống của mình."
+    },
+    "caption": "Giữ chú ý là giữ lấy cuộc sống của mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-25"
++   "iso": "2027-01-09"
+   },
+   {
+    "num": 143,
+    "series": 11,
+    "title": "Hạt giống không lớn nhanh hơn khi bị kéo lên",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 72,
+-   "date": "26/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 22,
++   "date": "10/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 40,
+    "hook": "Hãy học cách chờ đợi mà không bồn chồn.",
+    "script": "Hãy học cách chờ đợi mà không bồn chồn. Việc tốt thường cần thời gian để chín. Kiên nhẫn không phải là đứng yên, mà là tiếp tục đi đều. Hạt giống không lớn nhanh hơn khi bị kéo lên.",
+@@ -1077,17 +1077,17 @@
+     "line3": "Hạt giống không lớn nhanh hơn khi bị kéo lên."
+    },
+    "caption": "Hạt giống không lớn nhanh hơn khi bị kéo lên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-26"
++   "iso": "2027-01-10"
+   },
+   {
+    "num": 144,
+    "series": 11,
+    "title": "Sự thẳng thắn nhẹ nhàng làm nên uy tín",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 72,
+-   "date": "26/02/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 22,
++   "date": "10/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 33,
+    "hook": "Khi sai, hãy nhận ngay bằng một câu gọn.",
+    "script": "Khi sai, hãy nhận ngay bằng một câu gọn. Không biện minh, không kể lể. Người dám nhận lỗi nhanh được tin lâu dài. Sự thẳng thắn nhẹ nhàng làm nên uy tín.",
+@@ -1102,17 +1102,17 @@
+     "line3": "Sự thẳng thắn nhẹ nhàng làm nên uy tín."
+    },
+    "caption": "Sự thẳng thắn nhẹ nhàng làm nên uy tín. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-26"
++   "iso": "2027-01-10"
+   },
+   {
+    "num": 145,
+    "series": 11,
+    "title": "Nhà là nơi để nghỉ, không phải nơi xả",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 73,
+-   "date": "27/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 23,
++   "date": "11/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 45,
+    "hook": "Hãy để một nỗi bực nhỏ ở lại ngoài cửa trước khi vào nhà.",
+    "script": "Hãy để một nỗi bực nhỏ ở lại ngoài cửa trước khi vào nhà. Hít sâu một hơi, để chuyện công việc ở bên ngoài. Người thân xứng đáng nhận phiên bản dịu nhất của bạn. Nhà là nơi để nghỉ, không phải nơi xả.",
+@@ -1127,17 +1127,17 @@
+     "line3": "Nhà là nơi để nghỉ, không phải nơi xả."
+    },
+    "caption": "Nhà là nơi để nghỉ, không phải nơi xả. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-27"
++   "iso": "2027-01-11"
+   },
+   {
+    "num": 146,
+    "series": 11,
+    "title": "Giá trị thật vẫn là giá trị khi không ai nhìn",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 73,
+-   "date": "27/02/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 23,
++   "date": "11/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 35,
+    "hook": "Đừng đo giá trị của mình bằng số người thích.",
+    "script": "Đừng đo giá trị của mình bằng số người thích. Những điều bền thường không ồn ào. Hãy làm việc tốt vì chính nó. Giá trị thật vẫn là giá trị khi không ai nhìn.",
+@@ -1152,17 +1152,17 @@
+     "line3": "Giá trị thật vẫn là giá trị khi không ai nhìn."
+    },
+    "caption": "Giá trị thật vẫn là giá trị khi không ai nhìn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-27"
++   "iso": "2027-01-11"
+   },
+   {
+    "num": 147,
+    "series": 11,
+    "title": "Lắng nghe là món quà ít người biết tặng",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 74,
+-   "date": "28/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 24,
++   "date": "12/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 38,
+    "hook": "Hãy hỏi một câu hỏi trước khi đưa ra lời khuyên.",
+    "script": "Hãy hỏi một câu hỏi trước khi đưa ra lời khuyên. Người ta thường chỉ cần được lắng nghe. Hiểu đúng rồi mới nói thì lời nói mới trúng. Lắng nghe là món quà ít người biết tặng.",
+@@ -1177,17 +1177,17 @@
+     "line3": "Lắng nghe là món quà ít người biết tặng."
+    },
+    "caption": "Lắng nghe là món quà ít người biết tặng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-28"
++   "iso": "2027-01-12"
+   },
+   {
+    "num": 148,
+    "series": 11,
+    "title": "Hạnh phúc nằm trong những chi tiết nhỏ",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 74,
+-   "date": "28/02/2027",
+-   "weekday": "Chủ nhật",
++   "day": 24,
++   "date": "12/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 41,
+    "hook": "Mỗi tối, hãy nhớ lại một khoảnh khắc đẹp trong ngày.",
+    "script": "Mỗi tối, hãy nhớ lại một khoảnh khắc đẹp trong ngày. Có thể chỉ là ly trà nóng hay một nụ cười. Trí nhớ quen với điều tốt sẽ tìm thấy điều tốt. Hạnh phúc nằm trong những chi tiết nhỏ.",
+@@ -1202,17 +1202,17 @@
+     "line3": "Hạnh phúc nằm trong những chi tiết nhỏ."
+    },
+    "caption": "Hạnh phúc nằm trong những chi tiết nhỏ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-02-28"
++   "iso": "2027-01-12"
+   },
+   {
+    "num": 149,
+    "series": 11,
+    "title": "Đôi vai nhẹ đi thì đi được xa hơn",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 75,
+-   "date": "01/03/2027",
+-   "weekday": "Thứ Hai",
++   "day": 25,
++   "date": "13/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 38,
+    "hook": "Hãy buông một chuyện cũ đã làm bạn nặng lòng.",
+    "script": "Hãy buông một chuyện cũ đã làm bạn nặng lòng. Mang theo nó không đổi được gì. Tha thứ không phải để người kia nhẹ, mà để bạn nhẹ. Đôi vai nhẹ đi thì đi được xa hơn.",
+@@ -1227,17 +1227,17 @@
+     "line3": "Đôi vai nhẹ đi thì đi được xa hơn."
+    },
+    "caption": "Đôi vai nhẹ đi thì đi được xa hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-01"
++   "iso": "2027-01-13"
+   },
+   {
+    "num": 150,
+    "series": 11,
+    "title": "Người đi đều luôn thắng người chờ hứng",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 75,
+-   "date": "01/03/2027",
+-   "weekday": "Thứ Hai",
++   "day": 25,
++   "date": "13/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 33,
+    "hook": "Đừng đợi có động lực mới bắt đầu.",
+    "script": "Đừng đợi có động lực mới bắt đầu. Hãy bắt đầu năm phút, động lực sẽ đến sau. Hành động nhỏ kéo theo cảm hứng. Người đi đều luôn thắng người chờ hứng.",
+@@ -1252,17 +1252,17 @@
+     "line3": "Người đi đều luôn thắng người chờ hứng."
+    },
+    "caption": "Người đi đều luôn thắng người chờ hứng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-01"
++   "iso": "2027-01-13"
+   },
+   {
+    "num": 151,
+    "series": 11,
+    "title": "Một cái bàn sạch là lời chào cho ngày mới",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 76,
+-   "date": "02/03/2027",
+-   "weekday": "Thứ Ba",
++   "day": 26,
++   "date": "14/01/2027",
++   "weekday": "Thứ Năm",
+    "words": 39,
+    "hook": "Hãy sắp xếp bàn làm việc trước khi kết thúc ngày.",
+    "script": "Hãy sắp xếp bàn làm việc trước khi kết thúc ngày. Sáng mai bạn sẽ bước vào một khởi đầu gọn gàng. Trật tự nhỏ nuôi trật tự lớn. Một cái bàn sạch là lời chào cho ngày mới.",
+@@ -1277,17 +1277,17 @@
+     "line3": "Một cái bàn sạch là lời chào cho ngày mới."
+    },
+    "caption": "Một cái bàn sạch là lời chào cho ngày mới. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-02"
++   "iso": "2027-01-14"
+   },
+   {
+    "num": 152,
+    "series": 11,
+    "title": "Người trưởng thành biết lọc, không biết đóng cửa",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 76,
+-   "date": "02/03/2027",
+-   "weekday": "Thứ Ba",
++   "day": 26,
++   "date": "14/01/2027",
++   "weekday": "Thứ Năm",
+    "words": 34,
+    "hook": "Khi bị chê, hãy hỏi mình phần nào đúng.",
+    "script": "Khi bị chê, hãy hỏi mình phần nào đúng. Giữ lại phần đó, bỏ phần còn lại. Không phải lời nào cũng đáng mang theo. Người trưởng thành biết lọc, không biết đóng cửa.",
+@@ -1302,17 +1302,17 @@
+     "line3": "Người trưởng thành biết lọc, không biết đóng cửa."
+    },
+    "caption": "Người trưởng thành biết lọc, không biết đóng cửa. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-02"
++   "iso": "2027-01-14"
+   },
+   {
+    "num": 153,
+    "series": 11,
+    "title": "Sự mềm mỏng không làm bạn thấp đi",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 77,
+-   "date": "03/03/2027",
+-   "weekday": "Thứ Tư",
++   "day": 27,
++   "date": "15/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 41,
+    "hook": "Hãy nói lời xin lỗi sớm, đừng để nó già đi.",
+    "script": "Hãy nói lời xin lỗi sớm, đừng để nó già đi. Càng để lâu càng khó mở lời. Một câu xin lỗi thật lòng sửa được nhiều hơn một lời giải thích dài. Sự mềm mỏng không làm bạn thấp đi.",
+@@ -1327,17 +1327,17 @@
+     "line3": "Sự mềm mỏng không làm bạn thấp đi."
+    },
+    "caption": "Sự mềm mỏng không làm bạn thấp đi. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-03"
++   "iso": "2027-01-15"
+   },
+   {
+    "num": 154,
+    "series": 11,
+    "title": "Ăn chậm là cách nuôi cả thân lẫn tâm",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 77,
+-   "date": "03/03/2027",
+-   "weekday": "Thứ Tư",
++   "day": 27,
++   "date": "15/01/2027",
++   "weekday": "Thứ Sáu",
+    "words": 34,
+    "hook": "Hãy ăn một bữa thật chậm, không điện thoại.",
+    "script": "Hãy ăn một bữa thật chậm, không điện thoại. Nếm từng miếng, để ý hương vị. Cơ thể biết no khi ta chịu lắng nghe. Ăn chậm là cách nuôi cả thân lẫn tâm.",
+@@ -1352,17 +1352,17 @@
+     "line3": "Ăn chậm là cách nuôi cả thân lẫn tâm."
+    },
+    "caption": "Ăn chậm là cách nuôi cả thân lẫn tâm. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-03"
++   "iso": "2027-01-15"
+   },
+   {
+    "num": 155,
+    "series": 11,
+    "title": "Mở lời nhờ giúp cũng là một cách tin người",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 78,
+-   "date": "04/03/2027",
+-   "weekday": "Thứ Năm",
++   "day": 28,
++   "date": "16/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 31,
+    "hook": "Đừng ôm hết việc vào mình.",
+    "script": "Đừng ôm hết việc vào mình. Hãy nhờ giúp đỡ khi cần. Người mạnh là người biết chia sẻ gánh nặng. Mở lời nhờ giúp cũng là một cách tin người.",
+@@ -1377,17 +1377,17 @@
+     "line3": "Mở lời nhờ giúp cũng là một cách tin người."
+    },
+    "caption": "Mở lời nhờ giúp cũng là một cách tin người. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-04"
++   "iso": "2027-01-16"
+   },
+   {
+    "num": 156,
+    "series": 11,
+    "title": "Tự trọng được xây từ những điều rất nhỏ",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 78,
+-   "date": "04/03/2027",
+-   "weekday": "Thứ Năm",
++   "day": 28,
++   "date": "16/01/2027",
++   "weekday": "Thứ Bảy",
+    "words": 37,
+    "hook": "Hãy giữ lời hứa nhỏ với chính mình.",
+    "script": "Hãy giữ lời hứa nhỏ với chính mình. Dậy đúng giờ, uống đủ nước, đi bộ một chút. Mỗi lần giữ lời là một lần tin mình thêm. Tự trọng được xây từ những điều rất nhỏ.",
+@@ -1402,17 +1402,17 @@
+     "line3": "Tự trọng được xây từ những điều rất nhỏ."
+    },
+    "caption": "Tự trọng được xây từ những điều rất nhỏ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-04"
++   "iso": "2027-01-16"
+   },
+   {
+    "num": 157,
+    "series": 11,
+    "title": "Giọng nhẹ mà chắc luôn được lắng nghe",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 79,
+-   "date": "05/03/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 29,
++   "date": "17/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 35,
+    "hook": "Khi nói chuyện, hãy dừng nửa nhịp trước khi trả lời.",
+    "script": "Khi nói chuyện, hãy dừng nửa nhịp trước khi trả lời. Khoảng dừng nhỏ cho lời nói thêm sức nặng. Người điềm tĩnh không cần nói to. Giọng nhẹ mà chắc luôn được lắng nghe.",
+@@ -1427,17 +1427,17 @@
+     "line3": "Giọng nhẹ mà chắc luôn được lắng nghe."
+    },
+    "caption": "Giọng nhẹ mà chắc luôn được lắng nghe. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-05"
++   "iso": "2027-01-17"
+   },
+   {
+    "num": 158,
+    "series": 11,
+    "title": "Nghỉ ngắn đều đặn khiến ngày dài bớt mệt",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 79,
+-   "date": "05/03/2027",
+-   "weekday": "Thứ Sáu",
++   "day": 29,
++   "date": "17/01/2027",
++   "weekday": "Chủ nhật",
+    "words": 36,
+    "hook": "Hãy rời mắt khỏi màn hình mỗi giờ một lần.",
+    "script": "Hãy rời mắt khỏi màn hình mỗi giờ một lần. Đứng dậy, vươn vai, hít một hơi dài. Cơ thể cần được nhắc rằng nó đang sống. Nghỉ ngắn đều đặn khiến ngày dài bớt mệt.",
+@@ -1452,17 +1452,17 @@
+     "line3": "Nghỉ ngắn đều đặn khiến ngày dài bớt mệt."
+    },
+    "caption": "Nghỉ ngắn đều đặn khiến ngày dài bớt mệt. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-05"
++   "iso": "2027-01-17"
+   },
+   {
+    "num": 159,
+    "series": 11,
+    "title": "Bình yên là thứ không ai đo hộ được",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 80,
+-   "date": "06/03/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 30,
++   "date": "18/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 39,
+    "hook": "Đừng so lương, so nhà, so xe với người khác.",
+    "script": "Đừng so lương, so nhà, so xe với người khác. Mỗi người có một mùa của riêng mình. Hãy hỏi mình có đang sống đúng với điều mình quý không. Bình yên là thứ không ai đo hộ được.",
+@@ -1477,17 +1477,17 @@
+     "line3": "Bình yên là thứ không ai đo hộ được."
+    },
+    "caption": "Bình yên là thứ không ai đo hộ được. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-06"
++   "iso": "2027-01-18"
+   },
+   {
+    "num": 160,
+    "series": 11,
+    "title": "Ngày bắt đầu bằng sự dịu dàng sẽ đi xa hơn",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 80,
+-   "date": "06/03/2027",
+-   "weekday": "Thứ Bảy",
++   "day": 30,
++   "date": "18/01/2027",
++   "weekday": "Thứ Hai",
+    "words": 39,
+    "hook": "Hãy mỉm cười với chính mình trong gương buổi sáng.",
+    "script": "Hãy mỉm cười với chính mình trong gương buổi sáng. Không cần lý do. Thái độ tốt với bản thân là nền của mọi thái độ tốt khác. Ngày bắt đầu bằng sự dịu dàng sẽ đi xa hơn.",
+@@ -1502,17 +1502,17 @@
+     "line3": "Ngày bắt đầu bằng sự dịu dàng sẽ đi xa hơn."
+    },
+    "caption": "Ngày bắt đầu bằng sự dịu dàng sẽ đi xa hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-06"
++   "iso": "2027-01-18"
+   },
+   {
+    "num": 161,
+    "series": 11,
+    "title": "Bình tĩnh của bạn là chỗ để họ được nghỉ",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 81,
+-   "date": "07/03/2027",
+-   "weekday": "Chủ nhật",
++   "day": 31,
++   "date": "19/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 40,
+    "hook": "Khi người thân khó tính, hãy nhớ họ cũng đang mệt.",
+    "script": "Khi người thân khó tính, hãy nhớ họ cũng đang mệt. Đáp lại bằng sự dịu dàng, không phải bằng thắng thua. Cơn khó chịu thường không nhắm vào bạn. Bình tĩnh của bạn là chỗ để họ được nghỉ.",
+@@ -1527,17 +1527,17 @@
+     "line3": "Bình tĩnh của bạn là chỗ để họ được nghỉ."
+    },
+    "caption": "Bình tĩnh của bạn là chỗ để họ được nghỉ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-07"
++   "iso": "2027-01-19"
+   },
+   {
+    "num": 162,
+    "series": 11,
+    "title": "Có những lúc nghỉ ngơi là việc quan trọng nhất",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 81,
+-   "date": "07/03/2027",
+-   "weekday": "Chủ nhật",
++   "day": 31,
++   "date": "19/01/2027",
++   "weekday": "Thứ Ba",
+    "words": 37,
+    "hook": "Hãy nghe một bản nhạc không lời trong năm phút.",
+    "script": "Hãy nghe một bản nhạc không lời trong năm phút. Để âm thanh dọn dẹp đầu óc giúp bạn. Không cần làm gì, chỉ cần có mặt. Có những lúc nghỉ ngơi là việc quan trọng nhất.",
+@@ -1552,17 +1552,17 @@
+     "line3": "Có những lúc nghỉ ngơi là việc quan trọng nhất."
+    },
+    "caption": "Có những lúc nghỉ ngơi là việc quan trọng nhất. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-07"
++   "iso": "2027-01-19"
+   },
+   {
+    "num": 163,
+    "series": 11,
+    "title": "Sống đẹp là khi không cần khán giả",
+-   "time": "07:00",
++   "time": "12:00",
+    "type": "Điềm tĩnh",
+-   "day": 82,
+-   "date": "08/03/2027",
+-   "weekday": "Thứ Hai",
++   "day": 32,
++   "date": "20/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 35,
+    "hook": "Hãy làm một việc tốt mà không ai biết.",
+    "script": "Hãy làm một việc tốt mà không ai biết. Không để đăng, không để khoe. Lòng tốt thầm lặng nuôi dưỡng người làm lâu hơn người nhận. Sống đẹp là khi không cần khán giả.",
+@@ -1577,17 +1577,17 @@
+     "line3": "Sống đẹp là khi không cần khán giả."
+    },
+    "caption": "Sống đẹp là khi không cần khán giả. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-08"
++   "iso": "2027-01-20"
+   },
+   {
+    "num": 164,
+    "series": 11,
+    "title": "Sự điềm tĩnh lớn lên cùng những ngày ta kiên trì",
+-   "time": "20:00",
++   "time": "21:00",
+    "type": "Điềm tĩnh",
+-   "day": 82,
+-   "date": "08/03/2027",
+-   "weekday": "Thứ Hai",
++   "day": 32,
++   "date": "20/01/2027",
++   "weekday": "Thứ Tư",
+    "words": 42,
+    "hook": "Hôm nay bạn đã đi được một đoạn rồi, hãy tự hào một chút.",
+    "script": "Hôm nay bạn đã đi được một đoạn rồi, hãy tự hào một chút. Không cần hoàn hảo, chỉ cần không bỏ cuộc. Ngày mai cứ tiếp tục, từng bước nhỏ. Sự điềm tĩnh lớn lên cùng những ngày ta kiên trì.",
+@@ -1602,7 +1602,2407 @@
+     "line3": "Sự điềm tĩnh lớn lên cùng những ngày ta kiên trì."
+    },
+    "caption": "Sự điềm tĩnh lớn lên cùng những ngày ta kiên trì. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
+-   "iso": "2027-03-08"
++   "iso": "2027-01-20"
++  },
++  {
++   "num": 165,
++   "series": 11,
++   "title": "Nói rõ điều mình cần, đó là cách tôn trọng cả hai",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 33,
++   "date": "21/01/2027",
++   "weekday": "Thứ Năm",
++   "words": 53,
++   "hook": "Hãy nói điều bạn cần bằng một câu rõ ràng, thay vì mong người khác tự hiểu.",
++   "script": "Hãy nói điều bạn cần bằng một câu rõ ràng, thay vì mong người khác tự hiểu. Đoán ý nhau là con đường dài nhất đến hiểu lầm. Một câu thẳng thắn và dịu dàng tiết kiệm cả tuần khó chịu. Nói rõ điều mình cần, đó là cách tôn trọng cả hai.",
++   "points": [
++    "1. Đoán ý nhau là con đường dài nhất đến hiểu lầm.",
++    "2. Một câu thẳng thắn và dịu dàng tiết kiệm cả tuần khó chịu."
++   ],
++   "punchline": "Nói rõ điều mình cần, đó là cách tôn trọng cả hai.",
++   "subs": {
++    "line1": "HÃY NÓI ĐIỀU BẠN CẦN BẰNG MỘT CÂU RÕ RÀNG, THAY VÌ MONG NGƯỜI KHÁC TỰ HIỂU",
++    "line2": "Đoán ý nhau là con đường dài nhất đến hiểu lầm.",
++    "line3": "Nói rõ điều mình cần, đó là cách tôn trọng cả hai."
++   },
++   "caption": "Nói rõ điều mình cần, đó là cách tôn trọng cả hai. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-21"
++  },
++  {
++   "num": 166,
++   "series": 11,
++   "title": "Cứ làm xong từng việc một",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 33,
++   "date": "21/01/2027",
++   "weekday": "Thứ Năm",
++   "words": 42,
++   "hook": "Khi công việc dồn dập, hãy liệt kê ba việc quan trọng nhất rồi làm lần lượt.",
++   "script": "Khi công việc dồn dập, hãy liệt kê ba việc quan trọng nhất rồi làm lần lượt. Đừng nhìn cả núi việc cùng lúc. Một bước tiếp theo luôn nhỏ hơn cả con đường phía trước. Cứ làm xong từng việc một.",
++   "points": [
++    "1. Đừng nhìn cả núi việc cùng lúc.",
++    "2. Một bước tiếp theo luôn nhỏ hơn cả con đường phía trước."
++   ],
++   "punchline": "Cứ làm xong từng việc một.",
++   "subs": {
++    "line1": "KHI CÔNG VIỆC DỒN DẬP, HÃY LIỆT KÊ BA VIỆC QUAN TRỌNG NHẤT RỒI LÀM LẦN LƯỢT",
++    "line2": "Đừng nhìn cả núi việc cùng lúc.",
++    "line3": "Cứ làm xong từng việc một."
++   },
++   "caption": "Cứ làm xong từng việc một. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-21"
++  },
++  {
++   "num": 167,
++   "series": 11,
++   "title": "Nhẹ lòng với mình rồi mới đi xa được",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 34,
++   "date": "22/01/2027",
++   "weekday": "Thứ Sáu",
++   "words": 41,
++   "hook": "Hãy thôi tự trách vì một lỗi nhỏ đã qua.",
++   "script": "Hãy thôi tự trách vì một lỗi nhỏ đã qua. Bạn đã học được từ nó, thế là đủ. Người biết tha thứ cho mình có thêm sức để làm tốt hơn. Nhẹ lòng với mình rồi mới đi xa được.",
++   "points": [
++    "1. Bạn đã học được từ nó, thế là đủ.",
++    "2. Người biết tha thứ cho mình có thêm sức để làm tốt hơn."
++   ],
++   "punchline": "Nhẹ lòng với mình rồi mới đi xa được.",
++   "subs": {
++    "line1": "HÃY THÔI TỰ TRÁCH VÌ MỘT LỖI NHỎ ĐÃ QUA",
++    "line2": "Bạn đã học được từ nó, thế là đủ.",
++    "line3": "Nhẹ lòng với mình rồi mới đi xa được."
++   },
++   "caption": "Nhẹ lòng với mình rồi mới đi xa được. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-22"
++  },
++  {
++   "num": 168,
++   "series": 11,
++   "title": "Sự chờ đợi giữ lại cho bạn cả tiền lẫn bình yên",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 34,
++   "date": "22/01/2027",
++   "weekday": "Thứ Sáu",
++   "words": 45,
++   "hook": "Trước khi mua thứ gì không cần gấp, hãy đợi ba ngày.",
++   "script": "Trước khi mua thứ gì không cần gấp, hãy đợi ba ngày. Nếu sau ba ngày vẫn muốn, lúc đó hãy quyết định. Phần lớn ham muốn tự nhạt đi khi ta chờ. Sự chờ đợi giữ lại cho bạn cả tiền lẫn bình yên.",
++   "points": [
++    "1. Nếu sau ba ngày vẫn muốn, lúc đó hãy quyết định.",
++    "2. Phần lớn ham muốn tự nhạt đi khi ta chờ."
++   ],
++   "punchline": "Sự chờ đợi giữ lại cho bạn cả tiền lẫn bình yên.",
++   "subs": {
++    "line1": "TRƯỚC KHI MUA THỨ GÌ KHÔNG CẦN GẤP, HÃY ĐỢI BA NGÀY",
++    "line2": "Nếu sau ba ngày vẫn muốn, lúc đó hãy quyết định.",
++    "line3": "Sự chờ đợi giữ lại cho bạn cả tiền lẫn bình yên."
++   },
++   "caption": "Sự chờ đợi giữ lại cho bạn cả tiền lẫn bình yên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-22"
++  },
++  {
++   "num": 169,
++   "series": 11,
++   "title": "Mười phút trọn vẹn quý hơn cả buổi tối lơ đãng",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 35,
++   "date": "23/01/2027",
++   "weekday": "Thứ Bảy",
++   "words": 44,
++   "hook": "Hãy ngồi cạnh người thân mà không cầm điện thoại, dù chỉ mười phút.",
++   "script": "Hãy ngồi cạnh người thân mà không cầm điện thoại, dù chỉ mười phút. Chỉ cần có mặt thật sự. Người ta nhớ ta ngồi bên cạnh lâu hơn nhớ ta nói gì. Mười phút trọn vẹn quý hơn cả buổi tối lơ đãng.",
++   "points": [
++    "1. Chỉ cần có mặt thật sự.",
++    "2. Người ta nhớ ta ngồi bên cạnh lâu hơn nhớ ta nói gì."
++   ],
++   "punchline": "Mười phút trọn vẹn quý hơn cả buổi tối lơ đãng.",
++   "subs": {
++    "line1": "HÃY NGỒI CẠNH NGƯỜI THÂN MÀ KHÔNG CẦM ĐIỆN THOẠI, DÙ CHỈ MƯỜI PHÚT",
++    "line2": "Chỉ cần có mặt thật sự.",
++    "line3": "Mười phút trọn vẹn quý hơn cả buổi tối lơ đãng."
++   },
++   "caption": "Mười phút trọn vẹn quý hơn cả buổi tối lơ đãng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-23"
++  },
++  {
++   "num": 170,
++   "series": 11,
++   "title": "Bình tĩnh trước, hành động sau",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 35,
++   "date": "23/01/2027",
++   "weekday": "Thứ Bảy",
++   "words": 38,
++   "hook": "Khi nghe tin xấu, hãy hít một hơi dài trước khi phản ứng.",
++   "script": "Khi nghe tin xấu, hãy hít một hơi dài trước khi phản ứng. Đừng để tin đầu tiên quyết định cảm xúc của bạn. Hãy chờ thêm thông tin rồi mới nghĩ. Bình tĩnh trước, hành động sau.",
++   "points": [
++    "1. Đừng để tin đầu tiên quyết định cảm xúc của bạn.",
++    "2. Hãy chờ thêm thông tin rồi mới nghĩ."
++   ],
++   "punchline": "Bình tĩnh trước, hành động sau.",
++   "subs": {
++    "line1": "KHI NGHE TIN XẤU, HÃY HÍT MỘT HƠI DÀI TRƯỚC KHI PHẢN ỨNG",
++    "line2": "Đừng để tin đầu tiên quyết định cảm xúc của bạn.",
++    "line3": "Bình tĩnh trước, hành động sau."
++   },
++   "caption": "Bình tĩnh trước, hành động sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-23"
++  },
++  {
++   "num": 171,
++   "series": 11,
++   "title": "Nghỉ ngắn không phải lười, đó là cách làm việc bền",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 36,
++   "date": "24/01/2027",
++   "weekday": "Chủ nhật",
++   "words": 41,
++   "hook": "Hãy học cách nghỉ giữa một việc dài.",
++   "script": "Hãy học cách nghỉ giữa một việc dài. Đứng dậy, uống nước, nhìn xa một chút rồi quay lại. Đầu óc nghỉ đúng lúc làm việc nhanh và sạch hơn. Nghỉ ngắn không phải lười, đó là cách làm việc bền.",
++   "points": [
++    "1. Đứng dậy, uống nước, nhìn xa một chút rồi quay lại.",
++    "2. Đầu óc nghỉ đúng lúc làm việc nhanh và sạch hơn."
++   ],
++   "punchline": "Nghỉ ngắn không phải lười, đó là cách làm việc bền.",
++   "subs": {
++    "line1": "HÃY HỌC CÁCH NGHỈ GIỮA MỘT VIỆC DÀI",
++    "line2": "Đứng dậy, uống nước, nhìn xa một chút rồi quay lại.",
++    "line3": "Nghỉ ngắn không phải lười, đó là cách làm việc bền."
++   },
++   "caption": "Nghỉ ngắn không phải lười, đó là cách làm việc bền. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-24"
++  },
++  {
++   "num": 172,
++   "series": 11,
++   "title": "Cho phép mình buồn cũng là một cách chăm sóc mình",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 36,
++   "date": "24/01/2027",
++   "weekday": "Chủ nhật",
++   "words": 42,
++   "hook": "Đừng ép mình phải vui mọi lúc.",
++   "script": "Đừng ép mình phải vui mọi lúc. Có ngày buồn, cứ để nó ở lại một chút, rồi nhẹ nhàng đi qua. Cảm xúc được thừa nhận sẽ tự lắng xuống. Cho phép mình buồn cũng là một cách chăm sóc mình.",
++   "points": [
++    "1. Có ngày buồn, cứ để nó ở lại một chút, rồi nhẹ nhàng đi qua.",
++    "2. Cảm xúc được thừa nhận sẽ tự lắng xuống."
++   ],
++   "punchline": "Cho phép mình buồn cũng là một cách chăm sóc mình.",
++   "subs": {
++    "line1": "ĐỪNG ÉP MÌNH PHẢI VUI MỌI LÚC",
++    "line2": "Có ngày buồn, cứ để nó ở lại một chút, rồi nhẹ nhàng đi qua.",
++    "line3": "Cho phép mình buồn cũng là một cách chăm sóc mình."
++   },
++   "caption": "Cho phép mình buồn cũng là một cách chăm sóc mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-24"
++  },
++  {
++   "num": 173,
++   "series": 11,
++   "title": "Tối nhẹ nhàng, sáng nhẹ nhàng",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 37,
++   "date": "25/01/2027",
++   "weekday": "Thứ Hai",
++   "words": 42,
++   "hook": "Hãy kết thúc ngày bằng việc tắt màn hình trước giờ ngủ ba mươi phút.",
++   "script": "Hãy kết thúc ngày bằng việc tắt màn hình trước giờ ngủ ba mươi phút. Để đầu óc có thời gian chuyển từ chạy sang nghỉ. Giấc ngủ tốt bắt đầu từ trước khi nằm xuống. Tối nhẹ nhàng, sáng nhẹ nhàng.",
++   "points": [
++    "1. Để đầu óc có thời gian chuyển từ chạy sang nghỉ.",
++    "2. Giấc ngủ tốt bắt đầu từ trước khi nằm xuống."
++   ],
++   "punchline": "Tối nhẹ nhàng, sáng nhẹ nhàng.",
++   "subs": {
++    "line1": "HÃY KẾT THÚC NGÀY BẰNG VIỆC TẮT MÀN HÌNH TRƯỚC GIỜ NGỦ BA MƯƠI PHÚT",
++    "line2": "Để đầu óc có thời gian chuyển từ chạy sang nghỉ.",
++    "line3": "Tối nhẹ nhàng, sáng nhẹ nhàng."
++   },
++   "caption": "Tối nhẹ nhàng, sáng nhẹ nhàng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-25"
++  },
++  {
++   "num": 174,
++   "series": 11,
++   "title": "Ở lại và lắng nghe, đó là món quà lớn",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 37,
++   "date": "25/01/2027",
++   "weekday": "Thứ Hai",
++   "words": 41,
++   "hook": "Khi bạn bè kể chuyện buồn, đừng vội khuyên.",
++   "script": "Khi bạn bè kể chuyện buồn, đừng vội khuyên. Hãy hỏi một câu, rồi lắng nghe tới hết. Có khi họ không cần lời giải, chỉ cần một người ở lại. Ở lại và lắng nghe, đó là món quà lớn.",
++   "points": [
++    "1. Hãy hỏi một câu, rồi lắng nghe tới hết.",
++    "2. Có khi họ không cần lời giải, chỉ cần một người ở lại."
++   ],
++   "punchline": "Ở lại và lắng nghe, đó là món quà lớn.",
++   "subs": {
++    "line1": "KHI BẠN BÈ KỂ CHUYỆN BUỒN, ĐỪNG VỘI KHUYÊN",
++    "line2": "Hãy hỏi một câu, rồi lắng nghe tới hết.",
++    "line3": "Ở lại và lắng nghe, đó là món quà lớn."
++   },
++   "caption": "Ở lại và lắng nghe, đó là món quà lớn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-25"
++  },
++  {
++   "num": 175,
++   "series": 11,
++   "title": "Làm việc khó trước, cả ngày nhẹ sau",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 38,
++   "date": "26/01/2027",
++   "weekday": "Thứ Ba",
++   "words": 37,
++   "hook": "Hãy làm điều khó nhất của ngày vào buổi sáng.",
++   "script": "Hãy làm điều khó nhất của ngày vào buổi sáng. Khi đầu óc còn tươi, việc khó nhẹ đi nhiều. Phần còn lại của ngày sẽ thoải mái hơn. Làm việc khó trước, cả ngày nhẹ sau.",
++   "points": [
++    "1. Khi đầu óc còn tươi, việc khó nhẹ đi nhiều.",
++    "2. Phần còn lại của ngày sẽ thoải mái hơn."
++   ],
++   "punchline": "Làm việc khó trước, cả ngày nhẹ sau.",
++   "subs": {
++    "line1": "HÃY LÀM ĐIỀU KHÓ NHẤT CỦA NGÀY VÀO BUỔI SÁNG",
++    "line2": "Khi đầu óc còn tươi, việc khó nhẹ đi nhiều.",
++    "line3": "Làm việc khó trước, cả ngày nhẹ sau."
++   },
++   "caption": "Làm việc khó trước, cả ngày nhẹ sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-26"
++  },
++  {
++   "num": 176,
++   "series": 11,
++   "title": "Biết mừng cho người, là bạn đang lớn lên",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 38,
++   "date": "26/01/2027",
++   "weekday": "Thứ Ba",
++   "words": 43,
++   "hook": "Khi ai đó thành công, hãy mừng thật lòng thay vì so sánh.",
++   "script": "Khi ai đó thành công, hãy mừng thật lòng thay vì so sánh. Thành công của người khác không lấy đi phần của bạn. Lòng rộng rãi mở thêm cho bạn nhiều cánh cửa. Biết mừng cho người, là bạn đang lớn lên.",
++   "points": [
++    "1. Thành công của người khác không lấy đi phần của bạn.",
++    "2. Lòng rộng rãi mở thêm cho bạn nhiều cánh cửa."
++   ],
++   "punchline": "Biết mừng cho người, là bạn đang lớn lên.",
++   "subs": {
++    "line1": "KHI AI ĐÓ THÀNH CÔNG, HÃY MỪNG THẬT LÒNG THAY VÌ SO SÁNH",
++    "line2": "Thành công của người khác không lấy đi phần của bạn.",
++    "line3": "Biết mừng cho người, là bạn đang lớn lên."
++   },
++   "caption": "Biết mừng cho người, là bạn đang lớn lên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-26"
++  },
++  {
++   "num": 177,
++   "series": 11,
++   "title": "Lướt ít đi một chút, sống nhiều lên một chút",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 39,
++   "date": "27/01/2027",
++   "weekday": "Thứ Tư",
++   "words": 42,
++   "hook": "Hãy đặt một giới hạn nhỏ cho thời gian lướt mạng mỗi ngày.",
++   "script": "Hãy đặt một giới hạn nhỏ cho thời gian lướt mạng mỗi ngày. Thời gian là thứ duy nhất bạn không lấy lại được. Dành nó cho điều bạn thật sự quý. Lướt ít đi một chút, sống nhiều lên một chút.",
++   "points": [
++    "1. Thời gian là thứ duy nhất bạn không lấy lại được.",
++    "2. Dành nó cho điều bạn thật sự quý."
++   ],
++   "punchline": "Lướt ít đi một chút, sống nhiều lên một chút.",
++   "subs": {
++    "line1": "HÃY ĐẶT MỘT GIỚI HẠN NHỎ CHO THỜI GIAN LƯỚT MẠNG MỖI NGÀY",
++    "line2": "Thời gian là thứ duy nhất bạn không lấy lại được.",
++    "line3": "Lướt ít đi một chút, sống nhiều lên một chút."
++   },
++   "caption": "Lướt ít đi một chút, sống nhiều lên một chút. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-27"
++  },
++  {
++   "num": 178,
++   "series": 11,
++   "title": "Giữ giọng nhẹ, giữ được cả cuộc trò chuyện",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 39,
++   "date": "27/01/2027",
++   "weekday": "Thứ Tư",
++   "words": 37,
++   "hook": "Khi bị ngắt lời, đừng nâng giọng.",
++   "script": "Khi bị ngắt lời, đừng nâng giọng. Hãy dừng, mỉm cười, rồi nói tiếp từ chỗ đã dừng. Sự bình thản làm người kia tự thấy mình vội. Giữ giọng nhẹ, giữ được cả cuộc trò chuyện.",
++   "points": [
++    "1. Hãy dừng, mỉm cười, rồi nói tiếp từ chỗ đã dừng.",
++    "2. Sự bình thản làm người kia tự thấy mình vội."
++   ],
++   "punchline": "Giữ giọng nhẹ, giữ được cả cuộc trò chuyện.",
++   "subs": {
++    "line1": "KHI BỊ NGẮT LỜI, ĐỪNG NÂNG GIỌNG",
++    "line2": "Hãy dừng, mỉm cười, rồi nói tiếp từ chỗ đã dừng.",
++    "line3": "Giữ giọng nhẹ, giữ được cả cuộc trò chuyện."
++   },
++   "caption": "Giữ giọng nhẹ, giữ được cả cuộc trò chuyện. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-27"
++  },
++  {
++   "num": 179,
++   "series": 11,
++   "title": "Học từ mọi người, đi nhanh hơn mọi người",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 40,
++   "date": "28/01/2027",
++   "weekday": "Thứ Năm",
++   "words": 44,
++   "hook": "Hãy ghi lại một điều bạn đã học được từ một người hôm nay.",
++   "script": "Hãy ghi lại một điều bạn đã học được từ một người hôm nay. Ai cũng có điều để dạy ta, dù họ không biết. Khiêm tốn mở cho bạn kho kiến thức vô tận. Học từ mọi người, đi nhanh hơn mọi người.",
++   "points": [
++    "1. Ai cũng có điều để dạy ta, dù họ không biết.",
++    "2. Khiêm tốn mở cho bạn kho kiến thức vô tận."
++   ],
++   "punchline": "Học từ mọi người, đi nhanh hơn mọi người.",
++   "subs": {
++    "line1": "HÃY GHI LẠI MỘT ĐIỀU BẠN ĐÃ HỌC ĐƯỢC TỪ MỘT NGƯỜI HÔM NAY",
++    "line2": "Ai cũng có điều để dạy ta, dù họ không biết.",
++    "line3": "Học từ mọi người, đi nhanh hơn mọi người."
++   },
++   "caption": "Học từ mọi người, đi nhanh hơn mọi người. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-28"
++  },
++  {
++   "num": 180,
++   "series": 11,
++   "title": "Chăm sóc mình bằng những điều rất nhỏ nhưng đều đặn",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 40,
++   "date": "28/01/2027",
++   "weekday": "Thứ Năm",
++   "words": 43,
++   "hook": "Đừng chờ có thời gian rảnh mới chăm sóc bản thân.",
++   "script": "Đừng chờ có thời gian rảnh mới chăm sóc bản thân. Hãy chăm sóc nó trong từng khoảng nhỏ của ngày. Một ly nước, một hơi thở sâu, một cái vươn vai. Chăm sóc mình bằng những điều rất nhỏ nhưng đều đặn.",
++   "points": [
++    "1. Hãy chăm sóc nó trong từng khoảng nhỏ của ngày.",
++    "2. Một ly nước, một hơi thở sâu, một cái vươn vai."
++   ],
++   "punchline": "Chăm sóc mình bằng những điều rất nhỏ nhưng đều đặn.",
++   "subs": {
++    "line1": "ĐỪNG CHỜ CÓ THỜI GIAN RẢNH MỚI CHĂM SÓC BẢN THÂN",
++    "line2": "Hãy chăm sóc nó trong từng khoảng nhỏ của ngày.",
++    "line3": "Chăm sóc mình bằng những điều rất nhỏ nhưng đều đặn."
++   },
++   "caption": "Chăm sóc mình bằng những điều rất nhỏ nhưng đều đặn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-28"
++  },
++  {
++   "num": 181,
++   "series": 11,
++   "title": "Nói ít lại, hiểu nhiều hơn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 41,
++   "date": "29/01/2027",
++   "weekday": "Thứ Sáu",
++   "words": 39,
++   "hook": "Khi thấy mình đang nói quá nhiều, hãy dừng lại và hỏi một câu.",
++   "script": "Khi thấy mình đang nói quá nhiều, hãy dừng lại và hỏi một câu. Người đối diện cũng có điều muốn nói. Cuộc trò chuyện hay là khi cả hai cùng được nghe. Nói ít lại, hiểu nhiều hơn.",
++   "points": [
++    "1. Người đối diện cũng có điều muốn nói.",
++    "2. Cuộc trò chuyện hay là khi cả hai cùng được nghe."
++   ],
++   "punchline": "Nói ít lại, hiểu nhiều hơn.",
++   "subs": {
++    "line1": "KHI THẤY MÌNH ĐANG NÓI QUÁ NHIỀU, HÃY DỪNG LẠI VÀ HỎI MỘT CÂU",
++    "line2": "Người đối diện cũng có điều muốn nói.",
++    "line3": "Nói ít lại, hiểu nhiều hơn."
++   },
++   "caption": "Nói ít lại, hiểu nhiều hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-29"
++  },
++  {
++   "num": 182,
++   "series": 11,
++   "title": "Cho đi một chút, nhẹ lòng thêm nhiều",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 41,
++   "date": "29/01/2027",
++   "weekday": "Thứ Sáu",
++   "words": 42,
++   "hook": "Hãy sắp xếp lại một ngăn đồ cũ và tặng đi thứ không dùng.",
++   "script": "Hãy sắp xếp lại một ngăn đồ cũ và tặng đi thứ không dùng. Nhà gọn thì lòng cũng gọn. Món đồ không dùng sẽ có ích hơn khi ở trong tay người cần. Cho đi một chút, nhẹ lòng thêm nhiều.",
++   "points": [
++    "1. Nhà gọn thì lòng cũng gọn.",
++    "2. Món đồ không dùng sẽ có ích hơn khi ở trong tay người cần."
++   ],
++   "punchline": "Cho đi một chút, nhẹ lòng thêm nhiều.",
++   "subs": {
++    "line1": "HÃY SẮP XẾP LẠI MỘT NGĂN ĐỒ CŨ VÀ TẶNG ĐI THỨ KHÔNG DÙNG",
++    "line2": "Nhà gọn thì lòng cũng gọn.",
++    "line3": "Cho đi một chút, nhẹ lòng thêm nhiều."
++   },
++   "caption": "Cho đi một chút, nhẹ lòng thêm nhiều. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-29"
++  },
++  {
++   "num": 183,
++   "series": 11,
++   "title": "Đừng để người khác quyết định tâm trạng của bạn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 42,
++   "date": "30/01/2027",
++   "weekday": "Thứ Bảy",
++   "words": 42,
++   "hook": "Khi gặp người khó tính, hãy nhớ bạn không cần thắng họ.",
++   "script": "Khi gặp người khó tính, hãy nhớ bạn không cần thắng họ. Bạn chỉ cần giữ mình không bị kéo xuống. Mỗi lần bạn bình tĩnh là một lần bạn tự do. Đừng để người khác quyết định tâm trạng của bạn.",
++   "points": [
++    "1. Bạn chỉ cần giữ mình không bị kéo xuống.",
++    "2. Mỗi lần bạn bình tĩnh là một lần bạn tự do."
++   ],
++   "punchline": "Đừng để người khác quyết định tâm trạng của bạn.",
++   "subs": {
++    "line1": "KHI GẶP NGƯỜI KHÓ TÍNH, HÃY NHỚ BẠN KHÔNG CẦN THẮNG HỌ",
++    "line2": "Bạn chỉ cần giữ mình không bị kéo xuống.",
++    "line3": "Đừng để người khác quyết định tâm trạng của bạn."
++   },
++   "caption": "Đừng để người khác quyết định tâm trạng của bạn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-30"
++  },
++  {
++   "num": 184,
++   "series": 11,
++   "title": "Tin mình một chút, việc khó đã bớt khó",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 42,
++   "date": "30/01/2027",
++   "weekday": "Thứ Bảy",
++   "words": 43,
++   "hook": "Hãy nói một lời nhẹ nhàng với chính mình trước khi bước vào việc khó.",
++   "script": "Hãy nói một lời nhẹ nhàng với chính mình trước khi bước vào việc khó. Tôi đã chuẩn bị, tôi sẽ làm từng bước. Lời tự nói dịu dàng giúp tim bình ổn hơn. Tin mình một chút, việc khó đã bớt khó.",
++   "points": [
++    "1. Tôi đã chuẩn bị, tôi sẽ làm từng bước.",
++    "2. Lời tự nói dịu dàng giúp tim bình ổn hơn."
++   ],
++   "punchline": "Tin mình một chút, việc khó đã bớt khó.",
++   "subs": {
++    "line1": "HÃY NÓI MỘT LỜI NHẸ NHÀNG VỚI CHÍNH MÌNH TRƯỚC KHI BƯỚC VÀO VIỆC KHÓ",
++    "line2": "Tôi đã chuẩn bị, tôi sẽ làm từng bước.",
++    "line3": "Tin mình một chút, việc khó đã bớt khó."
++   },
++   "caption": "Tin mình một chút, việc khó đã bớt khó. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-30"
++  },
++  {
++   "num": 185,
++   "series": 11,
++   "title": "Giấc ngủ là khoản đầu tư rẻ nhất cho cả ngày mai",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 43,
++   "date": "31/01/2027",
++   "weekday": "Chủ nhật",
++   "words": 44,
++   "hook": "Hãy đi ngủ sớm hơn mười lăm phút so với hôm qua.",
++   "script": "Hãy đi ngủ sớm hơn mười lăm phút so với hôm qua. Chỉ mười lăm phút thôi, nhưng đều đặn. Cơ thể được nghỉ đủ sẽ làm hộ bạn rất nhiều việc. Giấc ngủ là khoản đầu tư rẻ nhất cho cả ngày mai.",
++   "points": [
++    "1. Chỉ mười lăm phút thôi, nhưng đều đặn.",
++    "2. Cơ thể được nghỉ đủ sẽ làm hộ bạn rất nhiều việc."
++   ],
++   "punchline": "Giấc ngủ là khoản đầu tư rẻ nhất cho cả ngày mai.",
++   "subs": {
++    "line1": "HÃY ĐI NGỦ SỚM HƠN MƯỜI LĂM PHÚT SO VỚI HÔM QUA",
++    "line2": "Chỉ mười lăm phút thôi, nhưng đều đặn.",
++    "line3": "Giấc ngủ là khoản đầu tư rẻ nhất cho cả ngày mai."
++   },
++   "caption": "Giấc ngủ là khoản đầu tư rẻ nhất cho cả ngày mai. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-31"
++  },
++  {
++   "num": 186,
++   "series": 11,
++   "title": "Chọn giải quyết, bạn nhẹ hơn",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 43,
++   "date": "31/01/2027",
++   "weekday": "Chủ nhật",
++   "words": 39,
++   "hook": "Khi mâu thuẫn xảy ra, hãy hỏi mình muốn thắng hay muốn giải quyết.",
++   "script": "Khi mâu thuẫn xảy ra, hãy hỏi mình muốn thắng hay muốn giải quyết. Hai điều này hiếm khi đi cùng nhau. Người chọn giải quyết thường giữ được cả người lẫn việc. Chọn giải quyết, bạn nhẹ hơn.",
++   "points": [
++    "1. Hai điều này hiếm khi đi cùng nhau.",
++    "2. Người chọn giải quyết thường giữ được cả người lẫn việc."
++   ],
++   "punchline": "Chọn giải quyết, bạn nhẹ hơn.",
++   "subs": {
++    "line1": "KHI MÂU THUẪN XẢY RA, HÃY HỎI MÌNH MUỐN THẮNG HAY MUỐN GIẢI QUYẾT",
++    "line2": "Hai điều này hiếm khi đi cùng nhau.",
++    "line3": "Chọn giải quyết, bạn nhẹ hơn."
++   },
++   "caption": "Chọn giải quyết, bạn nhẹ hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-01-31"
++  },
++  {
++   "num": 187,
++   "series": 11,
++   "title": "Một phút hình dung, cả ngày có định hướng",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 44,
++   "date": "01/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 43,
++   "hook": "Hãy dành một phút mỗi sáng để hình dung ngày hôm nay diễn ra suôn sẻ.",
++   "script": "Hãy dành một phút mỗi sáng để hình dung ngày hôm nay diễn ra suôn sẻ. Không cần hoàn hảo, chỉ cần có hướng. Đầu óc có bản đồ sẽ ít lạc đường hơn. Một phút hình dung, cả ngày có định hướng.",
++   "points": [
++    "1. Không cần hoàn hảo, chỉ cần có hướng.",
++    "2. Đầu óc có bản đồ sẽ ít lạc đường hơn."
++   ],
++   "punchline": "Một phút hình dung, cả ngày có định hướng.",
++   "subs": {
++    "line1": "HÃY DÀNH MỘT PHÚT MỖI SÁNG ĐỂ HÌNH DUNG NGÀY HÔM NAY DIỄN RA SUÔN SẺ",
++    "line2": "Không cần hoàn hảo, chỉ cần có hướng.",
++    "line3": "Một phút hình dung, cả ngày có định hướng."
++   },
++   "caption": "Một phút hình dung, cả ngày có định hướng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-01"
++  },
++  {
++   "num": 188,
++   "series": 11,
++   "title": "Hứa ít, giữ trọn, đó là uy tín",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 44,
++   "date": "01/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 32,
++   "hook": "Đừng nhận lời ngay khi chưa chắc.",
++   "script": "Đừng nhận lời ngay khi chưa chắc. Hãy nói, để tôi xem lại rồi báo bạn. Lời hứa vội làm ta mệt về sau. Hứa ít, giữ trọn, đó là uy tín.",
++   "points": [
++    "1. Hãy nói, để tôi xem lại rồi báo bạn.",
++    "2. Lời hứa vội làm ta mệt về sau."
++   ],
++   "punchline": "Hứa ít, giữ trọn, đó là uy tín.",
++   "subs": {
++    "line1": "ĐỪNG NHẬN LỜI NGAY KHI CHƯA CHẮC",
++    "line2": "Hãy nói, để tôi xem lại rồi báo bạn.",
++    "line3": "Hứa ít, giữ trọn, đó là uy tín."
++   },
++   "caption": "Hứa ít, giữ trọn, đó là uy tín. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-01"
++  },
++  {
++   "num": 189,
++   "series": 11,
++   "title": "Nhìn nhiều góc, giận ít đi nhiều",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 45,
++   "date": "02/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 42,
++   "hook": "Hãy tập nhìn một vấn đề từ ba góc: của mình, của người kia, và của người ngoài cuộc.",
++   "script": "Hãy tập nhìn một vấn đề từ ba góc: của mình, của người kia, và của người ngoài cuộc. Mỗi góc cho bạn thêm một phần sự thật. Người hiểu rộng hiếm khi nóng giận. Nhìn nhiều góc, giận ít đi nhiều.",
++   "points": [
++    "1. Mỗi góc cho bạn thêm một phần sự thật.",
++    "2. Người hiểu rộng hiếm khi nóng giận."
++   ],
++   "punchline": "Nhìn nhiều góc, giận ít đi nhiều.",
++   "subs": {
++    "line1": "HÃY TẬP NHÌN MỘT VẤN ĐỀ TỪ BA GÓC: CỦA MÌNH, CỦA NGƯỜI KIA, VÀ CỦA NGƯỜI NGOÀI CUỘC",
++    "line2": "Mỗi góc cho bạn thêm một phần sự thật.",
++    "line3": "Nhìn nhiều góc, giận ít đi nhiều."
++   },
++   "caption": "Nhìn nhiều góc, giận ít đi nhiều. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-02"
++  },
++  {
++   "num": 190,
++   "series": 11,
++   "title": "Biết nói không với việc nhỏ, bạn giữ được sức cho việc lớn",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 45,
++   "date": "02/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 42,
++   "hook": "Khi thấy kiệt sức, hãy bỏ một việc không cần thiết ra khỏi lịch.",
++   "script": "Khi thấy kiệt sức, hãy bỏ một việc không cần thiết ra khỏi lịch. Không phải lịch nào cũng đáng giữ. Bớt một việc là thêm một khoảng thở. Biết nói không với việc nhỏ, bạn giữ được sức cho việc lớn.",
++   "points": [
++    "1. Không phải lịch nào cũng đáng giữ.",
++    "2. Bớt một việc là thêm một khoảng thở."
++   ],
++   "punchline": "Biết nói không với việc nhỏ, bạn giữ được sức cho việc lớn.",
++   "subs": {
++    "line1": "KHI THẤY KIỆT SỨC, HÃY BỎ MỘT VIỆC KHÔNG CẦN THIẾT RA KHỎI LỊCH",
++    "line2": "Không phải lịch nào cũng đáng giữ.",
++    "line3": "Biết nói không với việc nhỏ, bạn giữ được sức cho việc lớn."
++   },
++   "caption": "Biết nói không với việc nhỏ, bạn giữ được sức cho việc lớn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-02"
++  },
++  {
++   "num": 191,
++   "series": 11,
++   "title": "Cho đi nụ cười, bạn cũng nhận lại sự dịu dàng",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 46,
++   "date": "03/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 42,
++   "hook": "Hãy mỉm cười với một người lạ hôm nay.",
++   "script": "Hãy mỉm cười với một người lạ hôm nay. Không cần lý do, không cần đáp lại. Một nụ cười nhỏ có thể là điều đẹp nhất trong ngày của họ. Cho đi nụ cười, bạn cũng nhận lại sự dịu dàng.",
++   "points": [
++    "1. Không cần lý do, không cần đáp lại.",
++    "2. Một nụ cười nhỏ có thể là điều đẹp nhất trong ngày của họ."
++   ],
++   "punchline": "Cho đi nụ cười, bạn cũng nhận lại sự dịu dàng.",
++   "subs": {
++    "line1": "HÃY MỈM CƯỜI VỚI MỘT NGƯỜI LẠ HÔM NAY",
++    "line2": "Không cần lý do, không cần đáp lại.",
++    "line3": "Cho đi nụ cười, bạn cũng nhận lại sự dịu dàng."
++   },
++   "caption": "Cho đi nụ cười, bạn cũng nhận lại sự dịu dàng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-03"
++  },
++  {
++   "num": 192,
++   "series": 11,
++   "title": "Tự biết ơn mình, để mai đi tiếp",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 46,
++   "date": "03/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 41,
++   "hook": "Hãy viết một lời cảm ơn gửi chính mình vì đã không bỏ cuộc.",
++   "script": "Hãy viết một lời cảm ơn gửi chính mình vì đã không bỏ cuộc. Hôm nay bạn đã cố gắng, dù chưa hoàn hảo. Cố gắng thầm lặng cũng đáng được ghi nhận. Tự biết ơn mình, để mai đi tiếp.",
++   "points": [
++    "1. Hôm nay bạn đã cố gắng, dù chưa hoàn hảo.",
++    "2. Cố gắng thầm lặng cũng đáng được ghi nhận."
++   ],
++   "punchline": "Tự biết ơn mình, để mai đi tiếp.",
++   "subs": {
++    "line1": "HÃY VIẾT MỘT LỜI CẢM ƠN GỬI CHÍNH MÌNH VÌ ĐÃ KHÔNG BỎ CUỘC",
++    "line2": "Hôm nay bạn đã cố gắng, dù chưa hoàn hảo.",
++    "line3": "Tự biết ơn mình, để mai đi tiếp."
++   },
++   "caption": "Tự biết ơn mình, để mai đi tiếp. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-03"
++  },
++  {
++   "num": 193,
++   "series": 11,
++   "title": "Viết ra, nghĩ rõ, rồi chọn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 47,
++   "date": "04/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 38,
++   "hook": "Khi cần quyết định lớn, hãy viết ra lợi và hại trên giấy.",
++   "script": "Khi cần quyết định lớn, hãy viết ra lợi và hại trên giấy. Nhìn thấy rồi, đầu óc sẽ bớt rối. Quyết định rõ ràng làm ta bớt day dứt về sau. Viết ra, nghĩ rõ, rồi chọn.",
++   "points": [
++    "1. Nhìn thấy rồi, đầu óc sẽ bớt rối.",
++    "2. Quyết định rõ ràng làm ta bớt day dứt về sau."
++   ],
++   "punchline": "Viết ra, nghĩ rõ, rồi chọn.",
++   "subs": {
++    "line1": "KHI CẦN QUYẾT ĐỊNH LỚN, HÃY VIẾT RA LỢI VÀ HẠI TRÊN GIẤY",
++    "line2": "Nhìn thấy rồi, đầu óc sẽ bớt rối.",
++    "line3": "Viết ra, nghĩ rõ, rồi chọn."
++   },
++   "caption": "Viết ra, nghĩ rõ, rồi chọn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-04"
++  },
++  {
++   "num": 194,
++   "series": 11,
++   "title": "Người yên tâm với im lặng là người vững vàng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 47,
++   "date": "04/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 38,
++   "hook": "Hãy học cách im lặng thoải mái trong cuộc trò chuyện.",
++   "script": "Hãy học cách im lặng thoải mái trong cuộc trò chuyện. Không phải khoảng lặng nào cũng cần lấp đầy. Có những điều hiểu nhau không cần lời. Người yên tâm với im lặng là người vững vàng.",
++   "points": [
++    "1. Không phải khoảng lặng nào cũng cần lấp đầy.",
++    "2. Có những điều hiểu nhau không cần lời."
++   ],
++   "punchline": "Người yên tâm với im lặng là người vững vàng.",
++   "subs": {
++    "line1": "HÃY HỌC CÁCH IM LẶNG THOẢI MÁI TRONG CUỘC TRÒ CHUYỆN",
++    "line2": "Không phải khoảng lặng nào cũng cần lấp đầy.",
++    "line3": "Người yên tâm với im lặng là người vững vàng."
++   },
++   "caption": "Người yên tâm với im lặng là người vững vàng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-04"
++  },
++  {
++   "num": 195,
++   "series": 11,
++   "title": "Đặt xuống không có nghĩa là quên, mà là tự do",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 48,
++   "date": "05/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 43,
++   "hook": "Đừng giữ mãi một chuyện cũ chỉ vì nó từng làm bạn đau.",
++   "script": "Đừng giữ mãi một chuyện cũ chỉ vì nó từng làm bạn đau. Mỗi ngày giữ nó là một ngày bạn trả thêm lãi. Hãy đặt nó xuống, từ từ cũng được. Đặt xuống không có nghĩa là quên, mà là tự do.",
++   "points": [
++    "1. Mỗi ngày giữ nó là một ngày bạn trả thêm lãi.",
++    "2. Hãy đặt nó xuống, từ từ cũng được."
++   ],
++   "punchline": "Đặt xuống không có nghĩa là quên, mà là tự do.",
++   "subs": {
++    "line1": "ĐỪNG GIỮ MÃI MỘT CHUYỆN CŨ CHỈ VÌ NÓ TỪNG LÀM BẠN ĐAU",
++    "line2": "Mỗi ngày giữ nó là một ngày bạn trả thêm lãi.",
++    "line3": "Đặt xuống không có nghĩa là quên, mà là tự do."
++   },
++   "caption": "Đặt xuống không có nghĩa là quên, mà là tự do. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-05"
++  },
++  {
++   "num": 196,
++   "series": 11,
++   "title": "Ngày mai, ta lại bắt đầu nhẹ nhàng như thế",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 48,
++   "date": "05/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 39,
++   "hook": "Hôm nay bạn đã đi qua được một ngày, thế là đủ.",
++   "script": "Hôm nay bạn đã đi qua được một ngày, thế là đủ. Không cần so với ai, không cần hoàn hảo. Cứ giữ nhịp riêng, đều đặn, điềm tĩnh. Ngày mai, ta lại bắt đầu nhẹ nhàng như thế.",
++   "points": [
++    "1. Không cần so với ai, không cần hoàn hảo.",
++    "2. Cứ giữ nhịp riêng, đều đặn, điềm tĩnh."
++   ],
++   "punchline": "Ngày mai, ta lại bắt đầu nhẹ nhàng như thế.",
++   "subs": {
++    "line1": "HÔM NAY BẠN ĐÃ ĐI QUA ĐƯỢC MỘT NGÀY, THẾ LÀ ĐỦ",
++    "line2": "Không cần so với ai, không cần hoàn hảo.",
++    "line3": "Ngày mai, ta lại bắt đầu nhẹ nhàng như thế."
++   },
++   "caption": "Ngày mai, ta lại bắt đầu nhẹ nhàng như thế. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-05"
++  },
++  {
++   "num": 197,
++   "series": 11,
++   "title": "Một việc đúng, đáng giá hơn mười việc cho có",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 49,
++   "date": "06/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 42,
++   "hook": "Hãy bắt đầu buổi sáng bằng một câu hỏi: hôm nay điều gì thật sự quan trọng.",
++   "script": "Hãy bắt đầu buổi sáng bằng một câu hỏi: hôm nay điều gì thật sự quan trọng. Chỉ chọn một, rồi làm nó thật tốt. Ngày không cần đầy, chỉ cần đúng. Một việc đúng, đáng giá hơn mười việc cho có.",
++   "points": [
++    "1. Chỉ chọn một, rồi làm nó thật tốt.",
++    "2. Ngày không cần đầy, chỉ cần đúng."
++   ],
++   "punchline": "Một việc đúng, đáng giá hơn mười việc cho có.",
++   "subs": {
++    "line1": "HÃY BẮT ĐẦU BUỔI SÁNG BẰNG MỘT CÂU HỎI: HÔM NAY ĐIỀU GÌ THẬT SỰ QUAN TRỌNG",
++    "line2": "Chỉ chọn một, rồi làm nó thật tốt.",
++    "line3": "Một việc đúng, đáng giá hơn mười việc cho có."
++   },
++   "caption": "Một việc đúng, đáng giá hơn mười việc cho có. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-06"
++  },
++  {
++   "num": 198,
++   "series": 11,
++   "title": "Chờ một nhịp, giữ được cả tình thân",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 49,
++   "date": "06/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 46,
++   "hook": "Khi người thân nói điều làm bạn buồn, hãy đợi một lúc rồi mới trả lời.",
++   "script": "Khi người thân nói điều làm bạn buồn, hãy đợi một lúc rồi mới trả lời. Cơn buồn lúc đó thường nói to hơn sự thật. Khi bình tĩnh lại, lời của bạn sẽ mềm và đúng hơn. Chờ một nhịp, giữ được cả tình thân.",
++   "points": [
++    "1. Cơn buồn lúc đó thường nói to hơn sự thật.",
++    "2. Khi bình tĩnh lại, lời của bạn sẽ mềm và đúng hơn."
++   ],
++   "punchline": "Chờ một nhịp, giữ được cả tình thân.",
++   "subs": {
++    "line1": "KHI NGƯỜI THÂN NÓI ĐIỀU LÀM BẠN BUỒN, HÃY ĐỢI MỘT LÚC RỒI MỚI TRẢ LỜI",
++    "line2": "Cơn buồn lúc đó thường nói to hơn sự thật.",
++    "line3": "Chờ một nhịp, giữ được cả tình thân."
++   },
++   "caption": "Chờ một nhịp, giữ được cả tình thân. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-06"
++  },
++  {
++   "num": 199,
++   "series": 11,
++   "title": "Người biết nghỉ là người đi được đường dài",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 50,
++   "date": "07/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 37,
++   "hook": "Hãy học cách nghỉ ngơi mà không thấy tội lỗi.",
++   "script": "Hãy học cách nghỉ ngơi mà không thấy tội lỗi. Nghỉ không phải là bỏ phí thời gian. Cây cũng cần mùa đông để ra hoa vào xuân. Người biết nghỉ là người đi được đường dài.",
++   "points": [
++    "1. Nghỉ không phải là bỏ phí thời gian.",
++    "2. Cây cũng cần mùa đông để ra hoa vào xuân."
++   ],
++   "punchline": "Người biết nghỉ là người đi được đường dài.",
++   "subs": {
++    "line1": "HÃY HỌC CÁCH NGHỈ NGƠI MÀ KHÔNG THẤY TỘI LỖI",
++    "line2": "Nghỉ không phải là bỏ phí thời gian.",
++    "line3": "Người biết nghỉ là người đi được đường dài."
++   },
++   "caption": "Người biết nghỉ là người đi được đường dài. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-07"
++  },
++  {
++   "num": 200,
++   "series": 11,
++   "title": "Chậm một chút, tránh được nhiều điều đáng tiếc",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 50,
++   "date": "07/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 46,
++   "hook": "Khi bạn thấy mình đang vội trả lời, hãy tự hỏi câu này có cần nói ngay không.",
++   "script": "Khi bạn thấy mình đang vội trả lời, hãy tự hỏi câu này có cần nói ngay không. Phần lớn chuyện có thể chờ đến mai. Lời nói đã ra khỏi miệng thì không thu lại được. Chậm một chút, tránh được nhiều điều đáng tiếc.",
++   "points": [
++    "1. Phần lớn chuyện có thể chờ đến mai.",
++    "2. Lời nói đã ra khỏi miệng thì không thu lại được."
++   ],
++   "punchline": "Chậm một chút, tránh được nhiều điều đáng tiếc.",
++   "subs": {
++    "line1": "KHI BẠN THẤY MÌNH ĐANG VỘI TRẢ LỜI, HÃY TỰ HỎI CÂU NÀY CÓ CẦN NÓI NGAY KHÔNG",
++    "line2": "Phần lớn chuyện có thể chờ đến mai.",
++    "line3": "Chậm một chút, tránh được nhiều điều đáng tiếc."
++   },
++   "caption": "Chậm một chút, tránh được nhiều điều đáng tiếc. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-07"
++  },
++  {
++   "num": 201,
++   "series": 11,
++   "title": "Niềm tin vào bản thân lớn lên từ những lời hứa nhỏ được giữ",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 51,
++   "date": "08/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 48,
++   "hook": "Hãy giữ một thói quen nhỏ trong bảy ngày liền.",
++   "script": "Hãy giữ một thói quen nhỏ trong bảy ngày liền. Có thể là uống nước, đi bộ hay viết ba dòng. Thói quen nhỏ làm đều sẽ thay đổi cả cách bạn nhìn mình. Niềm tin vào bản thân lớn lên từ những lời hứa nhỏ được giữ.",
++   "points": [
++    "1. Có thể là uống nước, đi bộ hay viết ba dòng.",
++    "2. Thói quen nhỏ làm đều sẽ thay đổi cả cách bạn nhìn mình."
++   ],
++   "punchline": "Niềm tin vào bản thân lớn lên từ những lời hứa nhỏ được giữ.",
++   "subs": {
++    "line1": "HÃY GIỮ MỘT THÓI QUEN NHỎ TRONG BẢY NGÀY LIỀN",
++    "line2": "Có thể là uống nước, đi bộ hay viết ba dòng.",
++    "line3": "Niềm tin vào bản thân lớn lên từ những lời hứa nhỏ được giữ."
++   },
++   "caption": "Niềm tin vào bản thân lớn lên từ những lời hứa nhỏ được giữ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-08"
++  },
++  {
++   "num": 202,
++   "series": 11,
++   "title": "Gập sổ lại, gập luôn cả lo lắng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 51,
++   "date": "08/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 39,
++   "hook": "Đừng mang chuyện công việc lên giường ngủ.",
++   "script": "Đừng mang chuyện công việc lên giường ngủ. Hãy viết ra việc còn dở rồi gập sổ lại. Đầu óc biết đã có chỗ ghi nhớ thì sẽ yên tâm nghỉ. Gập sổ lại, gập luôn cả lo lắng.",
++   "points": [
++    "1. Hãy viết ra việc còn dở rồi gập sổ lại.",
++    "2. Đầu óc biết đã có chỗ ghi nhớ thì sẽ yên tâm nghỉ."
++   ],
++   "punchline": "Gập sổ lại, gập luôn cả lo lắng.",
++   "subs": {
++    "line1": "ĐỪNG MANG CHUYỆN CÔNG VIỆC LÊN GIƯỜNG NGỦ",
++    "line2": "Hãy viết ra việc còn dở rồi gập sổ lại.",
++    "line3": "Gập sổ lại, gập luôn cả lo lắng."
++   },
++   "caption": "Gập sổ lại, gập luôn cả lo lắng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-08"
++  },
++  {
++   "num": 203,
++   "series": 11,
++   "title": "Nói với một người, bạn đang nói với tất cả",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 52,
++   "date": "09/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 41,
++   "hook": "Khi đứng trước đám đông, hãy chọn một người thân thiện và nói với người đó.",
++   "script": "Khi đứng trước đám đông, hãy chọn một người thân thiện và nói với người đó. Cả căn phòng sẽ bớt đáng sợ. Giọng bạn sẽ chậm lại và chắc hơn. Nói với một người, bạn đang nói với tất cả.",
++   "points": [
++    "1. Cả căn phòng sẽ bớt đáng sợ.",
++    "2. Giọng bạn sẽ chậm lại và chắc hơn."
++   ],
++   "punchline": "Nói với một người, bạn đang nói với tất cả.",
++   "subs": {
++    "line1": "KHI ĐỨNG TRƯỚC ĐÁM ĐÔNG, HÃY CHỌN MỘT NGƯỜI THÂN THIỆN VÀ NÓI VỚI NGƯỜI ĐÓ",
++    "line2": "Cả căn phòng sẽ bớt đáng sợ.",
++    "line3": "Nói với một người, bạn đang nói với tất cả."
++   },
++   "caption": "Nói với một người, bạn đang nói với tất cả. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-09"
++  },
++  {
++   "num": 204,
++   "series": 11,
++   "title": "Buông nỗi sợ bị chê, đi nhẹ hơn nhiều",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 52,
++   "date": "09/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 40,
++   "hook": "Hãy nhớ rằng không ai nhìn bạn kỹ như bạn tưởng.",
++   "script": "Hãy nhớ rằng không ai nhìn bạn kỹ như bạn tưởng. Mọi người còn đang bận lo cho chính họ. Vậy nên bạn có thể thôi sợ sai và cứ làm. Buông nỗi sợ bị chê, đi nhẹ hơn nhiều.",
++   "points": [
++    "1. Mọi người còn đang bận lo cho chính họ.",
++    "2. Vậy nên bạn có thể thôi sợ sai và cứ làm."
++   ],
++   "punchline": "Buông nỗi sợ bị chê, đi nhẹ hơn nhiều.",
++   "subs": {
++    "line1": "HÃY NHỚ RẰNG KHÔNG AI NHÌN BẠN KỸ NHƯ BẠN TƯỞNG",
++    "line2": "Mọi người còn đang bận lo cho chính họ.",
++    "line3": "Buông nỗi sợ bị chê, đi nhẹ hơn nhiều."
++   },
++   "caption": "Buông nỗi sợ bị chê, đi nhẹ hơn nhiều. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-09"
++  },
++  {
++   "num": 205,
++   "series": 11,
++   "title": "Giữ tình bạn bằng những điều rất nhỏ",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 53,
++   "date": "10/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 43,
++   "hook": "Hãy gửi một tin nhắn hỏi thăm cho người bạn lâu chưa nói chuyện.",
++   "script": "Hãy gửi một tin nhắn hỏi thăm cho người bạn lâu chưa nói chuyện. Không cần lý do, không cần dài dòng. Một câu hỏi thăm có thể làm sáng cả buổi chiều của họ. Giữ tình bạn bằng những điều rất nhỏ.",
++   "points": [
++    "1. Không cần lý do, không cần dài dòng.",
++    "2. Một câu hỏi thăm có thể làm sáng cả buổi chiều của họ."
++   ],
++   "punchline": "Giữ tình bạn bằng những điều rất nhỏ.",
++   "subs": {
++    "line1": "HÃY GỬI MỘT TIN NHẮN HỎI THĂM CHO NGƯỜI BẠN LÂU CHƯA NÓI CHUYỆN",
++    "line2": "Không cần lý do, không cần dài dòng.",
++    "line3": "Giữ tình bạn bằng những điều rất nhỏ."
++   },
++   "caption": "Giữ tình bạn bằng những điều rất nhỏ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-10"
++  },
++  {
++   "num": 206,
++   "series": 11,
++   "title": "Chỉ cần hơn mình của hôm qua một chút là đủ",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 53,
++   "date": "10/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 41,
++   "hook": "Khi cảm thấy mình tụt lại phía sau, hãy nhớ mỗi người có một nhịp riêng.",
++   "script": "Khi cảm thấy mình tụt lại phía sau, hãy nhớ mỗi người có một nhịp riêng. Người đi chậm vẫn đang đi. Hãy so với chính mình của tháng trước. Chỉ cần hơn mình của hôm qua một chút là đủ.",
++   "points": [
++    "1. Người đi chậm vẫn đang đi.",
++    "2. Hãy so với chính mình của tháng trước."
++   ],
++   "punchline": "Chỉ cần hơn mình của hôm qua một chút là đủ.",
++   "subs": {
++    "line1": "KHI CẢM THẤY MÌNH TỤT LẠI PHÍA SAU, HÃY NHỚ MỖI NGƯỜI CÓ MỘT NHỊP RIÊNG",
++    "line2": "Người đi chậm vẫn đang đi.",
++    "line3": "Chỉ cần hơn mình của hôm qua một chút là đủ."
++   },
++   "caption": "Chỉ cần hơn mình của hôm qua một chút là đủ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-10"
++  },
++  {
++   "num": 207,
++   "series": 11,
++   "title": "Bớt đi những thứ thừa, đầu óc sáng lên",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 54,
++   "date": "11/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 36,
++   "hook": "Hãy dọn dẹp danh sách việc cần làm vào cuối tuần.",
++   "script": "Hãy dọn dẹp danh sách việc cần làm vào cuối tuần. Gạch bỏ những việc không còn quan trọng. Giữ lại ba việc thật sự đáng làm. Bớt đi những thứ thừa, đầu óc sáng lên.",
++   "points": [
++    "1. Gạch bỏ những việc không còn quan trọng.",
++    "2. Giữ lại ba việc thật sự đáng làm."
++   ],
++   "punchline": "Bớt đi những thứ thừa, đầu óc sáng lên.",
++   "subs": {
++    "line1": "HÃY DỌN DẸP DANH SÁCH VIỆC CẦN LÀM VÀO CUỐI TUẦN",
++    "line2": "Gạch bỏ những việc không còn quan trọng.",
++    "line3": "Bớt đi những thứ thừa, đầu óc sáng lên."
++   },
++   "caption": "Bớt đi những thứ thừa, đầu óc sáng lên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-11"
++  },
++  {
++   "num": 208,
++   "series": 11,
++   "title": "Không có lý do gì để một câu nói làm hỏng cả ngày của bạn",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 54,
++   "date": "11/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 43,
++   "hook": "Khi nghe một lời chê, hãy hít một hơi rồi hỏi mình có phần nào đúng không.",
++   "script": "Khi nghe một lời chê, hãy hít một hơi rồi hỏi mình có phần nào đúng không. Nếu đúng, hãy sửa. Nếu không, hãy để nó trôi đi. Không có lý do gì để một câu nói làm hỏng cả ngày của bạn.",
++   "points": [
++    "1. Nếu đúng, hãy sửa.",
++    "2. Nếu không, hãy để nó trôi đi."
++   ],
++   "punchline": "Không có lý do gì để một câu nói làm hỏng cả ngày của bạn.",
++   "subs": {
++    "line1": "KHI NGHE MỘT LỜI CHÊ, HÃY HÍT MỘT HƠI RỒI HỎI MÌNH CÓ PHẦN NÀO ĐÚNG KHÔNG",
++    "line2": "Nếu đúng, hãy sửa.",
++    "line3": "Không có lý do gì để một câu nói làm hỏng cả ngày của bạn."
++   },
++   "caption": "Không có lý do gì để một câu nói làm hỏng cả ngày của bạn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-11"
++  },
++  {
++   "num": 209,
++   "series": 11,
++   "title": "Bắt đầu ngày bằng sự chậm rãi, cả ngày sẽ vững hơn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 55,
++   "date": "12/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 43,
++   "hook": "Hãy ăn sáng chậm một lần trong tuần này.",
++   "script": "Hãy ăn sáng chậm một lần trong tuần này. Ngồi xuống, không màn hình, nếm từng miếng. Cơ thể cảm nhận được sự chăm sóc dù chỉ qua một bữa ăn. Bắt đầu ngày bằng sự chậm rãi, cả ngày sẽ vững hơn.",
++   "points": [
++    "1. Ngồi xuống, không màn hình, nếm từng miếng.",
++    "2. Cơ thể cảm nhận được sự chăm sóc dù chỉ qua một bữa ăn."
++   ],
++   "punchline": "Bắt đầu ngày bằng sự chậm rãi, cả ngày sẽ vững hơn.",
++   "subs": {
++    "line1": "HÃY ĂN SÁNG CHẬM MỘT LẦN TRONG TUẦN NÀY",
++    "line2": "Ngồi xuống, không màn hình, nếm từng miếng.",
++    "line3": "Bắt đầu ngày bằng sự chậm rãi, cả ngày sẽ vững hơn."
++   },
++   "caption": "Bắt đầu ngày bằng sự chậm rãi, cả ngày sẽ vững hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-12"
++  },
++  {
++   "num": 210,
++   "series": 11,
++   "title": "Làm trước, sửa sau",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 55,
++   "date": "12/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 34,
++   "hook": "Đừng đợi hoàn hảo mới bắt đầu.",
++   "script": "Đừng đợi hoàn hảo mới bắt đầu. Bản đầu tiên luôn xấu, và điều đó hoàn toàn bình thường. Chỉ cần bắt đầu, bạn đã hơn người còn đang chờ. Làm trước, sửa sau.",
++   "points": [
++    "1. Bản đầu tiên luôn xấu, và điều đó hoàn toàn bình thường.",
++    "2. Chỉ cần bắt đầu, bạn đã hơn người còn đang chờ."
++   ],
++   "punchline": "Làm trước, sửa sau.",
++   "subs": {
++    "line1": "ĐỪNG ĐỢI HOÀN HẢO MỚI BẮT ĐẦU",
++    "line2": "Bản đầu tiên luôn xấu, và điều đó hoàn toàn bình thường.",
++    "line3": "Làm trước, sửa sau."
++   },
++   "caption": "Làm trước, sửa sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-12"
++  },
++  {
++   "num": 211,
++   "series": 11,
++   "title": "Lắng nghe, là lời cảm ơn lặng lẽ nhất",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 56,
++   "date": "13/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 41,
++   "hook": "Khi ai đó cần bạn lắng nghe, hãy cất điện thoại đi.",
++   "script": "Khi ai đó cần bạn lắng nghe, hãy cất điện thoại đi. Ánh mắt của bạn nói nhiều hơn lời khuyên. Người được nghe thật lòng sẽ thấy mình có giá trị. Lắng nghe, là lời cảm ơn lặng lẽ nhất.",
++   "points": [
++    "1. Ánh mắt của bạn nói nhiều hơn lời khuyên.",
++    "2. Người được nghe thật lòng sẽ thấy mình có giá trị."
++   ],
++   "punchline": "Lắng nghe, là lời cảm ơn lặng lẽ nhất.",
++   "subs": {
++    "line1": "KHI AI ĐÓ CẦN BẠN LẮNG NGHE, HÃY CẤT ĐIỆN THOẠI ĐI",
++    "line2": "Ánh mắt của bạn nói nhiều hơn lời khuyên.",
++    "line3": "Lắng nghe, là lời cảm ơn lặng lẽ nhất."
++   },
++   "caption": "Lắng nghe, là lời cảm ơn lặng lẽ nhất. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-13"
++  },
++  {
++   "num": 212,
++   "series": 11,
++   "title": "Biết ơn là cách ngắn nhất để thấy đủ đầy",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 56,
++   "date": "13/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 41,
++   "hook": "Hãy chọn một điều để biết ơn ngay lúc này.",
++   "script": "Hãy chọn một điều để biết ơn ngay lúc này. Có thể là mái nhà, ly nước hay một người bạn. Khi đếm điều mình có, lòng tự nhiên nhẹ hơn. Biết ơn là cách ngắn nhất để thấy đủ đầy.",
++   "points": [
++    "1. Có thể là mái nhà, ly nước hay một người bạn.",
++    "2. Khi đếm điều mình có, lòng tự nhiên nhẹ hơn."
++   ],
++   "punchline": "Biết ơn là cách ngắn nhất để thấy đủ đầy.",
++   "subs": {
++    "line1": "HÃY CHỌN MỘT ĐIỀU ĐỂ BIẾT ƠN NGAY LÚC NÀY",
++    "line2": "Có thể là mái nhà, ly nước hay một người bạn.",
++    "line3": "Biết ơn là cách ngắn nhất để thấy đủ đầy."
++   },
++   "caption": "Biết ơn là cách ngắn nhất để thấy đủ đầy. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-13"
++  },
++  {
++   "num": 213,
++   "series": 11,
++   "title": "Lời khó nói được nói khéo sẽ không làm ai tổn thương",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 57,
++   "date": "14/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 45,
++   "hook": "Khi phải nói điều khó, hãy chọn lúc cả hai đều bình tĩnh.",
++   "script": "Khi phải nói điều khó, hãy chọn lúc cả hai đều bình tĩnh. Bắt đầu bằng điều bạn trân trọng ở họ. Rồi nói rõ điều bạn cần, ngắn gọn và dịu dàng. Lời khó nói được nói khéo sẽ không làm ai tổn thương.",
++   "points": [
++    "1. Bắt đầu bằng điều bạn trân trọng ở họ.",
++    "2. Rồi nói rõ điều bạn cần, ngắn gọn và dịu dàng."
++   ],
++   "punchline": "Lời khó nói được nói khéo sẽ không làm ai tổn thương.",
++   "subs": {
++    "line1": "KHI PHẢI NÓI ĐIỀU KHÓ, HÃY CHỌN LÚC CẢ HAI ĐỀU BÌNH TĨNH",
++    "line2": "Bắt đầu bằng điều bạn trân trọng ở họ.",
++    "line3": "Lời khó nói được nói khéo sẽ không làm ai tổn thương."
++   },
++   "caption": "Lời khó nói được nói khéo sẽ không làm ai tổn thương. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-14"
++  },
++  {
++   "num": 214,
++   "series": 11,
++   "title": "Một ly nước đầy, một cái đầu tỉnh",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 57,
++   "date": "14/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 43,
++   "hook": "Hãy tự hỏi hôm nay mình đã uống đủ nước chưa.",
++   "script": "Hãy tự hỏi hôm nay mình đã uống đủ nước chưa. Cơ thể mệt thường chỉ vì thiếu những điều rất đơn giản. Chăm sóc nền tảng trước khi đòi hỏi bản thân nhiều hơn. Một ly nước đầy, một cái đầu tỉnh.",
++   "points": [
++    "1. Cơ thể mệt thường chỉ vì thiếu những điều rất đơn giản.",
++    "2. Chăm sóc nền tảng trước khi đòi hỏi bản thân nhiều hơn."
++   ],
++   "punchline": "Một ly nước đầy, một cái đầu tỉnh.",
++   "subs": {
++    "line1": "HÃY TỰ HỎI HÔM NAY MÌNH ĐÃ UỐNG ĐỦ NƯỚC CHƯA",
++    "line2": "Cơ thể mệt thường chỉ vì thiếu những điều rất đơn giản.",
++    "line3": "Một ly nước đầy, một cái đầu tỉnh."
++   },
++   "caption": "Một ly nước đầy, một cái đầu tỉnh. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-14"
++  },
++  {
++   "num": 215,
++   "series": 11,
++   "title": "Làm thật với mình, bạn sẽ gặp đúng người",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 58,
++   "date": "15/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 39,
++   "hook": "Đừng cố làm vừa lòng tất cả mọi người.",
++   "script": "Đừng cố làm vừa lòng tất cả mọi người. Điều đó chắc chắn sẽ làm bạn kiệt sức. Hãy sống đúng với điều mình quý, người hợp sẽ ở lại. Làm thật với mình, bạn sẽ gặp đúng người.",
++   "points": [
++    "1. Điều đó chắc chắn sẽ làm bạn kiệt sức.",
++    "2. Hãy sống đúng với điều mình quý, người hợp sẽ ở lại."
++   ],
++   "punchline": "Làm thật với mình, bạn sẽ gặp đúng người.",
++   "subs": {
++    "line1": "ĐỪNG CỐ LÀM VỪA LÒNG TẤT CẢ MỌI NGƯỜI",
++    "line2": "Điều đó chắc chắn sẽ làm bạn kiệt sức.",
++    "line3": "Làm thật với mình, bạn sẽ gặp đúng người."
++   },
++   "caption": "Làm thật với mình, bạn sẽ gặp đúng người. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-15"
++  },
++  {
++   "num": 216,
++   "series": 11,
++   "title": "Giữ lại buổi sáng cho riêng mình",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 58,
++   "date": "15/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 38,
++   "hook": "Hãy đặt điện thoại xa khỏi giường khi ngủ.",
++   "script": "Hãy đặt điện thoại xa khỏi giường khi ngủ. Để sáng dậy bạn tự thức, không phải bị thông báo gọi dậy. Mười phút đầu tiên của ngày thuộc về bạn. Giữ lại buổi sáng cho riêng mình.",
++   "points": [
++    "1. Để sáng dậy bạn tự thức, không phải bị thông báo gọi dậy.",
++    "2. Mười phút đầu tiên của ngày thuộc về bạn."
++   ],
++   "punchline": "Giữ lại buổi sáng cho riêng mình.",
++   "subs": {
++    "line1": "HÃY ĐẶT ĐIỆN THOẠI XA KHỎI GIƯỜNG KHI NGỦ",
++    "line2": "Để sáng dậy bạn tự thức, không phải bị thông báo gọi dậy.",
++    "line3": "Giữ lại buổi sáng cho riêng mình."
++   },
++   "caption": "Giữ lại buổi sáng cho riêng mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-15"
++  },
++  {
++   "num": 217,
++   "series": 11,
++   "title": "Sửa lỗi thật nhanh, lòng nhẹ thật sớm",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 59,
++   "date": "16/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 44,
++   "hook": "Khi làm sai, hãy sửa trước rồi mới kể lại.",
++   "script": "Khi làm sai, hãy sửa trước rồi mới kể lại. Hành động nhanh gọn làm người khác tin bạn hơn lời xin lỗi dài. Sai lầm được sửa tử tế còn khiến uy tín lớn thêm. Sửa lỗi thật nhanh, lòng nhẹ thật sớm.",
++   "points": [
++    "1. Hành động nhanh gọn làm người khác tin bạn hơn lời xin lỗi dài.",
++    "2. Sai lầm được sửa tử tế còn khiến uy tín lớn thêm."
++   ],
++   "punchline": "Sửa lỗi thật nhanh, lòng nhẹ thật sớm.",
++   "subs": {
++    "line1": "KHI LÀM SAI, HÃY SỬA TRƯỚC RỒI MỚI KỂ LẠI",
++    "line2": "Hành động nhanh gọn làm người khác tin bạn hơn lời xin lỗi dài.",
++    "line3": "Sửa lỗi thật nhanh, lòng nhẹ thật sớm."
++   },
++   "caption": "Sửa lỗi thật nhanh, lòng nhẹ thật sớm. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-16"
++  },
++  {
++   "num": 218,
++   "series": 11,
++   "title": "Năm phút yên tĩnh, bù lại cả ngày ồn ào",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 59,
++   "date": "16/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 36,
++   "hook": "Hãy dành năm phút mỗi chiều để ngồi một mình.",
++   "script": "Hãy dành năm phút mỗi chiều để ngồi một mình. Không đọc, không lướt, chỉ ngồi. Đầu óc cần khoảng lặng để tiêu hóa một ngày. Năm phút yên tĩnh, bù lại cả ngày ồn ào.",
++   "points": [
++    "1. Không đọc, không lướt, chỉ ngồi.",
++    "2. Đầu óc cần khoảng lặng để tiêu hóa một ngày."
++   ],
++   "punchline": "Năm phút yên tĩnh, bù lại cả ngày ồn ào.",
++   "subs": {
++    "line1": "HÃY DÀNH NĂM PHÚT MỖI CHIỀU ĐỂ NGỒI MỘT MÌNH",
++    "line2": "Không đọc, không lướt, chỉ ngồi.",
++    "line3": "Năm phút yên tĩnh, bù lại cả ngày ồn ào."
++   },
++   "caption": "Năm phút yên tĩnh, bù lại cả ngày ồn ào. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-16"
++  },
++  {
++   "num": 219,
++   "series": 11,
++   "title": "Tin vào quãng đường mình đã đi",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 60,
++   "date": "17/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 46,
++   "hook": "Đừng nhìn vào những gì bạn chưa có, hãy nhìn vào những gì bạn đã vượt qua.",
++   "script": "Đừng nhìn vào những gì bạn chưa có, hãy nhìn vào những gì bạn đã vượt qua. Nhìn lại quãng đường để thấy mình mạnh hơn mình nghĩ. Mỗi khó khăn đã qua là một viên gạch dưới chân. Tin vào quãng đường mình đã đi.",
++   "points": [
++    "1. Nhìn lại quãng đường để thấy mình mạnh hơn mình nghĩ.",
++    "2. Mỗi khó khăn đã qua là một viên gạch dưới chân."
++   ],
++   "punchline": "Tin vào quãng đường mình đã đi.",
++   "subs": {
++    "line1": "ĐỪNG NHÌN VÀO NHỮNG GÌ BẠN CHƯA CÓ, HÃY NHÌN VÀO NHỮNG GÌ BẠN ĐÃ VƯỢT QUA",
++    "line2": "Nhìn lại quãng đường để thấy mình mạnh hơn mình nghĩ.",
++    "line3": "Tin vào quãng đường mình đã đi."
++   },
++   "caption": "Tin vào quãng đường mình đã đi. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-17"
++  },
++  {
++   "num": 220,
++   "series": 11,
++   "title": "Có những ngày chỉ cần giữ nhịp thôi cũng là giỏi",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 60,
++   "date": "17/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 36,
++   "hook": "Khi mệt, hãy hạ một tiêu chuẩn thay vì bỏ cả việc.",
++   "script": "Khi mệt, hãy hạ một tiêu chuẩn thay vì bỏ cả việc. Làm vừa đủ còn hơn không làm. Hoàn thành tốt hơn hoàn hảo. Có những ngày chỉ cần giữ nhịp thôi cũng là giỏi.",
++   "points": [
++    "1. Làm vừa đủ còn hơn không làm.",
++    "2. Hoàn thành tốt hơn hoàn hảo."
++   ],
++   "punchline": "Có những ngày chỉ cần giữ nhịp thôi cũng là giỏi.",
++   "subs": {
++    "line1": "KHI MỆT, HÃY HẠ MỘT TIÊU CHUẨN THAY VÌ BỎ CẢ VIỆC",
++    "line2": "Làm vừa đủ còn hơn không làm.",
++    "line3": "Có những ngày chỉ cần giữ nhịp thôi cũng là giỏi."
++   },
++   "caption": "Có những ngày chỉ cần giữ nhịp thôi cũng là giỏi. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-17"
++  },
++  {
++   "num": 221,
++   "series": 11,
++   "title": "Lời tử tế luôn có cách nói ấm hơn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 61,
++   "date": "18/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 45,
++   "hook": "Hãy học cách nói cảm ơn thay cho xin lỗi khi có thể.",
++   "script": "Hãy học cách nói cảm ơn thay cho xin lỗi khi có thể. Cảm ơn bạn đã chờ tôi, thay vì xin lỗi vì tôi đến trễ. Câu nói đổi đi mà không khí đổi theo. Lời tử tế luôn có cách nói ấm hơn.",
++   "points": [
++    "1. Cảm ơn bạn đã chờ tôi, thay vì xin lỗi vì tôi đến trễ.",
++    "2. Câu nói đổi đi mà không khí đổi theo."
++   ],
++   "punchline": "Lời tử tế luôn có cách nói ấm hơn.",
++   "subs": {
++    "line1": "HÃY HỌC CÁCH NÓI CẢM ƠN THAY CHO XIN LỖI KHI CÓ THỂ",
++    "line2": "Cảm ơn bạn đã chờ tôi, thay vì xin lỗi vì tôi đến trễ.",
++    "line3": "Lời tử tế luôn có cách nói ấm hơn."
++   },
++   "caption": "Lời tử tế luôn có cách nói ấm hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-18"
++  },
++  {
++   "num": 222,
++   "series": 11,
++   "title": "Trả lời khi bạn sẵn sàng, đó không phải là thờ ơ",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 61,
++   "date": "18/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 43,
++   "hook": "Hãy nhớ rằng bạn không cần trả lời mọi tin nhắn ngay.",
++   "script": "Hãy nhớ rằng bạn không cần trả lời mọi tin nhắn ngay. Người thật sự quan trọng sẽ hiểu. Sự có mặt trọn vẹn quý hơn sự có mặt liên tục. Trả lời khi bạn sẵn sàng, đó không phải là thờ ơ.",
++   "points": [
++    "1. Người thật sự quan trọng sẽ hiểu.",
++    "2. Sự có mặt trọn vẹn quý hơn sự có mặt liên tục."
++   ],
++   "punchline": "Trả lời khi bạn sẵn sàng, đó không phải là thờ ơ.",
++   "subs": {
++    "line1": "HÃY NHỚ RẰNG BẠN KHÔNG CẦN TRẢ LỜI MỌI TIN NHẮN NGAY",
++    "line2": "Người thật sự quan trọng sẽ hiểu.",
++    "line3": "Trả lời khi bạn sẵn sàng, đó không phải là thờ ơ."
++   },
++   "caption": "Trả lời khi bạn sẵn sàng, đó không phải là thờ ơ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-18"
++  },
++  {
++   "num": 223,
++   "series": 11,
++   "title": "Lo trước không làm tương lai dễ hơn, chỉ làm hiện tại nặng hơn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 62,
++   "date": "19/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 43,
++   "hook": "Khi lo lắng về tương lai, hãy hỏi mình hôm nay có thể làm gì.",
++   "script": "Khi lo lắng về tương lai, hãy hỏi mình hôm nay có thể làm gì. Nếu có, hãy làm. Nếu không, hãy để nó ở đó đến khi cần. Lo trước không làm tương lai dễ hơn, chỉ làm hiện tại nặng hơn.",
++   "points": [
++    "1. Nếu có, hãy làm.",
++    "2. Nếu không, hãy để nó ở đó đến khi cần."
++   ],
++   "punchline": "Lo trước không làm tương lai dễ hơn, chỉ làm hiện tại nặng hơn.",
++   "subs": {
++    "line1": "KHI LO LẮNG VỀ TƯƠNG LAI, HÃY HỎI MÌNH HÔM NAY CÓ THỂ LÀM GÌ",
++    "line2": "Nếu có, hãy làm.",
++    "line3": "Lo trước không làm tương lai dễ hơn, chỉ làm hiện tại nặng hơn."
++   },
++   "caption": "Lo trước không làm tương lai dễ hơn, chỉ làm hiện tại nặng hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-19"
++  },
++  {
++   "num": 224,
++   "series": 11,
++   "title": "Sống chậm là nhìn kỹ điều mình đã quen",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 62,
++   "date": "19/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 41,
++   "hook": "Hãy đi một con đường quen thuộc và để ý một điều mới.",
++   "script": "Hãy đi một con đường quen thuộc và để ý một điều mới. Một cái cây, một mái nhà, một tiếng chim. Sự chú tâm biến ngày thường thành ngày đáng nhớ. Sống chậm là nhìn kỹ điều mình đã quen.",
++   "points": [
++    "1. Một cái cây, một mái nhà, một tiếng chim.",
++    "2. Sự chú tâm biến ngày thường thành ngày đáng nhớ."
++   ],
++   "punchline": "Sống chậm là nhìn kỹ điều mình đã quen.",
++   "subs": {
++    "line1": "HÃY ĐI MỘT CON ĐƯỜNG QUEN THUỘC VÀ ĐỂ Ý MỘT ĐIỀU MỚI",
++    "line2": "Một cái cây, một mái nhà, một tiếng chim.",
++    "line3": "Sống chậm là nhìn kỹ điều mình đã quen."
++   },
++   "caption": "Sống chậm là nhìn kỹ điều mình đã quen. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-19"
++  },
++  {
++   "num": 225,
++   "series": 11,
++   "title": "Chăm sóc mình không phải ích kỷ",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 63,
++   "date": "20/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 41,
++   "hook": "Hãy xin phép bản thân được dừng lại nghỉ khi cảm thấy cạn năng lượng.",
++   "script": "Hãy xin phép bản thân được dừng lại nghỉ khi cảm thấy cạn năng lượng. Cái ly rỗng không thể rót cho ai. Nạp lại mình là điều cần làm trước khi cho đi. Chăm sóc mình không phải ích kỷ.",
++   "points": [
++    "1. Cái ly rỗng không thể rót cho ai.",
++    "2. Nạp lại mình là điều cần làm trước khi cho đi."
++   ],
++   "punchline": "Chăm sóc mình không phải ích kỷ.",
++   "subs": {
++    "line1": "HÃY XIN PHÉP BẢN THÂN ĐƯỢC DỪNG LẠI NGHỈ KHI CẢM THẤY CẠN NĂNG LƯỢNG",
++    "line2": "Cái ly rỗng không thể rót cho ai.",
++    "line3": "Chăm sóc mình không phải ích kỷ."
++   },
++   "caption": "Chăm sóc mình không phải ích kỷ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-20"
++  },
++  {
++   "num": 226,
++   "series": 11,
++   "title": "Trung thực với giới hạn, đó là sức mạnh",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 63,
++   "date": "20/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 41,
++   "hook": "Đừng nói ra điều bạn không chắc là đúng.",
++   "script": "Đừng nói ra điều bạn không chắc là đúng. Hãy nói tôi sẽ tìm hiểu rồi trả lời bạn. Người dám nói chưa biết được tin nhiều hơn người luôn biết hết. Trung thực với giới hạn, đó là sức mạnh.",
++   "points": [
++    "1. Hãy nói tôi sẽ tìm hiểu rồi trả lời bạn.",
++    "2. Người dám nói chưa biết được tin nhiều hơn người luôn biết hết."
++   ],
++   "punchline": "Trung thực với giới hạn, đó là sức mạnh.",
++   "subs": {
++    "line1": "ĐỪNG NÓI RA ĐIỀU BẠN KHÔNG CHẮC LÀ ĐÚNG",
++    "line2": "Hãy nói tôi sẽ tìm hiểu rồi trả lời bạn.",
++    "line3": "Trung thực với giới hạn, đó là sức mạnh."
++   },
++   "caption": "Trung thực với giới hạn, đó là sức mạnh. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-20"
++  },
++  {
++   "num": 227,
++   "series": 11,
++   "title": "Một nụ cười nhỏ, một cuộc gọi dễ chịu hơn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 64,
++   "date": "21/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 40,
++   "hook": "Hãy mỉm cười trước khi nhấc máy trả lời cuộc gọi.",
++   "script": "Hãy mỉm cười trước khi nhấc máy trả lời cuộc gọi. Giọng nói mang theo cả nét mặt của bạn. Người đầu dây bên kia sẽ cảm nhận được ngay. Một nụ cười nhỏ, một cuộc gọi dễ chịu hơn.",
++   "points": [
++    "1. Giọng nói mang theo cả nét mặt của bạn.",
++    "2. Người đầu dây bên kia sẽ cảm nhận được ngay."
++   ],
++   "punchline": "Một nụ cười nhỏ, một cuộc gọi dễ chịu hơn.",
++   "subs": {
++    "line1": "HÃY MỈM CƯỜI TRƯỚC KHI NHẤC MÁY TRẢ LỜI CUỘC GỌI",
++    "line2": "Giọng nói mang theo cả nét mặt của bạn.",
++    "line3": "Một nụ cười nhỏ, một cuộc gọi dễ chịu hơn."
++   },
++   "caption": "Một nụ cười nhỏ, một cuộc gọi dễ chịu hơn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-21"
++  },
++  {
++   "num": 228,
++   "series": 11,
++   "title": "Đầu óc rối chỉ cần một tờ giấy trắng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 64,
++   "date": "21/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 40,
++   "hook": "Khi thấy mọi thứ rối, hãy lấy giấy bút viết ra mọi thứ trong đầu.",
++   "script": "Khi thấy mọi thứ rối, hãy lấy giấy bút viết ra mọi thứ trong đầu. Nhìn nó trên giấy, bạn sẽ thấy nó nhỏ hơn. Rồi chọn một việc làm trước. Đầu óc rối chỉ cần một tờ giấy trắng.",
++   "points": [
++    "1. Nhìn nó trên giấy, bạn sẽ thấy nó nhỏ hơn.",
++    "2. Rồi chọn một việc làm trước."
++   ],
++   "punchline": "Đầu óc rối chỉ cần một tờ giấy trắng.",
++   "subs": {
++    "line1": "KHI THẤY MỌI THỨ RỐI, HÃY LẤY GIẤY BÚT VIẾT RA MỌI THỨ TRONG ĐẦU",
++    "line2": "Nhìn nó trên giấy, bạn sẽ thấy nó nhỏ hơn.",
++    "line3": "Đầu óc rối chỉ cần một tờ giấy trắng."
++   },
++   "caption": "Đầu óc rối chỉ cần một tờ giấy trắng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-21"
++  },
++  {
++   "num": 229,
++   "series": 11,
++   "title": "Mỗi lần thử lại, bạn tiến thêm một chút",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 65,
++   "date": "22/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 40,
++   "hook": "Hãy cho phép mình làm chưa tốt ở những việc mới.",
++   "script": "Hãy cho phép mình làm chưa tốt ở những việc mới. Ai cũng từng vụng về lúc đầu. Sự kiên nhẫn với bản thân là bước đầu của mọi giỏi giang. Mỗi lần thử lại, bạn tiến thêm một chút.",
++   "points": [
++    "1. Ai cũng từng vụng về lúc đầu.",
++    "2. Sự kiên nhẫn với bản thân là bước đầu của mọi giỏi giang."
++   ],
++   "punchline": "Mỗi lần thử lại, bạn tiến thêm một chút.",
++   "subs": {
++    "line1": "HÃY CHO PHÉP MÌNH LÀM CHƯA TỐT Ở NHỮNG VIỆC MỚI",
++    "line2": "Ai cũng từng vụng về lúc đầu.",
++    "line3": "Mỗi lần thử lại, bạn tiến thêm một chút."
++   },
++   "caption": "Mỗi lần thử lại, bạn tiến thêm một chút. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-22"
++  },
++  {
++   "num": 230,
++   "series": 11,
++   "title": "Chốt lại bằng sự ấm áp",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 65,
++   "date": "22/02/2027",
++   "weekday": "Thứ Hai",
++   "words": 43,
++   "hook": "Hãy kết thúc cuộc trò chuyện bằng một lời tử tế, dù trước đó có căng thẳng.",
++   "script": "Hãy kết thúc cuộc trò chuyện bằng một lời tử tế, dù trước đó có căng thẳng. Lời cuối thường là lời người ta nhớ. Một câu dịu dàng có thể vá lại cả cuộc nói chuyện. Chốt lại bằng sự ấm áp.",
++   "points": [
++    "1. Lời cuối thường là lời người ta nhớ.",
++    "2. Một câu dịu dàng có thể vá lại cả cuộc nói chuyện."
++   ],
++   "punchline": "Chốt lại bằng sự ấm áp.",
++   "subs": {
++    "line1": "HÃY KẾT THÚC CUỘC TRÒ CHUYỆN BẰNG MỘT LỜI TỬ TẾ, DÙ TRƯỚC ĐÓ CÓ CĂNG THẲNG",
++    "line2": "Lời cuối thường là lời người ta nhớ.",
++    "line3": "Chốt lại bằng sự ấm áp."
++   },
++   "caption": "Chốt lại bằng sự ấm áp. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-22"
++  },
++  {
++   "num": 231,
++   "series": 11,
++   "title": "Yêu thương là những việc nhỏ làm đều đặn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 66,
++   "date": "23/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 41,
++   "hook": "Hôm nay hãy làm một việc mà người trong gia đình sẽ ngạc nhiên.",
++   "script": "Hôm nay hãy làm một việc mà người trong gia đình sẽ ngạc nhiên. Một bữa ăn, một lời cảm ơn, một cái ôm. Những điều nhỏ giữ gia đình gần nhau. Yêu thương là những việc nhỏ làm đều đặn.",
++   "points": [
++    "1. Một bữa ăn, một lời cảm ơn, một cái ôm.",
++    "2. Những điều nhỏ giữ gia đình gần nhau."
++   ],
++   "punchline": "Yêu thương là những việc nhỏ làm đều đặn.",
++   "subs": {
++    "line1": "HÔM NAY HÃY LÀM MỘT VIỆC MÀ NGƯỜI TRONG GIA ĐÌNH SẼ NGẠC NHIÊN",
++    "line2": "Một bữa ăn, một lời cảm ơn, một cái ôm.",
++    "line3": "Yêu thương là những việc nhỏ làm đều đặn."
++   },
++   "caption": "Yêu thương là những việc nhỏ làm đều đặn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-23"
++  },
++  {
++   "num": 232,
++   "series": 11,
++   "title": "Đừng so mình với những điều chọn lọc",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 66,
++   "date": "23/02/2027",
++   "weekday": "Thứ Ba",
++   "words": 40,
++   "hook": "Khi cảm giác bị so sánh, hãy tắt màn hình đi.",
++   "script": "Khi cảm giác bị so sánh, hãy tắt màn hình đi. Người ta chỉ đăng những khoảnh khắc đẹp nhất của họ. Còn bạn đang so với cả cuộc đời của mình. Đừng so mình với những điều chọn lọc.",
++   "points": [
++    "1. Người ta chỉ đăng những khoảnh khắc đẹp nhất của họ.",
++    "2. Còn bạn đang so với cả cuộc đời của mình."
++   ],
++   "punchline": "Đừng so mình với những điều chọn lọc.",
++   "subs": {
++    "line1": "KHI CẢM GIÁC BỊ SO SÁNH, HÃY TẮT MÀN HÌNH ĐI",
++    "line2": "Người ta chỉ đăng những khoảnh khắc đẹp nhất của họ.",
++    "line3": "Đừng so mình với những điều chọn lọc."
++   },
++   "caption": "Đừng so mình với những điều chọn lọc. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-23"
++  },
++  {
++   "num": 233,
++   "series": 11,
++   "title": "Làm có nhịp, nghỉ có chủ đích",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 67,
++   "date": "24/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 39,
++   "hook": "Hãy làm việc theo từng khối ba mươi phút rồi nghỉ năm phút.",
++   "script": "Hãy làm việc theo từng khối ba mươi phút rồi nghỉ năm phút. Đầu óc tập trung được lâu hơn khi biết sắp được nghỉ. Nhịp đều đặn làm nên hiệu quả. Làm có nhịp, nghỉ có chủ đích.",
++   "points": [
++    "1. Đầu óc tập trung được lâu hơn khi biết sắp được nghỉ.",
++    "2. Nhịp đều đặn làm nên hiệu quả."
++   ],
++   "punchline": "Làm có nhịp, nghỉ có chủ đích.",
++   "subs": {
++    "line1": "HÃY LÀM VIỆC THEO TỪNG KHỐI BA MƯƠI PHÚT RỒI NGHỈ NĂM PHÚT",
++    "line2": "Đầu óc tập trung được lâu hơn khi biết sắp được nghỉ.",
++    "line3": "Làm có nhịp, nghỉ có chủ đích."
++   },
++   "caption": "Làm có nhịp, nghỉ có chủ đích. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-24"
++  },
++  {
++   "num": 234,
++   "series": 11,
++   "title": "Chỉ cần giữ mình vững là đủ",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 67,
++   "date": "24/02/2027",
++   "weekday": "Thứ Tư",
++   "words": 36,
++   "hook": "Khi ai đó nổi nóng, hãy hạ giọng của mình xuống.",
++   "script": "Khi ai đó nổi nóng, hãy hạ giọng của mình xuống. Giọng thấp và chậm làm người kia bình tĩnh theo. Bạn không cần thắng cơn giận của họ. Chỉ cần giữ mình vững là đủ.",
++   "points": [
++    "1. Giọng thấp và chậm làm người kia bình tĩnh theo.",
++    "2. Bạn không cần thắng cơn giận của họ."
++   ],
++   "punchline": "Chỉ cần giữ mình vững là đủ.",
++   "subs": {
++    "line1": "KHI AI ĐÓ NỔI NÓNG, HÃY HẠ GIỌNG CỦA MÌNH XUỐNG",
++    "line2": "Giọng thấp và chậm làm người kia bình tĩnh theo.",
++    "line3": "Chỉ cần giữ mình vững là đủ."
++   },
++   "caption": "Chỉ cần giữ mình vững là đủ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-24"
++  },
++  {
++   "num": 235,
++   "series": 11,
++   "title": "Cho đi điều mình học được",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 68,
++   "date": "25/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 44,
++   "hook": "Hãy nói với một người trẻ hơn điều bạn ước mình biết sớm hơn.",
++   "script": "Hãy nói với một người trẻ hơn điều bạn ước mình biết sớm hơn. Kinh nghiệm chỉ có giá trị khi được chia sẻ. Một lời khuyên đúng lúc có thể tiết kiệm cho người khác nhiều năm. Cho đi điều mình học được.",
++   "points": [
++    "1. Kinh nghiệm chỉ có giá trị khi được chia sẻ.",
++    "2. Một lời khuyên đúng lúc có thể tiết kiệm cho người khác nhiều năm."
++   ],
++   "punchline": "Cho đi điều mình học được.",
++   "subs": {
++    "line1": "HÃY NÓI VỚI MỘT NGƯỜI TRẺ HƠN ĐIỀU BẠN ƯỚC MÌNH BIẾT SỚM HƠN",
++    "line2": "Kinh nghiệm chỉ có giá trị khi được chia sẻ.",
++    "line3": "Cho đi điều mình học được."
++   },
++   "caption": "Cho đi điều mình học được. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-25"
++  },
++  {
++   "num": 236,
++   "series": 11,
++   "title": "Giữ cái nhìn công bằng với chính ngày của mình",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 68,
++   "date": "25/02/2027",
++   "weekday": "Thứ Năm",
++   "words": 37,
++   "hook": "Đừng đánh giá cả ngày chỉ qua một khoảnh khắc tệ.",
++   "script": "Đừng đánh giá cả ngày chỉ qua một khoảnh khắc tệ. Hãy nhìn lại những điều đã ổn. Một chuyện xấu không xóa được những điều tốt. Giữ cái nhìn công bằng với chính ngày của mình.",
++   "points": [
++    "1. Hãy nhìn lại những điều đã ổn.",
++    "2. Một chuyện xấu không xóa được những điều tốt."
++   ],
++   "punchline": "Giữ cái nhìn công bằng với chính ngày của mình.",
++   "subs": {
++    "line1": "ĐỪNG ĐÁNH GIÁ CẢ NGÀY CHỈ QUA MỘT KHOẢNH KHẮC TỆ",
++    "line2": "Hãy nhìn lại những điều đã ổn.",
++    "line3": "Giữ cái nhìn công bằng với chính ngày của mình."
++   },
++   "caption": "Giữ cái nhìn công bằng với chính ngày của mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-25"
++  },
++  {
++   "num": 237,
++   "series": 11,
++   "title": "Có những buổi tối chỉ cần được trống",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 69,
++   "date": "26/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 38,
++   "hook": "Hãy dành một buổi tối không lên kế hoạch gì cả.",
++   "script": "Hãy dành một buổi tối không lên kế hoạch gì cả. Để mình tự quyết định làm gì vào phút cuối. Sự tự do nhỏ này giúp đầu óc thở. Có những buổi tối chỉ cần được trống.",
++   "points": [
++    "1. Để mình tự quyết định làm gì vào phút cuối.",
++    "2. Sự tự do nhỏ này giúp đầu óc thở."
++   ],
++   "punchline": "Có những buổi tối chỉ cần được trống.",
++   "subs": {
++    "line1": "HÃY DÀNH MỘT BUỔI TỐI KHÔNG LÊN KẾ HOẠCH GÌ CẢ",
++    "line2": "Để mình tự quyết định làm gì vào phút cuối.",
++    "line3": "Có những buổi tối chỉ cần được trống."
++   },
++   "caption": "Có những buổi tối chỉ cần được trống. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-26"
++  },
++  {
++   "num": 238,
++   "series": 11,
++   "title": "Nói đủ, không nói thừa",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 69,
++   "date": "26/02/2027",
++   "weekday": "Thứ Sáu",
++   "words": 36,
++   "hook": "Khi cảm thấy bị hiểu lầm, đừng vội giải thích dài.",
++   "script": "Khi cảm thấy bị hiểu lầm, đừng vội giải thích dài. Hãy nói một câu ngắn và rõ. Người muốn hiểu sẽ hiểu, người không muốn thì dài mấy cũng vậy. Nói đủ, không nói thừa.",
++   "points": [
++    "1. Hãy nói một câu ngắn và rõ.",
++    "2. Người muốn hiểu sẽ hiểu, người không muốn thì dài mấy cũng vậy."
++   ],
++   "punchline": "Nói đủ, không nói thừa.",
++   "subs": {
++    "line1": "KHI CẢM THẤY BỊ HIỂU LẦM, ĐỪNG VỘI GIẢI THÍCH DÀI",
++    "line2": "Hãy nói một câu ngắn và rõ.",
++    "line3": "Nói đủ, không nói thừa."
++   },
++   "caption": "Nói đủ, không nói thừa. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-26"
++  },
++  {
++   "num": 239,
++   "series": 11,
++   "title": "Chăm một cây nhỏ, cũng là chăm chính mình",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 70,
++   "date": "27/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 43,
++   "hook": "Hãy mua một bông hoa hay lá cây nhỏ đặt trên bàn làm việc.",
++   "script": "Hãy mua một bông hoa hay lá cây nhỏ đặt trên bàn làm việc. Một chút xanh làm mắt nhẹ và lòng dịu. Những vật nhỏ nhắc ta chăm sóc sự sống quanh mình. Chăm một cây nhỏ, cũng là chăm chính mình.",
++   "points": [
++    "1. Một chút xanh làm mắt nhẹ và lòng dịu.",
++    "2. Những vật nhỏ nhắc ta chăm sóc sự sống quanh mình."
++   ],
++   "punchline": "Chăm một cây nhỏ, cũng là chăm chính mình.",
++   "subs": {
++    "line1": "HÃY MUA MỘT BÔNG HOA HAY LÁ CÂY NHỎ ĐẶT TRÊN BÀN LÀM VIỆC",
++    "line2": "Một chút xanh làm mắt nhẹ và lòng dịu.",
++    "line3": "Chăm một cây nhỏ, cũng là chăm chính mình."
++   },
++   "caption": "Chăm một cây nhỏ, cũng là chăm chính mình. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-27"
++  },
++  {
++   "num": 240,
++   "series": 11,
++   "title": "Ngã rồi thì đứng dậy, mang theo bài học",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 70,
++   "date": "27/02/2027",
++   "weekday": "Thứ Bảy",
++   "words": 41,
++   "hook": "Khi gặp thất bại, hãy cho mình đúng một ngày để buồn.",
++   "script": "Khi gặp thất bại, hãy cho mình đúng một ngày để buồn. Sang ngày hôm sau, hãy hỏi mình học được gì. Buồn có giới hạn thì không biến thành chìm đắm. Ngã rồi thì đứng dậy, mang theo bài học.",
++   "points": [
++    "1. Sang ngày hôm sau, hãy hỏi mình học được gì.",
++    "2. Buồn có giới hạn thì không biến thành chìm đắm."
++   ],
++   "punchline": "Ngã rồi thì đứng dậy, mang theo bài học.",
++   "subs": {
++    "line1": "KHI GẶP THẤT BẠI, HÃY CHO MÌNH ĐÚNG MỘT NGÀY ĐỂ BUỒN",
++    "line2": "Sang ngày hôm sau, hãy hỏi mình học được gì.",
++    "line3": "Ngã rồi thì đứng dậy, mang theo bài học."
++   },
++   "caption": "Ngã rồi thì đứng dậy, mang theo bài học. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-27"
++  },
++  {
++   "num": 241,
++   "series": 11,
++   "title": "Một phút biết ơn, cả bữa ăn ấm áp",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 71,
++   "date": "28/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 42,
++   "hook": "Hãy ngưng một phút trước mỗi bữa ăn để biết ơn.",
++   "script": "Hãy ngưng một phút trước mỗi bữa ăn để biết ơn. Cảm ơn người nấu, người trồng, và chính cơ thể sắp được nuôi. Bữa ăn có sự biết ơn ngon hơn hẳn. Một phút biết ơn, cả bữa ăn ấm áp.",
++   "points": [
++    "1. Cảm ơn người nấu, người trồng, và chính cơ thể sắp được nuôi.",
++    "2. Bữa ăn có sự biết ơn ngon hơn hẳn."
++   ],
++   "punchline": "Một phút biết ơn, cả bữa ăn ấm áp.",
++   "subs": {
++    "line1": "HÃY NGƯNG MỘT PHÚT TRƯỚC MỖI BỮA ĂN ĐỂ BIẾT ƠN",
++    "line2": "Cảm ơn người nấu, người trồng, và chính cơ thể sắp được nuôi.",
++    "line3": "Một phút biết ơn, cả bữa ăn ấm áp."
++   },
++   "caption": "Một phút biết ơn, cả bữa ăn ấm áp. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-28"
++  },
++  {
++   "num": 242,
++   "series": 11,
++   "title": "Khoảng trống không phải lãng phí, đó là chỗ để thở",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 71,
++   "date": "28/02/2027",
++   "weekday": "Chủ nhật",
++   "words": 42,
++   "hook": "Đừng sợ khoảng trống giữa hai công việc.",
++   "script": "Đừng sợ khoảng trống giữa hai công việc. Đó là lúc đầu óc nảy ra ý hay nhất. Hãy để mình nhìn ra xa một chút thay vì lướt điện thoại. Khoảng trống không phải lãng phí, đó là chỗ để thở.",
++   "points": [
++    "1. Đó là lúc đầu óc nảy ra ý hay nhất.",
++    "2. Hãy để mình nhìn ra xa một chút thay vì lướt điện thoại."
++   ],
++   "punchline": "Khoảng trống không phải lãng phí, đó là chỗ để thở.",
++   "subs": {
++    "line1": "ĐỪNG SỢ KHOẢNG TRỐNG GIỮA HAI CÔNG VIỆC",
++    "line2": "Đó là lúc đầu óc nảy ra ý hay nhất.",
++    "line3": "Khoảng trống không phải lãng phí, đó là chỗ để thở."
++   },
++   "caption": "Khoảng trống không phải lãng phí, đó là chỗ để thở. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-02-28"
++  },
++  {
++   "num": 243,
++   "series": 11,
++   "title": "Nói rõ điều cần, đừng để người ta đoán",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 72,
++   "date": "01/03/2027",
++   "weekday": "Thứ Hai",
++   "words": 45,
++   "hook": "Khi cần nhờ ai giúp, hãy nói rõ bạn cần gì và trong bao lâu.",
++   "script": "Khi cần nhờ ai giúp, hãy nói rõ bạn cần gì và trong bao lâu. Người ta thích giúp khi biết rõ mình giúp được gì. Nhờ vả khéo léo làm mối quan hệ thêm gần. Nói rõ điều cần, đừng để người ta đoán.",
++   "points": [
++    "1. Người ta thích giúp khi biết rõ mình giúp được gì.",
++    "2. Nhờ vả khéo léo làm mối quan hệ thêm gần."
++   ],
++   "punchline": "Nói rõ điều cần, đừng để người ta đoán.",
++   "subs": {
++    "line1": "KHI CẦN NHỜ AI GIÚP, HÃY NÓI RÕ BẠN CẦN GÌ VÀ TRONG BAO LÂU",
++    "line2": "Người ta thích giúp khi biết rõ mình giúp được gì.",
++    "line3": "Nói rõ điều cần, đừng để người ta đoán."
++   },
++   "caption": "Nói rõ điều cần, đừng để người ta đoán. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-01"
++  },
++  {
++   "num": 244,
++   "series": 11,
++   "title": "Thoải mái với mình là bước đầu của tự tin",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 72,
++   "date": "01/03/2027",
++   "weekday": "Thứ Hai",
++   "words": 44,
++   "hook": "Hãy mặc một bộ đồ khiến bạn thấy thoải mái và tự tin.",
++   "script": "Hãy mặc một bộ đồ khiến bạn thấy thoải mái và tự tin. Bên ngoài có ảnh hưởng đến bên trong nhiều hơn ta nghĩ. Không cần đắt tiền, chỉ cần hợp với bạn. Thoải mái với mình là bước đầu của tự tin.",
++   "points": [
++    "1. Bên ngoài có ảnh hưởng đến bên trong nhiều hơn ta nghĩ.",
++    "2. Không cần đắt tiền, chỉ cần hợp với bạn."
++   ],
++   "punchline": "Thoải mái với mình là bước đầu của tự tin.",
++   "subs": {
++    "line1": "HÃY MẶC MỘT BỘ ĐỒ KHIẾN BẠN THẤY THOẢI MÁI VÀ TỰ TIN",
++    "line2": "Bên ngoài có ảnh hưởng đến bên trong nhiều hơn ta nghĩ.",
++    "line3": "Thoải mái với mình là bước đầu của tự tin."
++   },
++   "caption": "Thoải mái với mình là bước đầu của tự tin. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-01"
++  },
++  {
++   "num": 245,
++   "series": 11,
++   "title": "Hãy để cảm xúc qua đi rồi hãy chọn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 73,
++   "date": "02/03/2027",
++   "weekday": "Thứ Ba",
++   "words": 45,
++   "hook": "Hãy ghi nhớ rằng cảm xúc nào rồi cũng đi qua.",
++   "script": "Hãy ghi nhớ rằng cảm xúc nào rồi cũng đi qua. Cơn giận, nỗi buồn, cả niềm vui đều không ở lại mãi. Người biết điều này sẽ không quyết định lớn lúc đang xúc động. Hãy để cảm xúc qua đi rồi hãy chọn.",
++   "points": [
++    "1. Cơn giận, nỗi buồn, cả niềm vui đều không ở lại mãi.",
++    "2. Người biết điều này sẽ không quyết định lớn lúc đang xúc động."
++   ],
++   "punchline": "Hãy để cảm xúc qua đi rồi hãy chọn.",
++   "subs": {
++    "line1": "HÃY GHI NHỚ RẰNG CẢM XÚC NÀO RỒI CŨNG ĐI QUA",
++    "line2": "Cơn giận, nỗi buồn, cả niềm vui đều không ở lại mãi.",
++    "line3": "Hãy để cảm xúc qua đi rồi hãy chọn."
++   },
++   "caption": "Hãy để cảm xúc qua đi rồi hãy chọn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-02"
++  },
++  {
++   "num": 246,
++   "series": 11,
++   "title": "Làm hai phút đầu, phần còn lại tự đến",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 73,
++   "date": "02/03/2027",
++   "weekday": "Thứ Ba",
++   "words": 37,
++   "hook": "Khi bạn thấy mình hay trì hoãn, hãy cắt việc thành bước nhỏ nhất.",
++   "script": "Khi bạn thấy mình hay trì hoãn, hãy cắt việc thành bước nhỏ nhất. Bước đầu tiên chỉ cần hai phút. Phần khó nhất luôn là bắt đầu. Làm hai phút đầu, phần còn lại tự đến.",
++   "points": [
++    "1. Bước đầu tiên chỉ cần hai phút.",
++    "2. Phần khó nhất luôn là bắt đầu."
++   ],
++   "punchline": "Làm hai phút đầu, phần còn lại tự đến.",
++   "subs": {
++    "line1": "KHI BẠN THẤY MÌNH HAY TRÌ HOÃN, HÃY CẮT VIỆC THÀNH BƯỚC NHỎ NHẤT",
++    "line2": "Bước đầu tiên chỉ cần hai phút.",
++    "line3": "Làm hai phút đầu, phần còn lại tự đến."
++   },
++   "caption": "Làm hai phút đầu, phần còn lại tự đến. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-02"
++  },
++  {
++   "num": 247,
++   "series": 11,
++   "title": "Hào phóng với lời khen, bạn giàu lên",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 74,
++   "date": "03/03/2027",
++   "weekday": "Thứ Tư",
++   "words": 42,
++   "hook": "Hãy học cách khen người khác trước mặt mọi người.",
++   "script": "Hãy học cách khen người khác trước mặt mọi người. Lời khen công khai nâng người đó lên và làm cả nhóm ấm lại. Bạn không mất gì khi khen một người xứng đáng. Hào phóng với lời khen, bạn giàu lên.",
++   "points": [
++    "1. Lời khen công khai nâng người đó lên và làm cả nhóm ấm lại.",
++    "2. Bạn không mất gì khi khen một người xứng đáng."
++   ],
++   "punchline": "Hào phóng với lời khen, bạn giàu lên.",
++   "subs": {
++    "line1": "HÃY HỌC CÁCH KHEN NGƯỜI KHÁC TRƯỚC MẶT MỌI NGƯỜI",
++    "line2": "Lời khen công khai nâng người đó lên và làm cả nhóm ấm lại.",
++    "line3": "Hào phóng với lời khen, bạn giàu lên."
++   },
++   "caption": "Hào phóng với lời khen, bạn giàu lên. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-03"
++  },
++  {
++   "num": 248,
++   "series": 11,
++   "title": "Ít mà xong, vui hơn nhiều mà dở",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 74,
++   "date": "03/03/2027",
++   "weekday": "Thứ Tư",
++   "words": 35,
++   "hook": "Đừng đặt mục tiêu quá lớn cho một ngày.",
++   "script": "Đừng đặt mục tiêu quá lớn cho một ngày. Ba việc làm xong thì cả ngày thấy nhẹ. Mười việc làm dở thì cả ngày thấy nặng. Ít mà xong, vui hơn nhiều mà dở.",
++   "points": [
++    "1. Ba việc làm xong thì cả ngày thấy nhẹ.",
++    "2. Mười việc làm dở thì cả ngày thấy nặng."
++   ],
++   "punchline": "Ít mà xong, vui hơn nhiều mà dở.",
++   "subs": {
++    "line1": "ĐỪNG ĐẶT MỤC TIÊU QUÁ LỚN CHO MỘT NGÀY",
++    "line2": "Ba việc làm xong thì cả ngày thấy nhẹ.",
++    "line3": "Ít mà xong, vui hơn nhiều mà dở."
++   },
++   "caption": "Ít mà xong, vui hơn nhiều mà dở. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-03"
++  },
++  {
++   "num": 249,
++   "series": 11,
++   "title": "Chọn kỹ điều mình nhìn, vì điều ta nhìn sẽ thành điều ta nghĩ",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 75,
++   "date": "04/03/2027",
++   "weekday": "Thứ Năm",
++   "words": 44,
++   "hook": "Hãy dọn bớt thông tin vào đầu mình mỗi tuần.",
++   "script": "Hãy dọn bớt thông tin vào đầu mình mỗi tuần. Hủy theo dõi những nguồn làm bạn thấy lo và mệt. Đầu óc cũng cần được ăn uống lành mạnh. Chọn kỹ điều mình nhìn, vì điều ta nhìn sẽ thành điều ta nghĩ.",
++   "points": [
++    "1. Hủy theo dõi những nguồn làm bạn thấy lo và mệt.",
++    "2. Đầu óc cũng cần được ăn uống lành mạnh."
++   ],
++   "punchline": "Chọn kỹ điều mình nhìn, vì điều ta nhìn sẽ thành điều ta nghĩ.",
++   "subs": {
++    "line1": "HÃY DỌN BỚT THÔNG TIN VÀO ĐẦU MÌNH MỖI TUẦN",
++    "line2": "Hủy theo dõi những nguồn làm bạn thấy lo và mệt.",
++    "line3": "Chọn kỹ điều mình nhìn, vì điều ta nhìn sẽ thành điều ta nghĩ."
++   },
++   "caption": "Chọn kỹ điều mình nhìn, vì điều ta nhìn sẽ thành điều ta nghĩ. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-04"
++  },
++  {
++   "num": 250,
++   "series": 11,
++   "title": "Biết rút lui đúng lúc là một kỹ năng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 75,
++   "date": "04/03/2027",
++   "weekday": "Thứ Năm",
++   "words": 45,
++   "hook": "Khi mệt vì người khác, hãy nhớ bạn có quyền rời đi một lúc.",
++   "script": "Khi mệt vì người khác, hãy nhớ bạn có quyền rời đi một lúc. Không cần lý do lớn, chỉ cần nói tôi ra ngoài một chút. Quay lại sau mười phút, bạn sẽ ổn hơn. Biết rút lui đúng lúc là một kỹ năng.",
++   "points": [
++    "1. Không cần lý do lớn, chỉ cần nói tôi ra ngoài một chút.",
++    "2. Quay lại sau mười phút, bạn sẽ ổn hơn."
++   ],
++   "punchline": "Biết rút lui đúng lúc là một kỹ năng.",
++   "subs": {
++    "line1": "KHI MỆT VÌ NGƯỜI KHÁC, HÃY NHỚ BẠN CÓ QUYỀN RỜI ĐI MỘT LÚC",
++    "line2": "Không cần lý do lớn, chỉ cần nói tôi ra ngoài một chút.",
++    "line3": "Biết rút lui đúng lúc là một kỹ năng."
++   },
++   "caption": "Biết rút lui đúng lúc là một kỹ năng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-04"
++  },
++  {
++   "num": 251,
++   "series": 11,
++   "title": "Hiểu cảm xúc trước, giải quyết vấn đề sau",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 76,
++   "date": "05/03/2027",
++   "weekday": "Thứ Sáu",
++   "words": 39,
++   "hook": "Hãy tập nói một câu đồng cảm trước khi đưa ra lời khuyên.",
++   "script": "Hãy tập nói một câu đồng cảm trước khi đưa ra lời khuyên. Nghe có vẻ bạn đã vất vả nhiều. Câu ấy mở cửa trái tim người đối diện. Hiểu cảm xúc trước, giải quyết vấn đề sau.",
++   "points": [
++    "1. Nghe có vẻ bạn đã vất vả nhiều.",
++    "2. Câu ấy mở cửa trái tim người đối diện."
++   ],
++   "punchline": "Hiểu cảm xúc trước, giải quyết vấn đề sau.",
++   "subs": {
++    "line1": "HÃY TẬP NÓI MỘT CÂU ĐỒNG CẢM TRƯỚC KHI ĐƯA RA LỜI KHUYÊN",
++    "line2": "Nghe có vẻ bạn đã vất vả nhiều.",
++    "line3": "Hiểu cảm xúc trước, giải quyết vấn đề sau."
++   },
++   "caption": "Hiểu cảm xúc trước, giải quyết vấn đề sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-05"
++  },
++  {
++   "num": 252,
++   "series": 11,
++   "title": "Cho đầu óc chút yên tĩnh, ý hay sẽ tự đến",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 76,
++   "date": "05/03/2027",
++   "weekday": "Thứ Sáu",
++   "words": 37,
++   "hook": "Khi thấy chán, đừng vội tìm thứ gì kích thích.",
++   "script": "Khi thấy chán, đừng vội tìm thứ gì kích thích. Hãy ngồi với cảm giác đó một lúc. Sự chán thường là cửa của sáng tạo. Cho đầu óc chút yên tĩnh, ý hay sẽ tự đến.",
++   "points": [
++    "1. Hãy ngồi với cảm giác đó một lúc.",
++    "2. Sự chán thường là cửa của sáng tạo."
++   ],
++   "punchline": "Cho đầu óc chút yên tĩnh, ý hay sẽ tự đến.",
++   "subs": {
++    "line1": "KHI THẤY CHÁN, ĐỪNG VỘI TÌM THỨ GÌ KÍCH THÍCH",
++    "line2": "Hãy ngồi với cảm giác đó một lúc.",
++    "line3": "Cho đầu óc chút yên tĩnh, ý hay sẽ tự đến."
++   },
++   "caption": "Cho đầu óc chút yên tĩnh, ý hay sẽ tự đến. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-05"
++  },
++  {
++   "num": 253,
++   "series": 11,
++   "title": "Một lá thư nhỏ, một tình cảm lớn",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 77,
++   "date": "06/03/2027",
++   "weekday": "Thứ Bảy",
++   "words": 37,
++   "hook": "Hãy viết một lá thư tay ngắn cho người bạn quý.",
++   "script": "Hãy viết một lá thư tay ngắn cho người bạn quý. Chữ viết tay mang hơi ấm mà tin nhắn không có. Người nhận sẽ giữ nó rất lâu. Một lá thư nhỏ, một tình cảm lớn.",
++   "points": [
++    "1. Chữ viết tay mang hơi ấm mà tin nhắn không có.",
++    "2. Người nhận sẽ giữ nó rất lâu."
++   ],
++   "punchline": "Một lá thư nhỏ, một tình cảm lớn.",
++   "subs": {
++    "line1": "HÃY VIẾT MỘT LÁ THƯ TAY NGẮN CHO NGƯỜI BẠN QUÝ",
++    "line2": "Chữ viết tay mang hơi ấm mà tin nhắn không có.",
++    "line3": "Một lá thư nhỏ, một tình cảm lớn."
++   },
++   "caption": "Một lá thư nhỏ, một tình cảm lớn. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-06"
++  },
++  {
++   "num": 254,
++   "series": 11,
++   "title": "Một phút bình tĩnh, tránh một đời hối tiếc",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 77,
++   "date": "06/03/2027",
++   "weekday": "Thứ Bảy",
++   "words": 44,
++   "hook": "Khi bạn thấy mình nóng nảy với con cái hay người thân, hãy bước ra ngoài một phút.",
++   "script": "Khi bạn thấy mình nóng nảy với con cái hay người thân, hãy bước ra ngoài một phút. Hít thở, rồi quay lại. Người thân xứng đáng nhận phiên bản bình tĩnh nhất của bạn. Một phút bình tĩnh, tránh một đời hối tiếc.",
++   "points": [
++    "1. Hít thở, rồi quay lại.",
++    "2. Người thân xứng đáng nhận phiên bản bình tĩnh nhất của bạn."
++   ],
++   "punchline": "Một phút bình tĩnh, tránh một đời hối tiếc.",
++   "subs": {
++    "line1": "KHI BẠN THẤY MÌNH NÓNG NẢY VỚI CON CÁI HAY NGƯỜI THÂN, HÃY BƯỚC RA NGOÀI MỘT PHÚT",
++    "line2": "Hít thở, rồi quay lại.",
++    "line3": "Một phút bình tĩnh, tránh một đời hối tiếc."
++   },
++   "caption": "Một phút bình tĩnh, tránh một đời hối tiếc. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-06"
++  },
++  {
++   "num": 255,
++   "series": 11,
++   "title": "Thay đổi nhỏ, đều đặn, bền lâu",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 78,
++   "date": "07/03/2027",
++   "weekday": "Chủ nhật",
++   "words": 41,
++   "hook": "Hãy tin rằng bạn có thể thay đổi, dù chậm.",
++   "script": "Hãy tin rằng bạn có thể thay đổi, dù chậm. Mỗi ngày làm tốt hơn một chút, sau một năm là cả đoạn đường dài. Người bền bỉ luôn đi xa hơn người nhanh. Thay đổi nhỏ, đều đặn, bền lâu.",
++   "points": [
++    "1. Mỗi ngày làm tốt hơn một chút, sau một năm là cả đoạn đường dài.",
++    "2. Người bền bỉ luôn đi xa hơn người nhanh."
++   ],
++   "punchline": "Thay đổi nhỏ, đều đặn, bền lâu.",
++   "subs": {
++    "line1": "HÃY TIN RẰNG BẠN CÓ THỂ THAY ĐỔI, DÙ CHẬM",
++    "line2": "Mỗi ngày làm tốt hơn một chút, sau một năm là cả đoạn đường dài.",
++    "line3": "Thay đổi nhỏ, đều đặn, bền lâu."
++   },
++   "caption": "Thay đổi nhỏ, đều đặn, bền lâu. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-07"
++  },
++  {
++   "num": 256,
++   "series": 11,
++   "title": "Nói đúng lúc, đúng giọng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 78,
++   "date": "07/03/2027",
++   "weekday": "Chủ nhật",
++   "words": 42,
++   "hook": "Đừng im lặng khi thấy điều không công bằng, nhưng hãy nói bằng sự bình tĩnh.",
++   "script": "Đừng im lặng khi thấy điều không công bằng, nhưng hãy nói bằng sự bình tĩnh. Giọng nhẹ mà chắc có sức nặng hơn giọng to. Người điềm tĩnh được lắng nghe lâu hơn người nóng nảy. Nói đúng lúc, đúng giọng.",
++   "points": [
++    "1. Giọng nhẹ mà chắc có sức nặng hơn giọng to.",
++    "2. Người điềm tĩnh được lắng nghe lâu hơn người nóng nảy."
++   ],
++   "punchline": "Nói đúng lúc, đúng giọng.",
++   "subs": {
++    "line1": "ĐỪNG IM LẶNG KHI THẤY ĐIỀU KHÔNG CÔNG BẰNG, NHƯNG HÃY NÓI BẰNG SỰ BÌNH TĨNH",
++    "line2": "Giọng nhẹ mà chắc có sức nặng hơn giọng to.",
++    "line3": "Nói đúng lúc, đúng giọng."
++   },
++   "caption": "Nói đúng lúc, đúng giọng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-07"
++  },
++  {
++   "num": 257,
++   "series": 11,
++   "title": "Không phải việc gì cũng cần có kết quả",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 79,
++   "date": "08/03/2027",
++   "weekday": "Thứ Hai",
++   "words": 41,
++   "hook": "Hãy dành thời gian cho một sở thích không cần giỏi, chỉ cần vui.",
++   "script": "Hãy dành thời gian cho một sở thích không cần giỏi, chỉ cần vui. Vẽ, hát, trồng cây, nấu ăn. Làm điều gì đó chỉ vì thích sẽ nuôi lại tâm hồn. Không phải việc gì cũng cần có kết quả.",
++   "points": [
++    "1. Vẽ, hát, trồng cây, nấu ăn.",
++    "2. Làm điều gì đó chỉ vì thích sẽ nuôi lại tâm hồn."
++   ],
++   "punchline": "Không phải việc gì cũng cần có kết quả.",
++   "subs": {
++    "line1": "HÃY DÀNH THỜI GIAN CHO MỘT SỞ THÍCH KHÔNG CẦN GIỎI, CHỈ CẦN VUI",
++    "line2": "Vẽ, hát, trồng cây, nấu ăn.",
++    "line3": "Không phải việc gì cũng cần có kết quả."
++   },
++   "caption": "Không phải việc gì cũng cần có kết quả. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-08"
++  },
++  {
++   "num": 258,
++   "series": 11,
++   "title": "Thả lỏng người, thả lỏng cả lòng",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 79,
++   "date": "08/03/2027",
++   "weekday": "Thứ Hai",
++   "words": 36,
++   "hook": "Khi thấy mình đang gồng, hãy thả lỏng vai và hàm.",
++   "script": "Khi thấy mình đang gồng, hãy thả lỏng vai và hàm. Cơ thể cứng thì đầu óc cũng cứng. Ba hơi thở sâu có thể đổi cả tâm trạng. Thả lỏng người, thả lỏng cả lòng.",
++   "points": [
++    "1. Cơ thể cứng thì đầu óc cũng cứng.",
++    "2. Ba hơi thở sâu có thể đổi cả tâm trạng."
++   ],
++   "punchline": "Thả lỏng người, thả lỏng cả lòng.",
++   "subs": {
++    "line1": "KHI THẤY MÌNH ĐANG GỒNG, HÃY THẢ LỎNG VAI VÀ HÀM",
++    "line2": "Cơ thể cứng thì đầu óc cũng cứng.",
++    "line3": "Thả lỏng người, thả lỏng cả lòng."
++   },
++   "caption": "Thả lỏng người, thả lỏng cả lòng. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-08"
++  },
++  {
++   "num": 259,
++   "series": 11,
++   "title": "Nói điều tốt trước, điều cần sửa sau",
++   "time": "12:00",
++   "type": "Điềm tĩnh",
++   "day": 80,
++   "date": "09/03/2027",
++   "weekday": "Thứ Ba",
++   "words": 40,
++   "hook": "Hãy chọn nói điều tích cực trước khi nói điều cần sửa.",
++   "script": "Hãy chọn nói điều tích cực trước khi nói điều cần sửa. Người ta dễ lắng nghe khi thấy mình được công nhận. Phê bình khéo làm người kia thay đổi thật. Nói điều tốt trước, điều cần sửa sau.",
++   "points": [
++    "1. Người ta dễ lắng nghe khi thấy mình được công nhận.",
++    "2. Phê bình khéo làm người kia thay đổi thật."
++   ],
++   "punchline": "Nói điều tốt trước, điều cần sửa sau.",
++   "subs": {
++    "line1": "HÃY CHỌN NÓI ĐIỀU TÍCH CỰC TRƯỚC KHI NÓI ĐIỀU CẦN SỬA",
++    "line2": "Người ta dễ lắng nghe khi thấy mình được công nhận.",
++    "line3": "Nói điều tốt trước, điều cần sửa sau."
++   },
++   "caption": "Nói điều tốt trước, điều cần sửa sau. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-09"
++  },
++  {
++   "num": 260,
++   "series": 11,
++   "title": "Giữ nhịp điềm tĩnh, đường dài rồi cũng tới",
++   "time": "21:00",
++   "type": "Điềm tĩnh",
++   "day": 80,
++   "date": "09/03/2027",
++   "weekday": "Thứ Ba",
++   "words": 41,
++   "hook": "Bạn đã đi một đoạn đường dài, hãy dừng lại nhìn lại một chút.",
++   "script": "Bạn đã đi một đoạn đường dài, hãy dừng lại nhìn lại một chút. Mỗi bước nhỏ đều đã đưa bạn đến đây. Không cần so với ai, chỉ cần tiếp tục. Giữ nhịp điềm tĩnh, đường dài rồi cũng tới.",
++   "points": [
++    "1. Mỗi bước nhỏ đều đã đưa bạn đến đây.",
++    "2. Không cần so với ai, chỉ cần tiếp tục."
++   ],
++   "punchline": "Giữ nhịp điềm tĩnh, đường dài rồi cũng tới.",
++   "subs": {
++    "line1": "BẠN ĐÃ ĐI MỘT ĐOẠN ĐƯỜNG DÀI, HÃY DỪNG LẠI NHÌN LẠI MỘT CHÚT",
++    "line2": "Mỗi bước nhỏ đều đã đưa bạn đến đây.",
++    "line3": "Giữ nhịp điềm tĩnh, đường dài rồi cũng tới."
++   },
++   "caption": "Giữ nhịp điềm tĩnh, đường dài rồi cũng tới. Hôm nay bạn thử chưa? #MotPhutDiemTinh #SongCham #HuyenBaoSocial",
++   "iso": "2027-03-09"
+   }
+  ]
+ }
+\ No newline at end of file
+diff --git a/lib/queue.mjs b/lib/queue.mjs
+index d1dace0..8a7acf2 100644
+--- a/lib/queue.mjs
++++ b/lib/queue.mjs
+@@ -123,6 +123,15 @@ export async function buildQueue({ platforms = PLATFORMS } = {}) {
+     const cfg = queueConfig(db);
+     db.queue = db.queue || [];
+     const have = new Set(db.queue.map((q) => `${q.clip}:${q.platform}`));
++    // Series 2 đổi lịch (2 clip/ngày thêm, từ 20/12/2026): cập nhật giờ cho mục chưa chạy.
++    for (const q of db.queue) {
++      if (q.clip <= 100 || !['PENDING', 'EXTERNAL', 'SKIPPED'].includes(q.status)) continue;
++      const c = CLIPS.find((x) => x.num === q.clip);
++      if (!c) continue;
++      q.runAt = runAtOf(c);
++      if (q.platform === 'tiktok' || q.platform === 'youtube') { q.status = 'EXTERNAL'; q.note = 'Series 2: đăng bằng client web / đăng tay'; }
++      else if (q.status !== 'PENDING' && new Date(q.runAt).getTime() > now) { q.status = 'PENDING'; q.note = null; }
++    }
+     for (const c of CLIPS) {
+       for (const platform of platforms) {
+         const key = `${c.num}:${platform}`;
+@@ -132,7 +141,8 @@ export async function buildQueue({ platforms = PLATFORMS } = {}) {
+         let status = 'PENDING';
+         let note = null;
+         if (ext) { status = 'EXTERNAL'; note = 'Đã lên lịch/đăng ngoài app'; }
+-        else if (new Date(runAt).getTime() < new Date(cfg[platform].from).getTime()) { status = 'EXTERNAL'; note = 'Trước mốc app tiếp quản'; }
++        else if (c.num > 100 && (platform === 'tiktok' || platform === 'youtube')) { status = 'EXTERNAL'; note = 'Series 2: đăng bằng client web / đăng tay'; }
++        else if (c.num <= 100 && new Date(runAt).getTime() < new Date(cfg[platform].from).getTime()) { status = 'EXTERNAL'; note = 'Trước mốc app tiếp quản'; }
+         else if (new Date(runAt).getTime() < now - 30 * 60_000) { status = 'SKIPPED'; note = 'Quá giờ khi tạo hàng đợi'; }
+         db.queue.push({
+           id: `q_${c.num}_${platform}`, clip: c.num, platform, runAt, status, attempts: 0,
+@@ -243,7 +253,7 @@ export async function tick({ max = 3 } = {}) {
+     });
+     const due = (readDB().queue || [])
+       .filter((q) => q.status === 'PENDING' && en[q.platform] && cfg[q.platform].auto
+-        && new Date(q.runAt).getTime() >= new Date(cfg[q.platform].from).getTime()
++        && (q.clip > 100 || new Date(q.runAt).getTime() >= new Date(cfg[q.platform].from).getTime())
+         && new Date(q.runAt).getTime() <= now && (!q.nextTry || new Date(q.nextTry).getTime() <= now))
+       .sort((a, b) => a.runAt.localeCompare(b.runAt)).slice(0, max);
+     for (const item of due) {
+-- 
+2.43.0
+

@@ -1,0 +1,172 @@
+From 5c9deae22991d6f15a8fadbe3b9ca31157a8bd2e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 18 Dec 2026 06:07:14 +0700
+Subject: [PATCH] Gop YouTube, Threads va hang doi vao tab Dang bai; bo trang
+ /dang
+
+---
+ .../page.jsx => components/PublishQueue.jsx   | 33 ++++++++-----------
+ components/PublishView.jsx                    |  7 ++--
+ lib/queue.mjs                                 |  2 +-
+ next.config.mjs                               |  3 ++
+ proxy.js                                      |  2 +-
+ 5 files changed, 23 insertions(+), 24 deletions(-)
+ rename app/dang/page.jsx => components/PublishQueue.jsx (91%)
+
+diff --git a/app/dang/page.jsx b/components/PublishQueue.jsx
+similarity index 91%
+rename from app/dang/page.jsx
+rename to components/PublishQueue.jsx
+index 9a6b88c..25ff51e 100644
+--- a/app/dang/page.jsx
++++ b/components/PublishQueue.jsx
+@@ -7,7 +7,7 @@ const day = (iso) => new Date(new Date(iso).getTime() + 7 * 3600_000).toISOStrin
+ 
+ const box = { display: 'block', width: '100%', marginTop: 6, marginBottom: 14, padding: 10, borderRadius: 8, border: '1px solid #444', background: '#111', color: '#eee' };
+ 
+-function QueuePanel() {
++export function QueuePanel() {
+   const [q, setQ] = useState(null);
+   const [note, setNote] = useState('');
+   const load = () => fetch('/api/queue').then((r) => r.json()).then(setQ).catch(() => {});
+@@ -77,7 +77,7 @@ function QueuePanel() {
+   );
+ }
+ 
+-function ThreadsPanel() {
++export function ThreadsPanel() {
+   const [clip, setClip] = useState(11);
+   const [text, setText] = useState('');
+   const [msg, setMsg] = useState('');
+@@ -102,17 +102,14 @@ function ThreadsPanel() {
+   );
+ }
+ 
+-export default function DangPage() {
++
++export function YoutubeUpload() {
+   const [connected, setConnected] = useState(null);
+   const [msg, setMsg] = useState('');
+   const [busy, setBusy] = useState(false);
+-
+   useEffect(() => {
+-    const q = new URLSearchParams(window.location.search);
+-    setMsg(q.get('error') || q.get('ok') || '');
+     fetch('/api/social/youtube/upload').then((r) => r.json()).then((d) => setConnected(d.connected)).catch(() => setConnected(false));
+   }, []);
+-
+   async function submit(e) {
+     e.preventDefault();
+     const el = e.currentTarget;
+@@ -126,18 +123,12 @@ export default function DangPage() {
+       const d = await r.json();
+       setMsg(r.ok ? `Xong: ${d.url}${d.publishAt ? ' (hẹn ' + new Date(d.publishAt).toLocaleString('vi-VN') + ')' : ''}` : d.error);
+       if (r.ok) el.reset();
+-    } catch (err) {
+-      setMsg(String(err));
+-    } finally { setBusy(false); }
++    } catch (err) { setMsg(String(err)); } finally { setBusy(false); }
+   }
+-
+   return (
+-    <main style={{ maxWidth: 520, margin: '40px auto', padding: 16, color: '#eee' }}>
+-      <h1 style={{ fontSize: 22, marginBottom: 8 }}>Đăng / lên lịch YouTube Shorts</h1>
+-      <p style={{ marginBottom: 20 }}>
+-        {connected === null ? 'Đang kiểm tra…' : connected ? 'YouTube: đã kết nối. ' : 'YouTube: chưa kết nối. '}
+-        <a href="/api/social/youtube/start" style={{ color: '#7ab7ff' }}>{connected ? 'Kết nối lại' : 'Kết nối YouTube'}</a>
+-      </p>
++    <section style={{ marginTop: 36, paddingTop: 20, borderTop: '1px solid #444' }}>
++      <h2 style={{ fontSize: 18, marginBottom: 10 }}>Tải lên YouTube Shorts (thủ công)</h2>
++      <p style={{ marginBottom: 14 }}>{connected === null ? 'Đang kiểm tra…' : connected ? 'YouTube: đã kết nối.' : 'YouTube: chưa kết nối — bấm “Kết nối YouTube” ở phần Kết nối phía trên.'}</p>
+       <form onSubmit={submit}>
+         <label>Video<input style={box} type="file" name="file" accept="video/*" required /></label>
+         <label>Tiêu đề<input style={box} name="title" maxLength={100} required /></label>
+@@ -147,8 +138,10 @@ export default function DangPage() {
+         <button disabled={busy || !connected} style={{ ...box, cursor: 'pointer', background: '#c4302b', border: 0 }}>{busy ? 'Đang tải…' : 'Tải lên'}</button>
+       </form>
+       {msg && <p style={{ marginTop: 12, wordBreak: 'break-word' }}>{msg}</p>}
+-      <ThreadsPanel />
+-      <QueuePanel />
+-    </main>
++    </section>
+   );
+ }
++
++export default function PublishQueue() {
++  return (<><QueuePanel /><ThreadsPanel /><YoutubeUpload /></>);
++}
+diff --git a/components/PublishView.jsx b/components/PublishView.jsx
+index ea881b3..912b6d1 100755
+--- a/components/PublishView.jsx
++++ b/components/PublishView.jsx
+@@ -1,6 +1,7 @@
+ 'use client';
+ 
+ import { useEffect, useMemo, useState } from 'react';
++import PublishQueue from './PublishQueue';
+ 
+ const TAGS = '#quycocu #muuluat #trietly #danly #thanhhoc #fyp';
+ 
+@@ -223,8 +224,7 @@ export default function PublishView({ clips, db, notify, refresh }) {
+                     <div style={{ fontSize: 12.5, color: 'var(--muted)' }}>
+                       {yt?.connected ? 'Đã kết nối' : 'Chưa kết nối'}
+                       {!st.configured.youtube && ' • Chưa cấu hình API'}
+-                      {' • '}<a href="/dang">Hàng đợi 100 clip</a>
+-                    </div>
++                                          </div>
+                   </div>
+                   {yt?.connected ? (
+                     <button className="btn sm red" onClick={() => disconnect('youtube')}>Ngắt kết nối</button>
+@@ -358,6 +358,9 @@ export default function PublishView({ clips, db, notify, refresh }) {
+           </div>
+         </div>
+       </div>
++      <div className="card" style={{ marginTop: 16 }}>
++        <PublishQueue />
++      </div>
+     </>
+   );
+ }
+diff --git a/lib/queue.mjs b/lib/queue.mjs
+index 2a90f44..fa12a13 100644
+--- a/lib/queue.mjs
++++ b/lib/queue.mjs
+@@ -28,7 +28,7 @@ const DEFAULT_FROM = {
+   tiktok: '2027-01-16T00:00:00+07:00',
+ };
+ 
+-// { [platform]: { auto, from } } — auto mặc định TẮT, chỉ bật bằng tay trong trang /dang.
++// { [platform]: { auto, from } } — auto mặc định TẮT, chỉ bật bằng tay trong tab Đăng bài.
+ export function queueConfig(db = readDB()) {
+   const saved = db.queueConfig || {};
+   return Object.fromEntries(PLATFORMS.map((p) => [p, {
+diff --git a/next.config.mjs b/next.config.mjs
+index d1019cd..fd8ca68 100755
+--- a/next.config.mjs
++++ b/next.config.mjs
+@@ -5,6 +5,9 @@ const nextConfig = {
+   serverExternalPackages: ['z-ai-web-dev-sdk'],
+   typescript: { ignoreBuildErrors: true },
+   // App also reachable at /100clip (and /100clip/*) — e.g. /100clip, /100clip/api/state
++  async redirects() {
++    return [{ source: '/dang', destination: '/', permanent: false }];
++  },
+   async rewrites() {
+     return {
+       beforeFiles: [
+diff --git a/proxy.js b/proxy.js
+index 5c5aeb5..d820804 100644
+--- a/proxy.js
++++ b/proxy.js
+@@ -18,7 +18,7 @@ export function proxy(req) {
+ 
+   const password = process.env.APP_PASSWORD;
+   if (!password) {
+-    if (path.startsWith('/api/social/') || path === '/dang') {
++    if (path.startsWith('/api/social/') ) {
+       return new NextResponse('Đăng bài đang bị khoá: thêm APP_PASSWORD vào .env rồi khởi động lại app.', {
+         status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+       });
+-- 
+2.43.0
+

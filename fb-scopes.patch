@@ -1,0 +1,33 @@
+From f7ca5df6ff18df39e86c1876cc4c33925b5aa317 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 18 Dec 2026 06:28:54 +0700
+Subject: [PATCH] Bo scope publish_video (khong hop le voi use case moi)
+
+---
+ lib/social/facebook.mjs | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/lib/social/facebook.mjs b/lib/social/facebook.mjs
+index cb0cfed..16dccd9 100755
+--- a/lib/social/facebook.mjs
++++ b/lib/social/facebook.mjs
+@@ -1,14 +1,14 @@
+ // Facebook Login (OAuth) + Page video publishing via Graph API
+ // Docs: https://developers.facebook.com/docs/graph-api/reference/page/videos
+ // Requires env: FACEBOOK_APP_ID, FACEBOOK_APP_SECRET
+-// Scopes: pages_show_list, pages_manage_posts, pages_read_engagement, publish_video
++// Scopes: pages_show_list, pages_manage_posts, pages_read_engagement, instagram_basic, instagram_content_publish
+ // NOTE: file_url must be publicly reachable by Facebook's servers.
+ 
+ const GRAPH_VERSION = 'v23.0';
+ const GRAPH = `https://graph.facebook.com/${GRAPH_VERSION}`;
+ const DIALOG = `https://www.facebook.com/${GRAPH_VERSION}/dialog/oauth`;
+ 
+-export const FB_SCOPES = 'pages_show_list,pages_manage_posts,pages_read_engagement,publish_video,instagram_basic,instagram_content_publish';
++export const FB_SCOPES = 'pages_show_list,pages_manage_posts,pages_read_engagement,instagram_basic,instagram_content_publish';
+ 
+ export function fbConfigured() {
+   return Boolean(process.env.FACEBOOK_APP_ID && process.env.FACEBOOK_APP_SECRET);
+-- 
+2.43.0
+

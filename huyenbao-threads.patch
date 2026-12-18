@@ -1,0 +1,393 @@
+From edd624e8c9d4e2995b6bf268f794960da3d756a8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 18 Dec 2026 02:57:06 +0700
+Subject: [PATCH] Them dang Threads (anh + caption); hang doi tu dang tat mac
+ dinh, co moc tiep quan tung nen tang de khong dang trung
+
+---
+ app/api/queue/route.js          |  10 +++-
+ app/api/social/publish/route.js |  32 +++++++++-
+ app/dang/page.jsx               |  71 ++++++++++++++++++++++
+ lib/queue.mjs                   | 101 ++++++++++++++++++++++++++++----
+ lib/social/meta.mjs             |   4 +-
+ 5 files changed, 202 insertions(+), 16 deletions(-)
+
+diff --git a/app/api/queue/route.js b/app/api/queue/route.js
+index b117fe0..6c723c4 100644
+--- a/app/api/queue/route.js
++++ b/app/api/queue/route.js
+@@ -1,6 +1,6 @@
+ import { NextResponse } from 'next/server';
+ import { writeDB } from '../../../lib/store';
+-import { buildQueue, tick, summary } from '../../../lib/queue';
++import { buildQueue, tick, summary, setQueueConfig } from '../../../lib/queue';
+ 
+ export const dynamic = 'force-dynamic';
+ 
+@@ -10,7 +10,13 @@ export async function GET() {
+ 
+ // body: { action: 'build' | 'tick' | 'retry' | 'pause' | 'resume', id? }
+ export async function POST(req) {
+-  const { action, id } = await req.json().catch(() => ({}));
++  const { action, id, platform, auto, from } = await req.json().catch(() => ({}));
++  if (action === 'config') {
++    try { await setQueueConfig(platform, { auto, from }); } catch (e) {
++      return NextResponse.json({ error: e.message }, { status: 400 });
++    }
++    return NextResponse.json(summary());
++  }
+   if (action === 'build') return NextResponse.json({ added: await buildQueue() });
+   if (action === 'tick') return NextResponse.json(await tick({ max: 5 }));
+   if (['retry', 'pause', 'resume'].includes(action) && id) {
+diff --git a/app/api/social/publish/route.js b/app/api/social/publish/route.js
+index be0f8d2..7154f73 100755
+--- a/app/api/social/publish/route.js
++++ b/app/api/social/publish/route.js
+@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
+ import { writeDB, readDB, resolveStored } from '../../../../lib/store';
+ import { tiktokPublishVideo, tiktokPublishStatus } from '../../../../lib/social/tiktok';
+ import { fbPublishPageVideo } from '../../../../lib/social/facebook';
+-import { remux } from '../../../../lib/queue';
++import { remux, postThreadsImage } from '../../../../lib/queue';
+ import { ytUpload } from '../../../../lib/social/youtube';
+ import fs from 'fs';
+ import { siteOrigin, ensureFreshTikTok, markPosted } from '../../../../lib/social/core';
+@@ -14,12 +14,40 @@ export async function POST(req) {
+   const body = await req.json().catch(() => ({}));
+   const { platform, clip, sourceId, pageId, caption, privacyLevel, title, publishAt } = body;
+ 
+-  if (!['tiktok', 'facebook', 'youtube'].includes(platform)) {
++  if (!['tiktok', 'facebook', 'youtube', 'threads'].includes(platform)) {
+     return NextResponse.json({ error: 'Nền tảng không hợp lệ' }, { status: 400 });
+   }
+ 
+   const db = readDB();
+ 
++  if (platform === 'threads') {
++    const num = Number(clip);
++    if (!Number.isInteger(num) || num < 1 || num > 100) return NextResponse.json({ error: 'Số clip không hợp lệ' }, { status: 400 });
++    const q = (db.queue || []).find((x) => x.clip === num && x.platform === 'threads');
++    if ((num >= 3 && num <= 10) || q?.status === 'EXTERNAL'
++      || db.publications.some((x) => Number(x.clip) === num && x.platform === 'threads' && x.status === 'SUCCESS')) {
++      return NextResponse.json({ error: `Clip ${num} đã được đăng/lên lịch Threads — không đăng trùng` }, { status: 409 });
++    }
++    const text = String(caption || '').trim();
++    if (!text || text.length > 500) return NextResponse.json({ error: 'Caption Threads cần 1–500 ký tự' }, { status: 400 });
++    try {
++      const postId = await postThreadsImage(num, text);
++      const publication = {
++        id: `pub_${Date.now()}_threads`, clip: num, platform: 'threads', target: 'Threads', status: 'SUCCESS',
++        postId, url: null, error: null, caption: text, createdAt: new Date().toISOString(), finishedAt: new Date().toISOString(),
++      };
++      await writeDB((d) => {
++        d.publications.unshift(publication);
++        markPosted(d, num, 'threads', publication.id);
++        const it = (d.queue || []).find((x) => x.clip === num && x.platform === 'threads');
++        if (it) it.status = 'DONE';
++      });
++      return NextResponse.json({ ok: true, publication });
++    } catch (e) {
++      return NextResponse.json({ error: e?.message || 'Đăng Threads thất bại' }, { status: 500 });
++    }
++  }
++
+   // resolve the media source to a PUBLIC absolute URL (TikTok/Facebook pull from it)
+   const source = String(sourceId || '');
+   const [kind, id] = source.split(':');
+diff --git a/app/dang/page.jsx b/app/dang/page.jsx
+index 118e960..9a6b88c 100644
+--- a/app/dang/page.jsx
++++ b/app/dang/page.jsx
+@@ -1,6 +1,10 @@
+ 'use client';
+ import { useEffect, useState } from 'react';
+ 
++const PF = [['youtube', 'YouTube'], ['facebook', 'Facebook'], ['instagram', 'Instagram'], ['threads', 'Threads'], ['tiktok', 'TikTok']];
++const ICON = { DONE: '✅', PENDING: '🕒', EXTERNAL: '📌', SKIPPED: '➖', FAIL: '❌', PAUSED: '⏸' };
++const day = (iso) => new Date(new Date(iso).getTime() + 7 * 3600_000).toISOString().slice(0, 10);
++
+ const box = { display: 'block', width: '100%', marginTop: 6, marginBottom: 14, padding: 10, borderRadius: 8, border: '1px solid #444', background: '#111', color: '#eee' };
+ 
+ function QueuePanel() {
+@@ -14,12 +18,38 @@ function QueuePanel() {
+     setNote(JSON.stringify(d).slice(0, 300)); load();
+   };
+   const btn = { padding: '8px 12px', borderRadius: 8, border: 0, background: '#2b6cb0', color: '#fff', cursor: 'pointer', marginRight: 8 };
++  const config = async (platform, patch) => {
++    const label = PF.find((x) => x[0] === platform)[1];
++    if (patch.auto === true && !window.confirm(`Bật tự đăng ${label} từ ${day(q.config[platform].from)}? App sẽ đăng thật khi tới giờ. Hãy chắc là sau mốc này chưa có bài nào lên lịch sẵn bên ${label}.`)) return;
++    const r = await fetch('/api/queue', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'config', platform, ...patch }) });
++    const d = await r.json();
++    if (!r.ok) { setNote(d.error); return; }
++    setNote(''); setQ(d);
++  };
++  const clips = [...new Set((q?.items || []).map((i) => i.clip))].sort((a, b) => a - b);
++  const cell = {};
++  for (const i of q?.items || []) cell[`${i.clip}:${i.platform}`] = i;
+   const next = (q?.items || []).filter((i) => i.status === 'PENDING').sort((a, b) => a.runAt.localeCompare(b.runAt)).slice(0, 8);
+   const bad = (q?.items || []).filter((i) => i.status === 'FAIL' || i.error).slice(0, 5);
+   return (
+     <section style={{ marginTop: 36, paddingTop: 20, borderTop: '1px solid #444' }}>
+       <h2 style={{ fontSize: 18, marginBottom: 10 }}>Hàng đợi 100 clip (tự đăng theo giờ)</h2>
+       {q && <p style={{ fontSize: 14, marginBottom: 10 }}>Kết nối: {Object.entries(q.enabled).map(([k, v]) => `${k} ${v ? '✓' : '✗'}`).join(' · ')}</p>}
++      {q?.config && (
++        <div style={{ fontSize: 14, margin: '12px 0' }}>
++          <p style={{ marginBottom: 8, opacity: .8 }}>App chỉ tự đăng nền tảng đã tick, và chỉ từ ngày ghi bên cạnh. Trước ngày đó coi như đã lên lịch ngoài app.</p>
++          {PF.map(([k, label]) => (
++            <label key={k} style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
++              <input type="checkbox" checked={q.config[k].auto} disabled={!q.enabled[k]} onChange={(e) => config(k, { auto: e.target.checked })} />
++              <span style={{ width: 90 }}>{label}</span>
++              <span>từ</span>
++              <input type="date" value={day(q.config[k].from)} onChange={(e) => e.target.value && config(k, { from: `${e.target.value}T00:00:00+07:00` })} style={{ background: '#111', color: '#eee', border: '1px solid #444', borderRadius: 6, padding: 4 }} />
++              {!q.enabled[k] && <span style={{ opacity: .6 }}>chưa kết nối</span>}
++            </label>
++          ))}
++          <p style={{ fontSize: 12, opacity: .7 }}>TikTok đang Sandbox và YouTube API chưa audit: bài đăng qua API hiện chỉ ở chế độ riêng tư.</p>
++        </div>
++      )}
+       {q && Object.entries(q.by).map(([p, s]) => <p key={p} style={{ fontSize: 13 }}>{p}: {Object.entries(s).map(([k, v]) => `${k} ${v}`).join(', ')}</p>)}
+       <p style={{ margin: '12px 0' }}>
+         <button style={btn} onClick={() => act('build')}>Tạo / bổ sung hàng đợi</button>
+@@ -28,6 +58,46 @@ function QueuePanel() {
+       {next.length > 0 && <p style={{ fontSize: 13, opacity: .8 }}>Sắp tới: {next.map((i) => `clip ${i.clip} ${i.platform} ${new Date(i.runAt).toLocaleString('vi-VN')}`).join(' | ')}</p>}
+       {bad.map((i) => <p key={i.id} style={{ fontSize: 13, color: '#f88' }}>{i.id}: {i.error}</p>)}
+       {note && <p style={{ fontSize: 13, wordBreak: 'break-word' }}>{note}</p>}
++      {clips.length > 0 && (
++        <details style={{ marginTop: 12 }}>
++          <summary style={{ cursor: 'pointer' }}>Bảng clip × nền tảng</summary>
++          <p style={{ fontSize: 12, opacity: .75, margin: '8px 0' }}>✅ app đã đăng · 🕒 chờ tới giờ · 📌 ngoài app / trước mốc · ➖ bỏ qua · ❌ lỗi · ⏸ tạm dừng</p>
++          <table style={{ width: '100%', fontSize: 12, textAlign: 'center', borderCollapse: 'collapse' }}>
++            <thead><tr><th>Clip</th>{PF.map(([k, l]) => <th key={k}>{l}</th>)}</tr></thead>
++            <tbody>{clips.map((n) => (
++              <tr key={n} style={{ borderTop: '1px solid #333' }}>
++                <td style={{ padding: 3 }}>{n}</td>
++                {PF.map(([k]) => { const i = cell[`${n}:${k}`]; return <td key={k} title={i ? `${new Date(i.runAt).toLocaleString('vi-VN')} ${i.note || i.error || ''}` : ''}>{i ? ICON[i.status] || i.status : ''}</td>; })}
++              </tr>
++            ))}</tbody>
++          </table>
++        </details>
++      )}
++    </section>
++  );
++}
++
++function ThreadsPanel() {
++  const [clip, setClip] = useState(11);
++  const [text, setText] = useState('');
++  const [msg, setMsg] = useState('');
++  const [busy, setBusy] = useState(false);
++  const post = async () => {
++    if (!window.confirm(`Đăng NGAY clip ${clip} lên Threads (ảnh + caption)?`)) return;
++    setBusy(true); setMsg('Đang đăng…');
++    try {
++      const r = await fetch('/api/social/publish', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ platform: 'threads', clip: Number(clip), caption: text }) });
++      const d = await r.json();
++      setMsg(r.ok ? `Đã đăng Threads (id ${d.publication.postId})` : d.error);
++    } catch (e) { setMsg(String(e)); } finally { setBusy(false); }
++  };
++  return (
++    <section style={{ marginTop: 36, paddingTop: 20, borderTop: '1px solid #444' }}>
++      <h2 style={{ fontSize: 18, marginBottom: 10 }}>Đăng Threads (ảnh + caption)</h2>
++      <label>Số clip (ảnh lấy từ video của clip này)<input style={box} type="number" min={1} max={100} value={clip} onChange={(e) => setClip(e.target.value)} /></label>
++      <label>Caption ({text.length}/500)<textarea style={box} rows={3} maxLength={500} value={text} onChange={(e) => setText(e.target.value)} /></label>
++      <button disabled={busy || !text.trim()} onClick={post} style={{ ...box, cursor: 'pointer', background: '#333', border: 0 }}>{busy ? 'Đang đăng…' : 'Đăng ngay lên Threads'}</button>
++      {msg && <p style={{ fontSize: 13, wordBreak: 'break-word' }}>{msg}</p>}
+     </section>
+   );
+ }
+@@ -77,6 +147,7 @@ export default function DangPage() {
+         <button disabled={busy || !connected} style={{ ...box, cursor: 'pointer', background: '#c4302b', border: 0 }}>{busy ? 'Đang tải…' : 'Tải lên'}</button>
+       </form>
+       {msg && <p style={{ marginTop: 12, wordBreak: 'break-word' }}>{msg}</p>}
++      <ThreadsPanel />
+       <QueuePanel />
+     </main>
+   );
+diff --git a/lib/queue.mjs b/lib/queue.mjs
+index ce15f3b..c2fb49b 100644
+--- a/lib/queue.mjs
++++ b/lib/queue.mjs
+@@ -7,13 +7,54 @@ import clipsData from './clips.json' with { type: 'json' };
+ import { ytUpload } from './social/youtube.mjs';
+ import { fbPublishPageVideo } from './social/facebook.mjs';
+ import { tiktokPublishVideo } from './social/tiktok.mjs';
+-import { igPublishReel, threadsPublishVideo, igAccountForPage } from './social/meta.mjs';
++import { igPublishReel, threadsPublishImage, igAccountForPage } from './social/meta.mjs';
+ import { ensureFreshTikTok, markPosted } from './social/core.mjs';
+ 
+ export const PLATFORMS = ['youtube', 'facebook', 'instagram', 'threads', 'tiktok'];
+ const CLIP_DIR = process.env.CLIP_DIR || '/mnt/c/Users/Duo/Videos/Dao Ly';
+ const ORIGIN = () => (process.env.APP_ORIGIN || '').replace(/\/$/, '');
+ const MAX_ATTEMPTS = 3;
++// Mục trễ quá mức này sẽ không tự đăng bù (tránh xả một loạt bài khi vừa bật auto).
++const MAX_LATE_MS = 6 * 3600_000;
++
++// Mốc app bắt đầu lo từng nền tảng (trước mốc này bài đã được lên lịch ngoài app, rà soát 18/12/2026).
++const DEFAULT_FROM = {
++  youtube: '2026-12-27T00:00:00+07:00',
++  facebook: '2027-01-08T00:00:00+07:00',
++  instagram: '2026-12-18T00:00:00+07:00',
++  threads: '2026-12-22T00:00:00+07:00',
++  tiktok: '2027-01-16T00:00:00+07:00',
++};
++
++// { [platform]: { auto, from } } — auto mặc định TẮT, chỉ bật bằng tay trong trang /dang.
++export function queueConfig(db = readDB()) {
++  const saved = db.queueConfig || {};
++  return Object.fromEntries(PLATFORMS.map((p) => [p, {
++    auto: saved[p]?.auto === true,
++    from: saved[p]?.from || new Date(DEFAULT_FROM[p]).toISOString(),
++  }]));
++}
++
++export async function setQueueConfig(platform, { auto, from }) {
++  if (!PLATFORMS.includes(platform)) throw new Error('Nền tảng không hợp lệ');
++  if (from !== undefined && Number.isNaN(new Date(from).getTime())) throw new Error('Mốc thời gian không hợp lệ');
++  await writeDB((db) => {
++    db.queueConfig = db.queueConfig || {};
++    const cur = queueConfig(db)[platform];
++    const next = {
++      auto: auto === undefined ? cur.auto : auto === true,
++      from: from === undefined ? cur.from : new Date(from).toISOString(),
++    };
++    db.queueConfig[platform] = next;
++    // đồng bộ các mục tự sinh theo mốc mới
++    for (const q of db.queue || []) {
++      if (q.platform !== platform) continue;
++      const before = new Date(q.runAt).getTime() < new Date(next.from).getTime();
++      if (before && q.status === 'PENDING') { q.status = 'EXTERNAL'; q.note = 'Trước mốc app tiếp quản'; }
++      else if (!before && q.status === 'EXTERNAL' && q.note === 'Trước mốc app tiếp quản') { q.status = 'PENDING'; q.note = null; }
++    }
++  });
++}
+ 
+ // Đã lên lịch/đăng ở ngoài app — không đăng trùng.
+ const EXTERNAL_DONE = [
+@@ -77,6 +118,7 @@ export async function buildQueue({ platforms = PLATFORMS } = {}) {
+   let added = 0;
+   const now = Date.now();
+   await writeDB((db) => {
++    const cfg = queueConfig(db);
+     db.queue = db.queue || [];
+     const have = new Set(db.queue.map((q) => `${q.clip}:${q.platform}`));
+     for (const c of clipsData.clips) {
+@@ -88,11 +130,8 @@ export async function buildQueue({ platforms = PLATFORMS } = {}) {
+         let status = 'PENDING';
+         let note = null;
+         if (ext) { status = 'EXTERNAL'; note = 'Đã lên lịch/đăng ngoài app'; }
+-        // Giờ đã qua: chỉ clip 03 Facebook/Instagram (chưa đăng) được chạy bù ngay
+-        else if (new Date(runAt).getTime() < now - 30 * 60_000) {
+-          if (c.num === 3 && ['facebook', 'instagram'].includes(platform)) note = 'Chạy bù ngay';
+-          else { status = 'SKIPPED'; note = 'Quá giờ khi tạo hàng đợi'; }
+-        }
++        else if (new Date(runAt).getTime() < new Date(cfg[platform].from).getTime()) { status = 'EXTERNAL'; note = 'Trước mốc app tiếp quản'; }
++        else if (new Date(runAt).getTime() < now - 30 * 60_000) { status = 'SKIPPED'; note = 'Quá giờ khi tạo hàng đợi'; }
+         db.queue.push({
+           id: `q_${c.num}_${platform}`, clip: c.num, platform, runAt, status, attempts: 0,
+           nextTry: null, result: null, error: null, note,
+@@ -104,6 +143,27 @@ export async function buildQueue({ platforms = PLATFORMS } = {}) {
+   return added;
+ }
+ 
++// Khung hình làm ảnh cho Threads (JPEG, lấy ở giây thứ 1).
++export async function frameJpeg(num) {
++  const out = genPath('queue', `clip${String(num).padStart(2, '0')}.jpg`);
++  if (fs.existsSync(out) && fs.statSync(out).size > 1000) return out;
++  const video = await remux(num);
++  const tmp = out + '.tmp.jpg';
++  await run('ffmpeg', ['-y', '-v', 'error', '-ss', '1', '-i', video, '-frames:v', '1', '-q:v', '2', tmp]);
++  if (!fs.existsSync(tmp)) await run('ffmpeg', ['-y', '-v', 'error', '-i', video, '-frames:v', '1', '-q:v', '2', tmp]);
++  fs.renameSync(tmp, out);
++  return out;
++}
++
++// Đăng Threads: ảnh + caption (không đăng video).
++export async function postThreadsImage(num, text) {
++  const token = process.env.THREADS_ACCESS_TOKEN;
++  if (!token) throw new Error('Chưa có THREADS_ACCESS_TOKEN trong .env');
++  if (!ORIGIN()) throw new Error('Chưa đặt APP_ORIGIN trong .env (Threads cần URL ảnh công khai)');
++  const jpg = await frameJpeg(num);
++  return threadsPublishImage({ token, imageUrl: `${ORIGIN()}/api/files/queue/${path.basename(jpg)}`, text });
++}
++
+ const captionOf = (c) => `${c.caption}`.slice(0, 2200);
+ const clipOf = (n) => clipsData.clips.find((c) => c.num === n);
+ 
+@@ -112,6 +172,19 @@ async function publishOne(item) {
+   const db = readDB();
+   const dup = db.publications.find((p) => p.clip === item.clip && p.platform === item.platform && p.status === 'SUCCESS');
+   if (dup) return { dedup: true, url: dup.url };
++  if (item.platform === 'threads') {
++    const caption = captionOf(c).slice(0, 500);
++    const postId = await postThreadsImage(item.clip, caption);
++    await writeDB((d) => {
++      d.publications.unshift({
++        id: `pub_${Date.now()}_threads`, clip: item.clip, platform: 'threads', target: 'Threads',
++        status: 'SUCCESS', postId, url: null, caption, createdAt: new Date().toISOString(),
++        finishedAt: new Date().toISOString(),
++      });
++      markPosted(d, item.clip, 'threads', postId);
++    });
++    return { postId };
++  }
+   const file = await remux(item.clip);
+   const rel = `queue/${path.basename(file)}`;
+   const videoUrl = `${ORIGIN()}/api/files/${rel}`;
+@@ -132,8 +205,6 @@ async function publishOne(item) {
+     const page = s.facebook.pages[0];
+     const ig = await igAccountForPage(page);
+     r = { postId: await igPublishReel({ igUserId: ig, token: page.accessToken, videoUrl, caption }) };
+-  } else if (item.platform === 'threads') {
+-    r = { postId: await threadsPublishVideo({ token: process.env.THREADS_ACCESS_TOKEN, videoUrl, text: caption }) };
+   } else if (item.platform === 'tiktok') {
+     const conn = await ensureFreshTikTok(readDB(), writeDB);
+     r = { postId: await tiktokPublishVideo({ accessToken: conn.accessToken, videoUrl, caption,
+@@ -158,9 +229,19 @@ export async function tick({ max = 3 } = {}) {
+   const done = [];
+   try {
+     const en = enabledPlatforms();
++    const cfg = queueConfig();
+     const now = Date.now();
++    // Quá trễ: đánh dấu bỏ qua thay vì đăng bù hàng loạt.
++    await writeDB((d) => {
++      for (const q of d.queue || []) {
++        if (q.status === 'PENDING' && new Date(q.runAt).getTime() < now - MAX_LATE_MS && !q.attempts && !q.manual) {
++          q.status = 'SKIPPED'; q.note = 'Trễ hơn 6 giờ, không tự đăng bù';
++        }
++      }
++    });
+     const due = (readDB().queue || [])
+-      .filter((q) => q.status === 'PENDING' && en[q.platform]
++      .filter((q) => q.status === 'PENDING' && en[q.platform] && cfg[q.platform].auto
++        && new Date(q.runAt).getTime() >= new Date(cfg[q.platform].from).getTime()
+         && new Date(q.runAt).getTime() <= now && (!q.nextTry || new Date(q.nextTry).getTime() <= now))
+       .sort((a, b) => a.runAt.localeCompare(b.runAt)).slice(0, max);
+     for (const item of due) {
+@@ -186,7 +267,7 @@ export function summary() {
+   const q = readDB().queue || [];
+   const by = {};
+   for (const i of q) { by[i.platform] = by[i.platform] || {}; by[i.platform][i.status] = (by[i.platform][i.status] || 0) + 1; }
+-  return { total: q.length, by, enabled: enabledPlatforms(), items: q };
++  return { total: q.length, by, enabled: enabledPlatforms(), config: queueConfig(), items: q };
+ }
+ 
+ let started = false;
+diff --git a/lib/social/meta.mjs b/lib/social/meta.mjs
+index 4f7d90b..45ba01e 100644
+--- a/lib/social/meta.mjs
++++ b/lib/social/meta.mjs
+@@ -35,9 +35,9 @@ export async function igPublishReel({ igUserId, token, videoUrl, caption }) {
+   return p.id;
+ }
+ 
+-export async function threadsPublishVideo({ token, videoUrl, text }) {
++export async function threadsPublishImage({ token, imageUrl, text }) {
+   const c = await call('https://graph.threads.net/v1.0/me/threads',
+-    form({ media_type: 'VIDEO', video_url: videoUrl, text: String(text).slice(0, 500), access_token: token }));
++    form({ media_type: 'IMAGE', image_url: imageUrl, text: String(text).slice(0, 500), access_token: token }));
+   await waitFinished(`https://graph.threads.net/v1.0/${c.id}?fields=status&access_token=${encodeURIComponent(token)}`);
+   const p = await call('https://graph.threads.net/v1.0/me/threads_publish', form({ creation_id: c.id, access_token: token }));
+   return p.id;
+-- 
+2.43.0
+

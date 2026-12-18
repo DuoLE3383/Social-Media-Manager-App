@@ -1,0 +1,28 @@
+From 34d9fd8a0b3d5b4dd57a4738f4528311dff94880 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 18 Dec 2026 03:13:56 +0700
+Subject: [PATCH] Chi lay video tu thu muc san-sang de khong ghep sai caption
+ voi video
+
+---
+ lib/queue.mjs | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+diff --git a/lib/queue.mjs b/lib/queue.mjs
+index c2fb49b..2a90f44 100644
+--- a/lib/queue.mjs
++++ b/lib/queue.mjs
+@@ -11,7 +11,9 @@ import { igPublishReel, threadsPublishImage, igAccountForPage } from './social/m
+ import { ensureFreshTikTok, markPosted } from './social/core.mjs';
+ 
+ export const PLATFORMS = ['youtube', 'facebook', 'instagram', 'threads', 'tiktok'];
+-const CLIP_DIR = process.env.CLIP_DIR || '/mnt/c/Users/Duo/Videos/Dao Ly';
++// Chỉ lấy video từ thư mục con "san-sang": số trong tên file ở thư mục gốc là của series khác,
++// không khớp số clip trong clips.json. Đặt ClipNN_*.mp4 vào đây khi đã chắc đúng nội dung clip NN.
++const CLIP_DIR = process.env.CLIP_DIR || '/mnt/c/Users/Duo/Videos/Dao Ly/san-sang';
+ const ORIGIN = () => (process.env.APP_ORIGIN || '').replace(/\/$/, '');
+ const MAX_ATTEMPTS = 3;
+ // Mục trễ quá mức này sẽ không tự đăng bù (tránh xả một loạt bài khi vừa bật auto).
+-- 
+2.43.0
+
