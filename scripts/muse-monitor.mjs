@@ -27,6 +27,7 @@ const TICK_MS = 30 * 60_000;
 const STALE_MS = 60 * 60_000;
 const OVERDUE_MS = 30 * 60_000;
 const REPEAT_MS = 6 * 3_600_000;
+const NO_VIDEO_MS = 3 * 3_600_000; // Muse gets prompts but delivers nothing
 const ONCE = process.argv.includes("--once");
 const TEST_TG = process.argv.includes("--test-telegram");
 
@@ -84,14 +85,25 @@ function museProcessCount() {
 }
 
 // true/false = pm2 says muse-client is / is not online; null = cannot ask pm2
-function museLinuxOnline() {
+function museLinuxOnline(name = "muse-client") {
   try {
     const out = execFileSync(PM2, ["jlist"], {
       encoding: "utf8", timeout: 30_000, maxBuffer: 16 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"],
       env: { ...process.env, PATH: `${path.dirname(process.execPath)}:${process.env.PATH}` },
     });
     const list = JSON.parse(out.slice(out.indexOf("[{")));
-    return list.some((a) => a.name === "muse-client" && a.pm2_env?.status === "online");
+    return list.some((a) => a.name === name && a.pm2_env?.status === "online");
+  } catch {
+    return null;
+  }
+}
+
+// age of the newest downloaded clip in muse-raw; null when the folder cannot be read
+function newestVideoAge() {
+  try {
+    const dir = path.join(MUSE, "..", "muse-raw");
+    const times = fs.readdirSync(dir).filter((f) => f.endsWith(".mp4")).map((f) => fs.statSync(path.join(dir, f)).mtimeMs);
+    return times.length ? Date.now() - Math.max(...times) : null;
   } catch {
     return null;
   }
@@ -167,6 +179,9 @@ async function tick() {
   if (procs !== null && procs > 1) add("dup", `có ${procs} bản muse_sync.py chạy cùng lúc (dễ đăng trùng)`);
   if (feedAge === null) add("nostate", "không đọc được muse_feed_state.json");
   else if (feedAge > STALE_MS) add("stale", `muse im lặng ${ago(feedAge)} (file trạng thái không cập nhật)`);
+  const videoAge = newestVideoAge();
+  if (videoAge !== null && videoAge > NO_VIDEO_MS) add("novideo", `Muse không trả video mới đã ${ago(videoAge)} (mở Muse xem có hết lượt hay bị lỗi)`);
+  if (museLinuxOnline("post-web") === false) add("postweb", "pm2 post-web không chạy (TikTok sẽ không được đăng)");
   if (errs.length) add("err", `muse_loi.txt có ${errs.length} dòng lỗi: ${errs[0].slice(0, 80)}`);
   if (!up) add("appdown", "app Social (:8788) không trả lời");
   if (!q.ok) add("nodb", `không đọc được hàng đợi Social (${q.err})`);
