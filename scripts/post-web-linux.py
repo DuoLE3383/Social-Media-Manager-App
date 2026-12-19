@@ -28,4 +28,8 @@ def browser(pw):
 
 
 w.browser = browser
+# pm2 takes a "--watch" argument as its own file watching and restarts on every
+# db.json change, so the defaults live here instead of on the pm2 command line.
+if len(sys.argv) == 1:
+    sys.argv += ["--watch", "5", "--only", "tiktok"]
 w.main()
